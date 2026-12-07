@@ -8,6 +8,7 @@
  *   await GTPB.preview(rid, copy) the page a job would get (changes nothing)
  *   await GTPB.run({copy})        builds missing pages, takes down stale ones, syncs pay and metro
  *   await GTPB.verify()           checks every board job has a live page and every stale page redirects
+ *   await GTPB.syncLd()           writes the Google job data into each live page (run() does this at the end)
  *
  * Repeat openings (same role, metro and concept tags) share one page. The extra openings are folded
  * entries in the job page map (key "KEPT_PATH#REF", with "to" naming the kept page). The builder folds
@@ -285,6 +286,63 @@
     return refresh(map, paths || Object.keys(map), {}, postIds);
   }
 
+  // Job data for Google. Each kept page carries its JobPosting data in the page itself (a script tag at
+  // the end of the body block, marked data-gtp="job"), so Google reads it without running the header
+  // script. The header script computes the same data on every load and leaves it in window.GTP_LD;
+  // syncLd() loads each live page in a hidden frame, reads that, and rewrites the tag when it changed
+  // or when its validThrough date is within 21 days. validThrough is set 45 days out.
+  var LD_RE = /<script type="application\/ld\+json" data-gtp="job">([\s\S]*?)<\/script>/g;
+  function ldFor(path) {
+    return new Promise(function (res) {
+      var f = document.createElement('iframe'), done = false;
+      f.style.cssText = 'position:fixed;left:-9999px;width:800px;height:600px';
+      f.src = path + '?x=' + Date.now();
+      function fin(v) { if (done) return; done = true; try { f.parentNode.removeChild(f); } catch (e) {} res(v); }
+      f.onload = function () {
+        var n = 0, t = setInterval(function () {
+          n++;
+          try {
+            var d = f.contentDocument, w = f.contentWindow;
+            if (d.querySelector('.gtp-filled')) { clearInterval(t); fin({closed: true}); }
+            else if (w.GTP_LD && n >= 6) { clearInterval(t); fin({ld: JSON.parse(JSON.stringify(w.GTP_LD))}); }
+            else if (n > 40) { clearInterval(t); fin({error: 'no job data on page'}); }
+          } catch (e) { clearInterval(t); fin({error: String(e.message || e)}); }
+        }, 250);
+      };
+      document.body.appendChild(f);
+      setTimeout(function () { fin({error: 'timeout'}); }, 25000);
+    });
+  }
+  function ldTag(ld) { return '<script type="application/ld+json" data-gtp="job">' + JSON.stringify(ld).split('</').join('<\\/') + '</scr' + 'ipt>'; }
+  async function syncLd(paths) {
+    var updated = [], errors = [], unchanged = 0;
+    var map = readMap((await settings()).headerInjectCode).map, postIds = {};
+    (await items()).forEach(function (z) { if (z.workflowState === 1) postIds[z.fullUrl] = z.id; });
+    var kp = (paths || Object.keys(map)).filter(function (p) { return map[p] && !map[p].to && postIds[p]; });
+    var soon = Date.now() + 21 * 86400000;
+    var fresh = new Date(Date.now() + 45 * 86400000).toISOString().slice(0, 10) + 'T23:59:00-05:00';
+    for (var t = 0; t < kp.length; t++) {
+      try {
+        var r = await ldFor(kp[t]);
+        if (r.closed) continue;
+        if (!r.ld) throw new Error(r.error);
+        var did = await putPost(postIds[kp[t]], function (p) {
+          var b = p.body.layout.rows[0].columns[0].blocks[0]; if (!(b.value && b.value.html)) return false;
+          var cur = null, m = b.value.html.match(new RegExp(LD_RE.source));
+          if (m) { try { cur = JSON.parse(m[1]); } catch (e) { cur = null; } }
+          var ld = r.ld;
+          ld.validThrough = cur && cur.validThrough && Date.parse(cur.validThrough) > soon ? cur.validThrough : fresh;
+          if (cur && JSON.stringify(cur) === JSON.stringify(ld)) return false;
+          var tag = ldTag(ld);
+          b.value.html = b.value.html.replace(LD_RE, '') + tag;
+          if (typeof b.value.source === 'string') b.value.source = b.value.source.replace(LD_RE, '') + tag;
+        });
+        if (did) updated.push(kp[t]); else unchanged++;
+      } catch (e) { errors.push({error: 'job data update failed for ' + kp[t] + ': ' + (e.message || e)}); }
+    }
+    return {updated: updated, unchanged: unchanged, errors: errors};
+  }
+
   async function run(opts) {
     opts = opts || {};
     var copy = opts.copy || {}, dry = !!opts.dryRun;
@@ -414,8 +472,12 @@
         if (!r5.ok) errors.push({error: 'redirect save failed: status ' + r5.status});
       }
     }
+    // 8. job data for Google written into each live page (see syncLd)
+    var ldRes = {updated: []};
+    try { ldRes = await syncLd(); ldRes.errors.forEach(function (e) { errors.push(e); }); }
+    catch (e) { errors.push({error: 'job data sync failed: ' + (e.message || e)}); }
     return {built: built, takenDown: down, synced: synced, folded: folded, promoted: promoted, droppedFolded: dropped,
-      refolded: normalized.map(function (z) { return z.key; }), skipped: skipped, errors: errors};
+      refolded: normalized.map(function (z) { return z.key; }), jobData: ldRes.updated, skipped: skipped, errors: errors};
   }
 
   async function verify() {
@@ -436,5 +498,5 @@
   }
 
   window.GTPB = {plan: plan, preview: preview, run: run, verify: verify, EXPL: DATA.EXPL, ROLES: Object.keys(DATA.ROLES), CONCEPTS: Object.keys(DATA.CONCEPTS),
-    makePage: makePage, template: template, place: place, analyze: analyze, groupLine: groupLine, setLine: setLine, refreshLines: refreshLines};
+    makePage: makePage, template: template, place: place, analyze: analyze, groupLine: groupLine, setLine: setLine, refreshLines: refreshLines, syncLd: syncLd};
 })();
