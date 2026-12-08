@@ -103,7 +103,7 @@ function fmt(s){
     if(!line){flush();return;}
     if(/^[-•]\s+/.test(line)){list.push(line.replace(/^[-•]\s+/,''));return;}
     flush();
-    if(line.length<=48&&!/[.!?:]$/.test(line))out+='<div class="gtp-dh">'+esc(line)+'</div>';
+    if(line.length<=60&&!/[.!?:]$/.test(line))out+='<div class="gtp-dh">'+esc(line)+'</div>';
     else out+='<p>'+esc(line)+'</p>';
   });
   flush();
