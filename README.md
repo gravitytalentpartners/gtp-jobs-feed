@@ -3,6 +3,9 @@
 Feed behind the jobs board on gravityexecutives.com/hospitality-jobs.
 
 - `jobs.json` is what the board loads, from https://raw.githubusercontent.com/gravitytalentpartners/gtp-jobs-feed/main/jobs.json
+- `board.js` is the board itself (layout, keyword search, location search). The Squarespace code block on /hospitality-jobs is a few lines that fetch and run it, so board changes are pushes to this repo and need no pasting. `build_board.py` writes that code block to `out/board_loader.html` in case it ever has to be pasted again.
+- Location search: the location box suggests areas, states, cities and ZIP codes as someone types. Picking an area or state filters the board. Picking a city or ZIP shows the openings within 50 miles, closest first, or the 10 closest when nothing is that near. Each job in the feed carries `st` (state) and `loc` (the centre point of its city, taken from the ATS Location field). The city name never goes into the feed and the cards keep showing the metro only.
+- `geo/cities.txt` and `geo/zip0.txt` to `geo/zip9.txt` are the US city and ZIP lookups the board loads on first use of the location box; `tools/build_geo.js` rebuilds them from the `zipcodes` npm package. `geo_overrides.json` gives a map point for area names the city list cannot resolve (for example Southern New Hampshire). The build prints a line for any job it could not place.
 - `build_board.py` turns an Open Searches export from the Gravity Talent Partners ATS into the feed. It refuses to build if a public field is missing or a client name appears in public copy.
 - `overrides.json` holds display overrides (role names, featured badges, description suffixes) keyed by the last 8 characters of the ATS record id.
 - `fetch_airtable.py` pulls the Post to Website records from the ATS using the `AIRTABLE_TOKEN` secret.

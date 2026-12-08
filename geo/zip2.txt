@@ -1,0 +1,4631 @@
+20001|38.91|-77.02|Washington|DC
+20002|38.90|-76.99|Washington|DC
+20003|38.88|-76.99|Washington|DC
+20004|38.89|-77.03|Washington|DC
+20005|38.91|-77.03|Washington|DC
+20006|38.90|-77.04|Washington|DC
+20007|38.91|-77.07|Washington|DC
+20008|38.94|-77.06|Washington|DC
+20009|38.92|-77.04|Washington|DC
+20010|38.93|-77.03|Washington|DC
+20011|38.95|-77.02|Washington|DC
+20012|38.98|-77.03|Washington|DC
+20013|38.89|-77.01|Washington|DC
+20015|38.97|-77.07|Washington|DC
+20016|38.94|-77.09|Washington|DC
+20017|38.94|-76.99|Washington|DC
+20018|38.93|-76.98|Washington|DC
+20019|38.89|-76.94|Washington|DC
+20020|38.86|-76.97|Washington|DC
+20022|38.95|-77.04|Washington|DC
+20023|38.90|-77.01|Washington|DC
+20024|38.88|-77.02|Washington|DC
+20026|38.89|-77.01|Washington|DC
+20027|38.90|-77.05|Washington|DC
+20029|38.89|-77.01|Washington|DC
+20030|38.89|-77.01|Washington|DC
+20032|38.83|-77.00|Washington|DC
+20033|38.89|-77.01|Washington|DC
+20035|38.89|-77.01|Washington|DC
+20036|38.91|-77.04|Washington|DC
+20037|38.90|-77.05|Washington|DC
+20038|38.89|-77.01|Washington|DC
+20039|38.89|-77.01|Washington|DC
+20040|38.89|-77.01|Washington|DC
+20041|38.89|-77.01|Washington|DC
+20042|38.89|-77.01|Washington|DC
+20043|38.89|-77.01|Washington|DC
+20044|38.89|-77.01|Washington|DC
+20045|38.90|-77.03|Washington|DC
+20046|38.89|-77.03|Washington|DC
+20047|38.89|-77.01|Washington|DC
+20049|38.90|-77.02|Washington|DC
+20050|38.89|-77.01|Washington|DC
+20051|38.89|-77.03|Washington|DC
+20052|38.90|-77.05|Washington|DC
+20053|38.89|-77.01|Washington|DC
+20055|38.90|-77.02|Washington|DC
+20056|38.89|-77.01|Washington|DC
+20057|38.89|-77.01|Washington|DC
+20058|38.89|-77.01|Washington|DC
+20059|38.89|-77.01|Washington|DC
+20060|38.92|-77.02|Washington|DC
+20061|38.89|-77.01|Washington|DC
+20062|38.90|-77.04|Washington|DC
+20063|38.91|-77.05|Washington|DC
+20064|38.93|-77.00|Washington|DC
+20065|38.88|-77.03|Washington|DC
+20066|38.89|-77.01|Washington|DC
+20067|38.89|-77.01|Washington|DC
+20068|38.90|-77.04|Washington|DC
+20069|38.89|-77.01|Washington|DC
+20070|38.89|-77.01|Washington|DC
+20071|38.89|-77.01|Washington|DC
+20073|38.90|-77.03|Washington|DC
+20074|38.89|-77.01|Washington|DC
+20075|38.89|-77.01|Washington|DC
+20076|38.89|-77.01|Washington|DC
+20077|38.89|-77.01|Washington|DC
+20078|38.89|-77.01|Washington|DC
+20080|38.89|-77.01|Washington|DC
+20081|38.89|-77.01|Washington|DC
+20082|38.89|-77.01|Washington|DC
+20088|38.89|-77.03|Washington|DC
+20090|38.89|-77.01|Washington|DC
+20091|38.89|-77.01|Washington|DC
+20097|38.89|-77.03|Washington|DC
+20098|38.89|-77.03|Washington|DC
+20101|39.00|-77.44|Dulles|VA
+20102|39.09|-77.65|Dulles|VA
+20103|39.00|-77.45|Dulles|VA
+20104|39.09|-77.65|Dulles|VA
+20105|38.96|-77.60|Aldie|VA
+20106|38.68|-78.02|Amissville|VA
+20107|38.96|-77.52|Arcola|VA
+20108|38.74|-77.49|Manassas|VA
+20109|38.79|-77.53|Manassas|VA
+20110|38.75|-77.49|Manassas|VA
+20111|38.77|-77.45|Manassas|VA
+20112|38.67|-77.42|Manassas|VA
+20113|38.77|-77.45|Manassas|VA
+20115|38.84|-77.89|Marshall|VA
+20116|38.85|-77.86|Marshall|VA
+20117|38.97|-77.74|Middleburg|VA
+20118|38.97|-77.74|Middleburg|VA
+20119|38.64|-77.64|Catlett|VA
+20120|38.84|-77.47|Centreville|VA
+20121|38.82|-77.46|Centreville|VA
+20122|38.83|-77.29|Centreville|VA
+20124|38.78|-77.38|Clifton|VA
+20128|38.74|-77.98|Orlean|VA
+20129|39.16|-77.61|Paeonian Springs|VA
+20130|39.00|-77.95|Paris|VA
+20131|39.06|-77.74|Philomont|VA
+20132|39.14|-77.73|Purcellville|VA
+20134|39.15|-77.70|Purcellville|VA
+20135|39.08|-77.85|Bluemont|VA
+20136|38.73|-77.55|Bristow|VA
+20137|38.82|-77.71|Broad Run|VA
+20138|38.63|-77.69|Calverton|VA
+20139|38.65|-77.70|Casanova|VA
+20140|38.92|-77.86|Rectortown|VA
+20141|39.12|-77.78|Round Hill|VA
+20142|39.13|-77.77|Round Hill|VA
+20143|38.85|-77.57|Catharpin|VA
+20144|38.91|-77.97|Delaplane|VA
+20146|39.09|-77.65|Ashburn|VA
+20147|39.04|-77.48|Ashburn|VA
+20148|39.01|-77.53|Ashburn|VA
+20149|39.04|-77.49|Ashburn|VA
+20151|38.89|-77.45|Chantilly|VA
+20152|38.90|-77.51|Chantilly|VA
+20153|38.83|-77.29|Chantilly|VA
+20155|38.82|-77.62|Gainesville|VA
+20156|38.72|-77.47|Gainesville|VA
+20158|39.14|-77.66|Hamilton|VA
+20159|39.13|-77.66|Hamilton|VA
+20160|39.10|-77.69|Lincoln|VA
+20163|39.01|-77.43|Sterling|VA
+20164|39.02|-77.40|Sterling|VA
+20165|39.05|-77.39|Sterling|VA
+20166|38.98|-77.47|Sterling|VA
+20167|39.01|-77.43|Sterling|VA
+20168|38.81|-77.64|Haymarket|VA
+20169|38.87|-77.64|Haymarket|VA
+20170|38.98|-77.37|Herndon|VA
+20171|38.93|-77.39|Herndon|VA
+20172|38.97|-77.39|Herndon|VA
+20175|39.04|-77.61|Leesburg|VA
+20176|39.18|-77.54|Leesburg|VA
+20177|39.12|-77.56|Leesburg|VA
+20178|39.12|-77.56|Leesburg|VA
+20180|39.22|-77.66|Lovettsville|VA
+20181|38.70|-77.55|Nokesville|VA
+20182|38.70|-77.59|Nokesville|VA
+20184|38.96|-77.88|Upperville|VA
+20185|38.99|-77.88|Upperville|VA
+20186|38.69|-77.84|Warrenton|VA
+20187|38.72|-77.74|Warrenton|VA
+20188|38.77|-77.82|Warrenton|VA
+20189|39.01|-77.44|Dulles|VA
+20190|38.96|-77.34|Reston|VA
+20191|38.93|-77.35|Reston|VA
+20192|38.83|-77.29|Herndon|VA
+20193|38.93|-77.34|Herndon|VA
+20194|38.98|-77.34|Reston|VA
+20195|38.83|-77.29|Reston|VA
+20196|38.83|-77.29|Reston|VA
+20197|39.19|-77.63|Waterford|VA
+20198|38.87|-77.76|The Plains|VA
+20199|39.00|-77.45|Visa Lottery State Dept|VA
+20201|38.89|-77.01|Washington|DC
+20202|38.89|-77.01|Washington|DC
+20203|38.91|-77.05|Washington|DC
+20204|38.89|-77.01|Washington|DC
+20206|38.89|-77.01|Washington|DC
+20207|38.89|-77.01|Washington|DC
+20208|38.90|-77.01|Washington|DC
+20210|38.89|-77.01|Washington|DC
+20211|38.89|-77.01|Washington|DC
+20212|38.89|-77.01|Washington|DC
+20213|38.89|-77.01|Washington|DC
+20214|38.89|-77.01|Washington|DC
+20215|38.89|-77.01|Washington|DC
+20216|38.89|-77.01|Washington|DC
+20217|38.89|-77.01|Washington|DC
+20218|38.89|-77.01|Washington|DC
+20219|38.89|-77.01|Washington|DC
+20220|38.89|-77.01|Washington|DC
+20221|38.89|-77.01|Washington|DC
+20222|38.89|-77.01|Washington|DC
+20223|38.89|-77.01|Washington|DC
+20224|38.89|-77.01|Washington|DC
+20226|38.89|-77.01|Washington|DC
+20227|38.89|-77.01|Washington|DC
+20228|38.90|-77.04|Washington|DC
+20229|38.89|-77.01|Washington|DC
+20230|38.90|-77.04|Washington|DC
+20232|38.90|-77.04|Washington|DC
+20233|38.89|-77.01|Washington|DC
+20235|38.92|-77.06|Washington|DC
+20237|38.90|-77.04|Washington|DC
+20238|38.89|-77.01|Washington|DC
+20239|38.89|-77.01|Washington|DC
+20240|38.90|-77.04|Washington|DC
+20241|38.89|-77.01|Washington|DC
+20242|38.87|-77.03|Washington|DC
+20244|38.89|-77.01|Washington|DC
+20245|38.90|-77.04|Washington|DC
+20250|38.89|-77.03|Washington|DC
+20251|38.89|-77.01|Washington|DC
+20252|38.96|-77.05|Washington|DC
+20254|38.89|-77.01|Washington|DC
+20260|38.89|-77.01|Washington|DC
+20261|38.89|-77.01|Washington|DC
+20262|38.89|-77.01|Washington|DC
+20265|38.89|-77.01|Washington|DC
+20266|38.89|-77.01|Washington|DC
+20268|38.89|-77.01|Washington|DC
+20270|38.89|-77.01|Washington|DC
+20277|38.89|-77.01|Washington|DC
+20289|38.89|-77.01|Washington|DC
+20299|38.89|-77.01|Washington|DC
+20301|38.89|-77.03|Washington|DC
+20303|38.89|-77.01|Washington|DC
+20306|38.89|-77.01|Washington|DC
+20307|38.89|-77.03|Washington|DC
+20310|38.89|-77.01|Washington|DC
+20314|38.89|-77.01|Washington|DC
+20317|38.94|-77.01|Washington|DC
+20318|38.89|-77.01|Washington|DC
+20319|38.87|-77.02|Washington|DC
+20330|38.89|-77.01|Washington|DC
+20340|38.89|-77.01|Washington|DC
+20350|38.89|-77.01|Washington|DC
+20355|38.90|-77.04|Washington|DC
+20370|38.89|-77.01|Washington|DC
+20372|38.89|-77.01|Washington|DC
+20373|38.90|-77.04|Naval Anacost Annex|DC
+20374|38.90|-77.04|Washington Navy Yard|DC
+20375|38.83|-77.02|Washington|DC
+20376|38.92|-76.99|Washington Navy Yard|DC
+20380|38.89|-77.01|Washington|DC
+20388|38.90|-77.04|Washington Navy Yard|DC
+20389|38.89|-77.01|Washington|DC
+20390|38.89|-77.01|Washington|DC
+20391|38.90|-77.04|Washington Navy Yard|DC
+20392|38.89|-77.01|Washington|DC
+20393|38.89|-77.01|Washington|DC
+20394|38.89|-77.01|Washington|DC
+20395|38.89|-77.01|Washington|DC
+20398|38.90|-77.04|Washington Navy Yard|DC
+20401|38.89|-77.01|Washington|DC
+20402|38.89|-77.01|Washington|DC
+20403|38.89|-77.01|Washington|DC
+20404|38.90|-77.01|Washington|DC
+20405|38.90|-77.04|Washington|DC
+20406|38.89|-77.01|Washington|DC
+20407|38.89|-77.01|Washington|DC
+20408|38.89|-77.01|Washington|DC
+20409|38.89|-77.01|Washington|DC
+20410|38.89|-77.01|Washington|DC
+20411|38.88|-77.02|Washington|DC
+20412|38.90|-77.02|Washington|DC
+20413|38.89|-77.01|Washington|DC
+20414|38.88|-77.02|Washington|DC
+20415|38.89|-77.01|Washington|DC
+20416|38.89|-77.01|Washington|DC
+20417|38.91|-77.01|Washington|DC
+20418|38.90|-77.06|Washington|DC
+20419|38.89|-77.01|Washington|DC
+20420|38.90|-77.03|Washington|DC
+20421|38.89|-77.01|Washington|DC
+20422|38.89|-77.01|Washington|DC
+20423|38.89|-77.01|Washington|DC
+20424|38.89|-77.01|Washington|DC
+20425|38.89|-77.01|Washington|DC
+20426|38.89|-77.01|Washington|DC
+20427|38.90|-77.05|Washington|DC
+20428|38.89|-77.01|Washington|DC
+20429|38.89|-77.01|Washington|DC
+20431|38.90|-77.04|Washington|DC
+20433|38.90|-77.04|Washington|DC
+20434|38.89|-77.01|Washington|DC
+20435|38.90|-77.04|Washington|DC
+20436|38.90|-77.02|Washington|DC
+20437|38.90|-77.05|Washington|DC
+20439|38.89|-77.01|Washington|DC
+20440|38.91|-77.05|Washington|DC
+20441|38.92|-77.04|Washington|DC
+20442|38.90|-77.02|Washington|DC
+20444|38.89|-77.01|Washington|DC
+20447|38.88|-77.03|Washington|DC
+20451|38.90|-77.04|Washington|DC
+20453|38.89|-77.01|Washington|DC
+20456|38.90|-77.04|Washington|DC
+20460|38.88|-77.02|Washington|DC
+20463|38.89|-77.01|Washington|DC
+20468|38.89|-77.01|Washington|DC
+20469|38.89|-77.01|Washington|DC
+20470|38.89|-77.01|Washington|DC
+20472|38.89|-77.01|Washington|DC
+20500|38.89|-77.04|Washington|DC
+20501|38.90|-77.04|Washington|DC
+20502|38.90|-77.04|Washington|DC
+20503|38.90|-77.04|Washington|DC
+20504|38.89|-77.01|Washington|DC
+20505|38.89|-77.01|Washington|DC
+20506|38.90|-77.04|Washington|DC
+20507|38.89|-77.01|Washington|DC
+20508|38.89|-77.01|Washington|DC
+20509|38.90|-77.04|Washington|DC
+20510|38.89|-77.01|Washington|DC
+20511|38.90|-77.04|Washington|DC
+20515|38.89|-77.01|Washington|DC
+20520|38.89|-77.05|Washington|DC
+20521|38.89|-77.01|Washington|DC
+20522|38.89|-77.05|Washington|DC
+20523|38.89|-77.05|Washington|DC
+20524|38.90|-77.03|Washington|DC
+20525|38.89|-77.01|Washington|DC
+20526|38.90|-77.04|Washington|DC
+20527|38.90|-77.04|Washington|DC
+20528|38.90|-77.04|Washington|DC
+20529|38.90|-77.01|Washington|DC
+20530|38.90|-77.03|Washington|DC
+20531|38.89|-77.02|Washington|DC
+20532|38.89|-77.03|Washington|DC
+20533|38.90|-77.03|Washington|DC
+20534|38.89|-77.01|Washington|DC
+20535|38.89|-77.03|Washington|DC
+20536|38.90|-77.02|Washington|DC
+20537|38.89|-77.03|Washington|DC
+20538|38.89|-77.01|Washington|DC
+20539|38.89|-77.01|Washington|DC
+20540|38.89|-77.00|Washington|DC
+20541|38.89|-77.00|Washington|DC
+20542|38.94|-77.03|Washington|DC
+20543|38.89|-77.01|Washington|DC
+20544|38.89|-77.01|Washington|DC
+20546|38.89|-77.02|Washington|DC
+20547|38.89|-77.01|Washington|DC
+20548|38.90|-77.02|Washington|DC
+20549|38.89|-77.01|Washington|DC
+20551|38.89|-77.05|Washington|DC
+20552|38.89|-77.01|Washington|DC
+20553|38.89|-77.02|Washington|DC
+20554|38.89|-77.01|Washington|DC
+20555|38.90|-77.04|Washington|DC
+20557|38.89|-77.00|Washington|DC
+20558|38.89|-77.03|Washington|DC
+20559|38.89|-77.00|Washington|DC
+20560|38.89|-77.01|Washington|DC
+20565|38.89|-77.02|Washington|DC
+20566|38.90|-77.06|Washington|DC
+20570|38.90|-77.04|Washington|DC
+20571|38.90|-77.03|Washington|DC
+20572|38.89|-77.01|Washington|DC
+20573|38.89|-77.01|Washington|DC
+20575|38.89|-77.01|Washington|DC
+20576|38.89|-77.02|Washington|DC
+20577|38.90|-77.03|Washington|DC
+20578|38.89|-77.01|Washington|DC
+20579|38.90|-77.04|Washington|DC
+20580|38.89|-77.01|Washington|DC
+20581|38.89|-77.01|Washington|DC
+20585|38.89|-77.01|Washington|DC
+20586|38.90|-77.05|Washington|DC
+20588|38.75|-76.85|Dhs|MD
+20590|38.88|-77.02|Washington|DC
+20591|38.89|-77.01|Washington|DC
+20593|38.89|-77.01|Washington|DC
+20594|38.88|-77.02|Washington|DC
+20597|38.89|-77.01|Washington|DC
+20598|38.99|-77.45|Dhs|VA
+20599|38.89|-77.01|Washington|DC
+20601|38.64|-76.88|Waldorf|MD
+20602|38.58|-76.89|Waldorf|MD
+20603|38.63|-76.98|Waldorf|MD
+20604|38.51|-76.98|Waldorf|MD
+20606|38.25|-76.75|Abell|MD
+20607|38.67|-77.02|Accokeek|MD
+20608|38.58|-76.71|Aquasco|MD
+20609|38.28|-76.75|Avenue|MD
+20610|38.53|-76.62|Barstow|MD
+20611|38.47|-76.98|Bel Alton|MD
+20612|38.51|-76.68|Benedict|MD
+20613|38.69|-76.83|Brandywine|MD
+20615|38.42|-76.55|Broomes Island|MD
+20616|38.64|-77.08|Bryans Road|MD
+20617|38.54|-76.85|Bryantown|MD
+20618|38.28|-76.79|Bushwood|MD
+20619|38.30|-76.53|California|MD
+20620|38.23|-76.52|Callaway|MD
+20621|38.35|-76.78|Chaptico|MD
+20622|38.48|-76.80|Charlotte Hall|MD
+20623|38.75|-76.84|Cheltenham|MD
+20624|38.34|-76.73|Clements|MD
+20625|38.26|-76.85|Cobb Island|MD
+20626|38.24|-76.76|Coltons Point|MD
+20627|38.28|-76.70|Compton|MD
+20628|38.15|-76.36|Dameron|MD
+20629|38.34|-76.45|Dowell|MD
+20630|38.17|-76.47|Drayden|MD
+20632|38.44|-76.97|Faulkner|MD
+20634|38.27|-76.50|Great Mills|MD
+20635|38.31|-76.61|Helen|MD
+20636|38.35|-76.56|Hollywood|MD
+20637|38.52|-76.78|Hughesville|MD
+20639|38.61|-76.60|Huntingtown|MD
+20640|38.60|-77.16|Indian Head|MD
+20643|38.50|-77.15|Ironsides|MD
+20645|38.29|-76.91|Issue|MD
+20646|38.53|-76.99|La Plata|MD
+20650|38.28|-76.64|Leonardtown|MD
+20653|38.25|-76.45|Lexington Park|MD
+20656|38.36|-76.68|Loveville|MD
+20657|38.37|-76.43|Lusby|MD
+20658|38.56|-77.16|Marbury|MD
+20659|38.43|-76.73|Mechanicsville|MD
+20660|38.38|-76.70|Morganza|MD
+20661|38.34|-76.88|Mount Victoria|MD
+20662|38.45|-77.20|Nanjemoy|MD
+20664|38.33|-76.92|Newburg|MD
+20667|38.22|-76.44|Park Hall|MD
+20670|38.28|-76.44|Patuxent River|MD
+20674|38.14|-76.50|Piney Point|MD
+20675|38.59|-77.01|Pomfret|MD
+20676|38.50|-76.53|Port Republic|MD
+20677|38.50|-77.04|Port Tobacco|MD
+20678|38.53|-76.60|Prince Frederick|MD
+20680|38.12|-76.37|Ridge|MD
+20682|38.28|-76.85|Rock Point|MD
+20684|38.14|-76.41|Saint Inigoes|MD
+20685|38.45|-76.51|Saint Leonard|MD
+20686|38.19|-76.43|Saint Marys City|MD
+20687|38.08|-76.35|Scotland|MD
+20688|38.33|-76.47|Solomons|MD
+20689|38.65|-76.58|Sunderland|MD
+20690|38.17|-76.54|Tall Timbers|MD
+20692|38.19|-76.51|Valley Lee|MD
+20693|38.47|-77.09|Welcome|MD
+20695|38.60|-76.99|White Plains|MD
+20697|38.83|-76.88|Southern Md Facility|MD
+20701|39.13|-76.80|Annapolis Junction|MD
+20703|38.83|-76.88|Lanham|MD
+20704|39.03|-76.91|Beltsville|MD
+20705|39.05|-76.92|Beltsville|MD
+20706|38.97|-76.86|Lanham|MD
+20707|39.11|-76.87|Laurel|MD
+20708|39.05|-76.83|Laurel|MD
+20709|39.10|-76.85|Laurel|MD
+20710|38.94|-76.93|Bladensburg|MD
+20711|38.80|-76.66|Lothian|MD
+20712|38.94|-76.97|Mount Rainier|MD
+20714|38.71|-76.54|North Beach|MD
+20715|38.98|-76.74|Bowie|MD
+20716|38.93|-76.71|Bowie|MD
+20717|38.83|-76.88|Bowie|MD
+20718|38.83|-76.88|Bowie|MD
+20719|38.83|-76.88|Bowie|MD
+20720|38.99|-76.79|Bowie|MD
+20721|38.92|-76.79|Bowie|MD
+20722|38.94|-76.95|Brentwood|MD
+20723|39.12|-76.84|Laurel|MD
+20724|39.10|-76.82|Laurel|MD
+20725|39.10|-76.85|Laurel|MD
+20726|39.10|-76.85|Laurel|MD
+20731|38.89|-76.92|Capitol Heights|MD
+20732|38.67|-76.54|Chesapeake Beach|MD
+20733|38.80|-76.52|Churchton|MD
+20735|38.75|-76.90|Clinton|MD
+20736|38.70|-76.61|Owings|MD
+20737|38.96|-76.91|Riverdale|MD
+20738|38.83|-76.88|Riverdale|MD
+20740|39.00|-76.93|College Park|MD
+20741|38.83|-76.88|College Park|MD
+20742|38.99|-76.95|College Park|MD
+20743|38.89|-76.89|Capitol Heights|MD
+20744|38.76|-76.98|Fort Washington|MD
+20745|38.81|-76.99|Oxon Hill|MD
+20746|38.84|-76.92|Suitland|MD
+20747|38.85|-76.89|District Heights|MD
+20748|38.82|-76.95|Temple Hills|MD
+20749|38.83|-76.88|Fort Washington|MD
+20750|38.80|-76.99|Oxon Hill|MD
+20751|38.78|-76.55|Deale|MD
+20752|38.85|-76.92|Suitland|MD
+20753|38.83|-76.88|District Heights|MD
+20754|38.74|-76.64|Dunkirk|MD
+20755|39.11|-76.75|Fort George G Meade|MD
+20757|38.81|-76.95|Temple Hills|MD
+20758|38.74|-76.58|Friendship|MD
+20759|39.15|-76.93|Fulton|MD
+20762|38.81|-76.88|Andrews Air Force Base|MD
+20763|39.14|-76.82|Savage|MD
+20764|38.84|-76.51|Shady Side|MD
+20765|38.84|-76.55|Galesville|MD
+20768|39.00|-76.88|Greenbelt|MD
+20769|38.98|-76.81|Glenn Dale|MD
+20770|39.00|-76.88|Greenbelt|MD
+20771|39.00|-76.88|Greenbelt|MD
+20772|38.84|-76.80|Upper Marlboro|MD
+20773|38.82|-76.75|Upper Marlboro|MD
+20774|38.87|-76.82|Upper Marlboro|MD
+20775|38.83|-76.88|Upper Marlboro|MD
+20776|38.86|-76.61|Harwood|MD
+20777|39.18|-76.97|Highland|MD
+20778|38.83|-76.54|West River|MD
+20779|38.77|-76.58|Tracys Landing|MD
+20781|38.95|-76.93|Hyattsville|MD
+20782|38.96|-76.96|Hyattsville|MD
+20783|39.00|-76.97|Hyattsville|MD
+20784|38.95|-76.90|Hyattsville|MD
+20785|38.92|-76.88|Hyattsville|MD
+20787|38.99|-76.98|Hyattsville|MD
+20788|38.97|-76.95|Hyattsville|MD
+20790|38.83|-76.88|Capitol Heights|MD
+20791|38.83|-76.88|Capitol Heights|MD
+20792|38.82|-76.75|Upper Marlboro|MD
+20794|39.15|-76.79|Jessup|MD
+20797|38.83|-76.88|Southern Md Facility|MD
+20799|38.83|-76.88|Capitol Heights|MD
+20810|38.98|-77.10|Bethesda|MD
+20811|38.98|-77.10|Bethesda|MD
+20812|38.97|-77.14|Glen Echo|MD
+20813|39.14|-77.21|Bethesda|MD
+20814|39.00|-77.10|Bethesda|MD
+20815|38.98|-77.08|Chevy Chase|MD
+20816|38.96|-77.12|Bethesda|MD
+20817|38.99|-77.15|Bethesda|MD
+20818|38.97|-77.16|Cabin John|MD
+20824|38.98|-77.10|Bethesda|MD
+20825|39.00|-77.07|Chevy Chase|MD
+20827|39.14|-77.21|Bethesda|MD
+20830|39.16|-77.07|Olney|MD
+20832|39.15|-77.07|Olney|MD
+20833|39.19|-77.06|Brookeville|MD
+20837|39.14|-77.41|Poolesville|MD
+20838|39.22|-77.38|Barnesville|MD
+20839|39.18|-77.41|Beallsville|MD
+20841|39.21|-77.32|Boyds|MD
+20842|39.21|-77.42|Dickerson|MD
+20847|39.08|-77.15|Rockville|MD
+20848|39.14|-77.21|Rockville|MD
+20849|39.08|-77.15|Rockville|MD
+20850|39.09|-77.17|Rockville|MD
+20851|39.08|-77.12|Rockville|MD
+20852|39.05|-77.12|Rockville|MD
+20853|39.09|-77.09|Rockville|MD
+20854|39.04|-77.19|Potomac|MD
+20855|39.13|-77.15|Derwood|MD
+20857|39.08|-77.15|Rockville|MD
+20859|39.14|-77.21|Potomac|MD
+20860|39.15|-77.03|Sandy Spring|MD
+20861|39.15|-76.99|Ashton|MD
+20862|39.18|-77.02|Brinklow|MD
+20866|39.09|-76.93|Burtonsville|MD
+20868|39.12|-76.97|Spencerville|MD
+20871|39.24|-77.28|Clarksburg|MD
+20872|39.28|-77.21|Damascus|MD
+20874|39.14|-77.28|Germantown|MD
+20875|39.14|-77.21|Germantown|MD
+20876|39.19|-77.24|Germantown|MD
+20877|39.14|-77.19|Gaithersburg|MD
+20878|39.11|-77.25|Gaithersburg|MD
+20879|39.17|-77.19|Gaithersburg|MD
+20880|39.14|-77.17|Washington Grove|MD
+20882|39.23|-77.15|Gaithersburg|MD
+20883|39.09|-77.16|Gaithersburg|MD
+20884|39.14|-77.21|Gaithersburg|MD
+20885|39.19|-77.20|Gaithersburg|MD
+20886|39.18|-77.19|Montgomery Village|MD
+20889|39.14|-77.21|Bethesda|MD
+20891|39.03|-77.08|Kensington|MD
+20892|39.00|-77.10|Bethesda|MD
+20894|39.14|-77.21|Bethesda|MD
+20895|39.03|-77.08|Kensington|MD
+20896|39.04|-77.09|Garrett Park|MD
+20897|39.14|-77.21|Suburb Maryland Fac|MD
+20898|39.14|-77.21|Gaithersburg|MD
+20899|39.14|-77.22|Gaithersburg|MD
+20901|39.02|-77.01|Silver Spring|MD
+20902|39.04|-77.04|Silver Spring|MD
+20903|39.01|-76.98|Silver Spring|MD
+20904|39.07|-77.00|Silver Spring|MD
+20905|39.11|-77.01|Silver Spring|MD
+20906|39.08|-77.06|Silver Spring|MD
+20907|38.99|-77.03|Silver Spring|MD
+20908|38.99|-77.03|Silver Spring|MD
+20910|39.00|-77.03|Silver Spring|MD
+20911|38.99|-77.03|Silver Spring|MD
+20912|38.98|-77.00|Takoma Park|MD
+20913|38.98|-77.01|Takoma Park|MD
+20914|38.99|-77.03|Silver Spring|MD
+20915|38.99|-77.03|Silver Spring|MD
+20916|38.99|-77.03|Silver Spring|MD
+20918|38.99|-77.03|Silver Spring|MD
+20993|39.03|-76.99|Silver Spring|MD
+20997|38.99|-77.03|Silver Spring|MD
+21001|39.51|-76.18|Aberdeen|MD
+21005|39.48|-76.12|Aberdeen Proving Ground|MD
+21009|39.47|-76.30|Abingdon|MD
+21010|39.40|-76.27|Gunpowder|MD
+21012|39.05|-76.49|Arnold|MD
+21013|39.52|-76.49|Baldwin|MD
+21014|39.54|-76.36|Bel Air|MD
+21015|39.53|-76.32|Bel Air|MD
+21017|39.48|-76.24|Belcamp|MD
+21018|39.51|-76.39|Benson|MD
+21020|39.52|-76.80|Boring|MD
+21022|39.40|-76.67|Brooklandville|MD
+21023|39.53|-76.74|Butler|MD
+21027|39.36|-76.37|Chase|MD
+21028|39.56|-76.25|Churchville|MD
+21029|39.21|-76.95|Clarksville|MD
+21030|39.49|-76.67|Cockeysville|MD
+21031|39.48|-76.66|Hunt Valley|MD
+21032|39.05|-76.59|Crownsville|MD
+21034|39.65|-76.23|Darlington|MD
+21035|38.94|-76.64|Davidsonville|MD
+21036|39.23|-77.00|Dayton|MD
+21037|38.91|-76.54|Edgewater|MD
+21040|39.43|-76.31|Edgewood|MD
+21041|39.24|-76.94|Ellicott City|MD
+21042|39.27|-76.86|Ellicott City|MD
+21043|39.25|-76.80|Ellicott City|MD
+21044|39.21|-76.88|Columbia|MD
+21045|39.21|-76.83|Columbia|MD
+21046|39.17|-76.85|Columbia|MD
+21047|39.53|-76.43|Fallston|MD
+21048|39.50|-76.91|Finksburg|MD
+21050|39.58|-76.40|Forest Hill|MD
+21051|39.47|-76.45|Fork|MD
+21052|39.21|-76.45|Fort Howard|MD
+21053|39.69|-76.72|Freeland|MD
+21054|39.04|-76.68|Gambrills|MD
+21056|39.08|-76.43|Gibson Island|MD
+21057|39.46|-76.52|Glen Arm|MD
+21060|39.17|-76.58|Glen Burnie|MD
+21061|39.16|-76.63|Glen Burnie|MD
+21062|38.97|-76.59|Glen Burnie|MD
+21065|39.49|-76.65|Hunt Valley|MD
+21071|39.48|-76.81|Glyndon|MD
+21074|39.61|-76.86|Hampstead|MD
+21075|39.21|-76.75|Elkridge|MD
+21076|39.16|-76.72|Hanover|MD
+21077|39.16|-76.70|Harmans|MD
+21078|39.55|-76.12|Havre De Grace|MD
+21082|39.47|-76.47|Hydes|MD
+21084|39.62|-76.47|Jarrettsville|MD
+21085|39.42|-76.35|Joppa|MD
+21087|39.46|-76.41|Kingsville|MD
+21088|39.72|-76.84|Lineboro|MD
+21090|39.21|-76.67|Linthicum Heights|MD
+21092|39.47|-76.52|Long Green|MD
+21093|39.43|-76.65|Lutherville Timonium|MD
+21094|39.44|-76.59|Lutherville Timonium|MD
+21098|39.19|-76.72|Hanover|MD
+21102|39.67|-76.89|Manchester|MD
+21104|39.33|-76.91|Marriottsville|MD
+21105|39.71|-76.66|Maryland Line|MD
+21106|38.89|-76.51|Mayo|MD
+21108|39.10|-76.62|Millersville|MD
+21111|39.57|-76.60|Monkton|MD
+21113|39.08|-76.70|Odenton|MD
+21114|39.01|-76.68|Crofton|MD
+21117|39.43|-76.78|Owings Mills|MD
+21120|39.64|-76.67|Parkton|MD
+21122|39.12|-76.50|Pasadena|MD
+21123|38.97|-76.59|Pasadena|MD
+21128|39.40|-76.45|Perry Hall|MD
+21130|39.47|-76.21|Perryman|MD
+21131|39.48|-76.58|Phoenix|MD
+21132|39.70|-76.41|Pylesville|MD
+21133|39.37|-76.80|Randallstown|MD
+21136|39.46|-76.81|Reisterstown|MD
+21139|39.41|-76.65|Riderwood|MD
+21140|38.95|-76.59|Riva|MD
+21144|39.13|-76.70|Severn|MD
+21146|39.08|-76.56|Severna Park|MD
+21150|39.24|-76.94|Simpsonville|MD
+21152|39.55|-76.68|Sparks Glencoe|MD
+21153|39.41|-76.71|Stevenson|MD
+21154|39.66|-76.37|Street|MD
+21155|39.57|-76.80|Upperco|MD
+21156|39.44|-76.40|Upper Falls|MD
+21157|39.56|-76.98|Westminster|MD
+21158|39.61|-77.03|Westminster|MD
+21160|39.71|-76.32|Whiteford|MD
+21161|39.66|-76.57|White Hall|MD
+21162|39.39|-76.41|White Marsh|MD
+21163|39.35|-76.85|Woodstock|MD
+21201|39.29|-76.63|Baltimore|MD
+21202|39.30|-76.61|Baltimore|MD
+21203|39.28|-76.62|Baltimore|MD
+21204|39.41|-76.60|Towson|MD
+21205|39.30|-76.58|Baltimore|MD
+21206|39.34|-76.54|Baltimore|MD
+21207|39.33|-76.73|Gwynn Oak|MD
+21208|39.38|-76.73|Pikesville|MD
+21209|39.37|-76.67|Baltimore|MD
+21210|39.35|-76.63|Baltimore|MD
+21211|39.33|-76.63|Baltimore|MD
+21212|39.36|-76.61|Baltimore|MD
+21213|39.31|-76.58|Baltimore|MD
+21214|39.35|-76.56|Baltimore|MD
+21215|39.34|-76.68|Baltimore|MD
+21216|39.31|-76.67|Baltimore|MD
+21217|39.31|-76.64|Baltimore|MD
+21218|39.33|-76.60|Baltimore|MD
+21219|39.23|-76.45|Sparrows Point|MD
+21220|39.34|-76.42|Middle River|MD
+21221|39.31|-76.45|Essex|MD
+21222|39.27|-76.49|Dundalk|MD
+21223|39.29|-76.65|Baltimore|MD
+21224|39.29|-76.56|Baltimore|MD
+21225|39.23|-76.62|Brooklyn|MD
+21226|39.21|-76.56|Curtis Bay|MD
+21227|39.23|-76.70|Halethorpe|MD
+21228|39.28|-76.74|Catonsville|MD
+21229|39.29|-76.69|Baltimore|MD
+21230|39.26|-76.62|Baltimore|MD
+21231|39.29|-76.59|Baltimore|MD
+21233|39.28|-76.62|Baltimore|MD
+21234|39.39|-76.54|Parkville|MD
+21235|39.28|-76.62|Baltimore|MD
+21236|39.39|-76.49|Nottingham|MD
+21237|39.34|-76.50|Rosedale|MD
+21239|39.36|-76.59|Baltimore|MD
+21240|39.18|-76.67|Baltimore|MD
+21241|39.28|-76.62|Baltimore|MD
+21244|39.33|-76.78|Windsor Mill|MD
+21250|39.26|-76.71|Baltimore|MD
+21251|39.44|-76.59|Baltimore|MD
+21252|39.40|-76.60|Towson|MD
+21260|39.35|-76.70|Baltimore|MD
+21261|39.30|-76.45|Essex|MD
+21263|39.28|-76.62|Baltimore|MD
+21264|39.28|-76.62|Baltimore|MD
+21265|39.29|-76.60|Baltimore|MD
+21268|39.21|-76.72|Baltimore|MD
+21270|39.28|-76.62|Baltimore|MD
+21273|39.28|-76.62|Baltimore|MD
+21274|39.29|-76.60|Baltimore|MD
+21275|39.28|-76.62|Baltimore|MD
+21278|39.28|-76.62|Baltimore|MD
+21279|39.28|-76.62|Baltimore|MD
+21280|39.28|-76.62|Baltimore|MD
+21281|39.28|-76.62|Baltimore|MD
+21282|39.37|-76.72|Baltimore|MD
+21283|39.29|-76.61|Baltimore|MD
+21284|39.40|-76.60|Baltimore|MD
+21285|39.40|-76.60|Baltimore|MD
+21286|39.41|-76.58|Towson|MD
+21287|39.30|-76.59|Baltimore|MD
+21288|39.28|-76.62|Baltimore|MD
+21289|39.28|-76.62|Baltimore|MD
+21290|39.29|-76.62|Baltimore|MD
+21297|39.28|-76.62|Baltimore|MD
+21298|39.28|-76.62|Baltimore|MD
+21401|38.99|-76.55|Annapolis|MD
+21402|38.99|-76.47|Annapolis|MD
+21403|38.95|-76.49|Annapolis|MD
+21404|38.98|-76.49|Annapolis|MD
+21405|39.03|-76.55|Annapolis|MD
+21409|39.04|-76.44|Annapolis|MD
+21411|38.97|-76.59|Annapolis|MD
+21412|38.97|-76.59|Annapolis|MD
+21501|39.65|-78.76|Cumberland|MD
+21502|39.60|-78.84|Cumberland|MD
+21503|39.65|-78.76|Cumberland|MD
+21504|39.58|-78.69|Cumberland|MD
+21505|39.59|-78.84|Cumberland|MD
+21520|39.64|-79.31|Accident|MD
+21521|39.53|-79.03|Barton|MD
+21522|39.60|-79.22|Bittinger|MD
+21523|39.49|-79.08|Bloomington|MD
+21524|39.70|-78.80|Corriganville|MD
+21528|39.65|-78.90|Eckhart Mines|MD
+21529|39.71|-78.78|Ellerslie|MD
+21530|39.70|-78.57|Flintstone|MD
+21531|39.67|-79.42|Friendsville|MD
+21532|39.65|-78.93|Frostburg|MD
+21536|39.66|-79.12|Grantsville|MD
+21538|39.42|-79.22|Kitzmiller|MD
+21539|39.58|-78.99|Lonaconing|MD
+21540|39.48|-79.06|Luke|MD
+21541|39.57|-79.38|Mc Henry|MD
+21542|39.59|-78.95|Midland|MD
+21543|39.63|-78.95|Midlothian|MD
+21545|39.70|-78.87|Mount Savage|MD
+21550|39.43|-79.32|Oakland|MD
+21555|39.58|-78.60|Oldtown|MD
+21556|39.57|-78.84|Pinto|MD
+21557|39.52|-78.91|Rawlings|MD
+21560|39.57|-78.72|Spring Gap|MD
+21561|39.48|-79.24|Swanton|MD
+21562|39.49|-79.01|Westernport|MD
+21601|38.78|-76.08|Easton|MD
+21606|38.77|-76.07|Easton|MD
+21607|39.13|-75.86|Barclay|MD
+21609|38.74|-75.96|Bethlehem|MD
+21610|39.37|-76.06|Betterton|MD
+21612|38.75|-76.28|Bozman|MD
+21613|38.56|-76.09|Cambridge|MD
+21617|39.06|-76.05|Centreville|MD
+21619|38.96|-76.28|Chester|MD
+21620|39.21|-76.08|Chestertown|MD
+21622|38.43|-76.17|Church Creek|MD
+21623|39.15|-75.99|Church Hill|MD
+21624|38.84|-76.27|Claiborne|MD
+21625|38.87|-76.00|Cordova|MD
+21626|38.33|-76.11|Crapo|MD
+21627|38.24|-76.05|Crocheron|MD
+21628|39.23|-75.92|Crumpton|MD
+21629|38.86|-75.84|Denton|MD
+21631|38.59|-75.96|East New Market|MD
+21632|38.71|-75.78|Federalsburg|MD
+21634|38.32|-76.22|Fishing Creek|MD
+21635|39.34|-75.87|Galena|MD
+21636|39.02|-75.79|Goldsboro|MD
+21638|38.95|-76.20|Grasonville|MD
+21639|38.96|-75.81|Greensboro|MD
+21640|39.07|-75.79|Henderson|MD
+21641|38.92|-75.94|Hillsboro|MD
+21643|38.64|-75.86|Hurlock|MD
+21644|39.12|-75.88|Ingleside|MD
+21645|39.30|-75.98|Kennedyville|MD
+21647|38.82|-76.28|Mcdaniel|MD
+21648|38.48|-76.24|Madison|MD
+21649|39.11|-75.76|Marydel|MD
+21650|39.31|-75.82|Massey|MD
+21651|39.27|-75.90|Millington|MD
+21652|38.72|-76.28|Neavitt|MD
+21653|38.75|-76.18|Newcomb|MD
+21654|38.69|-76.15|Oxford|MD
+21655|38.75|-75.92|Preston|MD
+21656|39.03|-76.09|Price|MD
+21657|38.95|-75.98|Queen Anne|MD
+21658|39.00|-76.14|Queenstown|MD
+21659|38.60|-75.77|Rhodesdale|MD
+21660|38.96|-75.88|Ridgely|MD
+21661|39.13|-76.23|Rock Hall|MD
+21662|38.71|-76.21|Royal Oak|MD
+21663|38.78|-76.22|Saint Michaels|MD
+21664|38.61|-75.95|Secretary|MD
+21665|38.74|-76.33|Sherwood|MD
+21666|38.94|-76.34|Stevensville|MD
+21667|39.33|-76.05|Still Pond|MD
+21668|39.18|-75.85|Sudlersville|MD
+21669|38.46|-76.30|Taylors Island|MD
+21670|39.14|-75.77|Templeville|MD
+21671|38.71|-76.34|Tilghman|MD
+21672|38.27|-76.06|Toddville|MD
+21673|38.66|-76.05|Trappe|MD
+21675|38.29|-76.09|Wingate|MD
+21676|38.78|-76.30|Wittman|MD
+21677|38.50|-76.18|Woolford|MD
+21678|39.30|-76.10|Worton|MD
+21679|38.93|-76.08|Wye Mills|MD
+21681|38.94|-75.88|Nationwide Fulfill Systems|MD
+21682|38.94|-75.88|Ridgely|MD
+21683|38.94|-75.88|Ridgely|MD
+21684|38.94|-75.88|Nationwide Fulfill Systems|MD
+21685|38.94|-75.88|Nationwide Fulfill Systems|MD
+21686|38.94|-75.88|Nationwide Fulfill Systems|MD
+21687|38.94|-75.88|Nationwide Fulfill Systems|MD
+21688|38.94|-75.88|Ridgely|MD
+21690|39.03|-76.09|Chestertown|MD
+21701|39.45|-77.33|Frederick|MD
+21702|39.49|-77.46|Frederick|MD
+21703|39.36|-77.46|Frederick|MD
+21704|39.35|-77.38|Frederick|MD
+21705|39.41|-77.41|Frederick|MD
+21709|39.47|-77.39|Frederick|MD
+21710|39.29|-77.46|Adamstown|MD
+21711|39.65|-78.01|Big Pool|MD
+21713|39.55|-77.70|Boonsboro|MD
+21714|39.42|-77.51|Braddock Heights|MD
+21715|39.39|-77.66|Brownsville|MD
+21716|39.32|-77.62|Brunswick|MD
+21717|39.33|-77.43|Buckeystown|MD
+21718|39.39|-77.63|Burkittsville|MD
+21719|39.70|-77.50|Cascade|MD
+21720|39.65|-77.58|Cavetown|MD
+21721|39.64|-77.64|Chewsville|MD
+21722|39.67|-77.91|Clear Spring|MD
+21723|39.32|-77.01|Cooksville|MD
+21727|39.69|-77.34|Emmitsburg|MD
+21733|39.56|-77.76|Fairplay|MD
+21734|39.61|-77.70|Funkstown|MD
+21737|39.25|-77.02|Glenelg|MD
+21738|39.28|-77.01|Glenwood|MD
+21740|39.63|-77.74|Hagerstown|MD
+21741|39.64|-77.72|Hagerstown|MD
+21742|39.66|-77.69|Hagerstown|MD
+21746|39.56|-77.72|Hagerstown|MD
+21747|39.64|-77.72|Hagerstown|MD
+21748|39.63|-77.71|Hagerstown|MD
+21749|39.64|-77.72|Hagerstown|MD
+21750|39.70|-78.18|Hancock|MD
+21754|39.33|-77.30|Ijamsville|MD
+21755|39.37|-77.54|Jefferson|MD
+21756|39.46|-77.69|Keedysville|MD
+21757|39.57|-77.28|Keymar|MD
+21758|39.35|-77.65|Knoxville|MD
+21759|39.57|-77.29|Ladiesburg|MD
+21762|39.48|-77.25|Libertytown|MD
+21765|39.34|-77.07|Lisbon|MD
+21766|39.69|-78.38|Little Orleans|MD
+21767|39.70|-77.75|Maugansville|MD
+21769|39.44|-77.55|Middletown|MD
+21770|39.35|-77.25|Monrovia|MD
+21771|39.39|-77.17|Mount Airy|MD
+21773|39.53|-77.55|Myersville|MD
+21774|39.41|-77.28|New Market|MD
+21775|39.56|-77.29|New Midway|MD
+21776|39.52|-77.10|New Windsor|MD
+21777|39.28|-77.53|Point Of Rocks|MD
+21778|39.61|-77.33|Rocky Ridge|MD
+21779|39.44|-77.66|Rohrersville|MD
+21780|39.68|-77.47|Sabillasville|MD
+21781|39.57|-77.76|Saint James|MD
+21782|39.44|-77.75|Sharpsburg|MD
+21783|39.65|-77.57|Smithsburg|MD
+21784|39.46|-76.97|Sykesville|MD
+21787|39.67|-77.17|Taneytown|MD
+21788|39.61|-77.40|Thurmont|MD
+21790|39.27|-77.51|Tuscarora|MD
+21791|39.58|-77.13|Union Bridge|MD
+21792|39.47|-77.19|Unionville|MD
+21793|39.48|-77.35|Walkersville|MD
+21794|39.29|-76.97|West Friendship|MD
+21795|39.59|-77.81|Williamsport|MD
+21797|39.35|-77.06|Woodbine|MD
+21798|39.53|-77.30|Woodsboro|MD
+21801|38.38|-75.63|Salisbury|MD
+21802|38.39|-75.63|Salisbury|MD
+21803|38.39|-75.63|Salisbury|MD
+21804|38.35|-75.53|Salisbury|MD
+21810|38.29|-75.69|Allen|MD
+21811|38.35|-75.19|Berlin|MD
+21813|38.43|-75.19|Bishopville|MD
+21814|38.30|-75.89|Bivalve|MD
+21817|37.98|-75.84|Crisfield|MD
+21821|38.15|-75.95|Deal Island|MD
+21822|38.28|-75.65|Eden|MD
+21824|37.99|-76.04|Ewell|MD
+21826|38.32|-75.62|Fruitland|MD
+21829|38.10|-75.39|Girdletree|MD
+21830|38.40|-75.70|Hebron|MD
+21835|38.54|-75.96|Linkwood|MD
+21836|38.12|-75.76|Manokin|MD
+21837|38.49|-75.74|Mardela Springs|MD
+21838|38.03|-75.76|Marion Station|MD
+21840|38.27|-75.90|Nanticoke|MD
+21841|38.25|-75.29|Newark|MD
+21842|38.34|-75.08|Ocean City|MD
+21843|38.34|-75.08|Ocean City|MD
+21849|38.39|-75.47|Parsonsburg|MD
+21850|38.38|-75.41|Pittsville|MD
+21851|38.07|-75.56|Pocomoke City|MD
+21852|38.33|-75.38|Powellville|MD
+21853|38.19|-75.71|Princess Anne|MD
+21856|38.33|-75.79|Quantico|MD
+21857|38.04|-75.66|Rehobeth|MD
+21861|38.54|-75.72|Sharptown|MD
+21862|38.40|-75.22|Showell|MD
+21863|38.19|-75.41|Snow Hill|MD
+21864|38.05|-75.41|Stockton|MD
+21865|38.28|-75.85|Tyaskin|MD
+21866|37.97|-76.02|Tylerton|MD
+21867|38.10|-75.79|Upper Fairmount|MD
+21869|38.48|-75.87|Vienna|MD
+21871|38.10|-75.74|Westover|MD
+21872|38.41|-75.28|Whaleyville|MD
+21874|38.39|-75.36|Willards|MD
+21875|38.44|-75.56|Delmar|MD
+21890|38.09|-75.89|Westover|MD
+21901|39.60|-75.95|North East|MD
+21902|39.55|-76.07|Perry Point|MD
+21903|39.56|-76.06|Perryville|MD
+21904|39.62|-76.06|Port Deposit|MD
+21911|39.69|-76.05|Rising Sun|MD
+21912|39.43|-75.80|Warwick|MD
+21913|39.40|-75.87|Cecilton|MD
+21914|39.57|-75.98|Charlestown|MD
+21915|39.51|-75.84|Chesapeake City|MD
+21916|39.65|-75.87|Childs|MD
+21917|39.67|-76.09|Colora|MD
+21918|39.68|-76.16|Conowingo|MD
+21919|39.43|-75.94|Earleville|MD
+21920|39.66|-75.83|Elk Mills|MD
+21921|39.63|-75.85|Elkton|MD
+21922|39.61|-75.83|Elkton|MD
+21930|39.37|-75.88|Georgetown|MD
+22003|38.83|-77.21|Annandale|VA
+22009|38.83|-77.29|Burke|VA
+22015|38.79|-77.28|Burke|VA
+22025|38.60|-77.34|Dumfries|VA
+22026|38.57|-77.29|Dumfries|VA
+22027|38.90|-77.22|Dunn Loring|VA
+22030|38.85|-77.32|Fairfax|VA
+22031|38.86|-77.26|Fairfax|VA
+22032|38.82|-77.29|Fairfax|VA
+22033|38.88|-77.39|Fairfax|VA
+22034|38.83|-77.29|Fairfax|VA
+22035|38.86|-77.36|Fairfax|VA
+22036|38.74|-77.08|Fairfax|VA
+22037|38.83|-77.29|Fairfax|VA
+22038|38.85|-77.30|Fairfax|VA
+22039|38.76|-77.31|Fairfax Station|VA
+22040|38.88|-77.17|Falls Church|VA
+22041|38.85|-77.14|Falls Church|VA
+22042|38.86|-77.19|Falls Church|VA
+22043|38.90|-77.19|Falls Church|VA
+22044|38.86|-77.15|Falls Church|VA
+22046|38.89|-77.18|Falls Church|VA
+22047|38.86|-77.22|Aaa|VA
+22060|38.69|-77.14|Fort Belvoir|VA
+22066|39.00|-77.31|Great Falls|VA
+22067|38.96|-77.23|Greenway|VA
+22079|38.69|-77.20|Lorton|VA
+22081|38.87|-77.23|Merrifield|VA
+22082|38.87|-77.23|Merrifield|VA
+22092|38.96|-77.38|U S Geological Survey|VA
+22093|39.04|-77.48|Ashburn|VA
+22095|38.97|-77.39|Herndon|VA
+22096|38.83|-77.29|Reston|VA
+22101|38.93|-77.17|Mc Lean|VA
+22102|38.95|-77.23|Mc Lean|VA
+22103|38.83|-77.29|West Mclean|VA
+22106|38.93|-77.18|Mc Lean|VA
+22107|38.93|-77.18|Mc Lean|VA
+22108|38.93|-77.18|Mc Lean|VA
+22109|38.93|-77.18|Mc Lean|VA
+22116|38.87|-77.23|Merrifield|VA
+22118|38.83|-77.29|Merrifield|VA
+22119|38.83|-77.29|Merrifield|VA
+22120|38.87|-77.22|Continental Telephone|VA
+22121|38.72|-77.11|Mount Vernon|VA
+22122|38.74|-77.19|Newington|VA
+22124|38.89|-77.32|Oakton|VA
+22125|38.68|-77.26|Occoquan|VA
+22134|38.53|-77.34|Quantico|VA
+22135|38.52|-77.29|Quantico|VA
+22150|38.78|-77.19|Springfield|VA
+22151|38.80|-77.21|Springfield|VA
+22152|38.78|-77.23|Springfield|VA
+22153|38.74|-77.24|Springfield|VA
+22156|38.83|-77.29|Springfield|VA
+22158|38.83|-77.29|Springfield|VA
+22159|38.83|-77.29|Springfield|VA
+22160|38.83|-77.29|Springfield|VA
+22161|38.79|-77.19|Springfield|VA
+22172|38.55|-77.32|Triangle|VA
+22180|38.89|-77.25|Vienna|VA
+22181|38.90|-77.29|Vienna|VA
+22182|38.93|-77.26|Vienna|VA
+22183|38.83|-77.29|Vienna|VA
+22184|38.90|-77.26|National Wildlife Assoc|VA
+22185|38.83|-77.29|Vienna|VA
+22191|38.64|-77.27|Woodbridge|VA
+22192|38.68|-77.32|Woodbridge|VA
+22193|38.64|-77.35|Woodbridge|VA
+22194|38.66|-77.25|Woodbridge|VA
+22195|38.66|-77.25|Woodbridge|VA
+22199|38.70|-77.23|Lorton|VA
+22201|38.89|-77.09|Arlington|VA
+22202|38.86|-77.06|Arlington|VA
+22203|38.87|-77.11|Arlington|VA
+22204|38.86|-77.10|Arlington|VA
+22205|38.88|-77.14|Arlington|VA
+22206|38.84|-77.09|Arlington|VA
+22207|38.90|-77.13|Arlington|VA
+22209|38.89|-77.08|Arlington|VA
+22210|38.88|-77.11|Arlington|VA
+22211|38.89|-77.08|Fort Myer|VA
+22212|38.88|-77.11|Arlington|VA
+22213|38.90|-77.16|Arlington|VA
+22214|38.87|-77.07|Arlington|VA
+22215|38.88|-77.11|Arlington|VA
+22216|38.88|-77.11|Arlington|VA
+22217|38.88|-77.11|Arlington|VA
+22218|38.88|-77.09|Arlington|VA
+22219|38.88|-77.11|Arlington|VA
+22222|38.87|-77.10|Arlington|VA
+22223|38.88|-77.09|Marine Corps Institute|VA
+22225|38.88|-77.11|Arlington|VA
+22226|38.88|-77.10|Arlington|VA
+22227|38.88|-77.11|Arlington|VA
+22229|38.89|-77.07|Shared Firm Zip|VA
+22230|38.88|-77.11|Arlington|VA
+22234|38.89|-77.07|Arlington|VA
+22240|38.86|-77.05|Arlington|VA
+22241|38.88|-77.11|Arlington|VA
+22242|38.85|-77.05|Arlington|VA
+22243|38.86|-77.05|Arlington|VA
+22244|38.85|-77.05|Arlington|VA
+22245|38.85|-77.05|Arlington|VA
+22246|38.88|-77.11|Arlington|VA
+22301|38.82|-77.06|Alexandria|VA
+22302|38.83|-77.09|Alexandria|VA
+22303|38.79|-77.08|Alexandria|VA
+22304|38.81|-77.12|Alexandria|VA
+22305|38.84|-77.06|Alexandria|VA
+22306|38.76|-77.09|Alexandria|VA
+22307|38.77|-77.07|Alexandria|VA
+22308|38.73|-77.06|Alexandria|VA
+22309|38.72|-77.11|Alexandria|VA
+22310|38.78|-77.12|Alexandria|VA
+22311|38.83|-77.12|Alexandria|VA
+22312|38.82|-77.15|Alexandria|VA
+22313|38.82|-77.09|Alexandria|VA
+22314|38.81|-77.05|Alexandria|VA
+22315|38.76|-77.15|Alexandria|VA
+22320|38.80|-77.05|Alexandria|VA
+22321|38.80|-77.05|Alexandria|VA
+22331|38.80|-77.07|Alexandria|VA
+22332|38.80|-77.07|Alexandria|VA
+22333|38.82|-77.09|Alexandria|VA
+22334|38.82|-77.09|Alexandria|VA
+22336|38.80|-77.04|Alexandria|VA
+22350|38.80|-77.05|Alexandria|VA
+22401|38.30|-77.48|Fredericksburg|VA
+22402|38.30|-77.49|Fredericksburg|VA
+22403|38.42|-77.46|Fredericksburg|VA
+22404|38.30|-77.46|Fredericksburg|VA
+22405|38.34|-77.44|Fredericksburg|VA
+22406|38.38|-77.53|Fredericksburg|VA
+22407|38.27|-77.55|Fredericksburg|VA
+22408|38.25|-77.47|Fredericksburg|VA
+22412|38.18|-77.66|Fredericksburg|VA
+22427|38.01|-77.18|Bowling Green|VA
+22428|38.05|-77.35|Bowling Green|VA
+22430|38.39|-77.37|Brooke|VA
+22432|37.87|-76.35|Burgess|VA
+22433|38.34|-77.87|Burr Hill|VA
+22435|37.98|-76.57|Callao|VA
+22436|37.98|-76.96|Caret|VA
+22437|37.79|-76.75|Center Cross|VA
+22438|38.02|-76.97|Champlain|VA
+22442|38.14|-76.64|Coles Point|VA
+22443|38.18|-77.00|Colonial Beach|VA
+22446|38.20|-77.39|Corbin|VA
+22448|38.34|-77.04|Dahlgren|VA
+22451|38.23|-77.22|Dogue|VA
+22454|37.85|-76.85|Dunnsville|VA
+22456|37.91|-76.37|Edwardsville|VA
+22460|37.87|-76.61|Farnham|VA
+22463|38.47|-77.46|Garrisonville|VA
+22469|38.06|-76.66|Hague|VA
+22471|38.40|-77.58|Hartwood|VA
+22472|37.95|-76.64|Haynesville|VA
+22473|37.91|-76.42|Heathsville|VA
+22476|38.03|-77.06|Hustle|VA
+22480|37.66|-76.42|Irvington|VA
+22481|38.21|-77.14|Jersey|VA
+22482|37.72|-76.38|Kilmarnock|VA
+22485|38.28|-77.13|King George|VA
+22488|38.05|-76.59|Kinsale|VA
+22501|38.02|-77.52|Ladysmith|VA
+22503|37.74|-76.50|Lancaster|VA
+22504|37.77|-76.71|Laneview|VA
+22507|37.76|-76.51|Lively|VA
+22508|38.34|-77.77|Locust Grove|VA
+22509|38.08|-77.05|Loretto|VA
+22511|37.98|-76.50|Lottsburg|VA
+22513|37.73|-76.48|Merry Point|VA
+22514|38.01|-77.32|Milford|VA
+22517|37.73|-76.54|Mollusk|VA
+22520|38.11|-76.78|Montross|VA
+22523|37.79|-76.61|Morattico|VA
+22524|38.12|-76.68|Mount Holly|VA
+22526|38.27|-77.06|Ninde|VA
+22528|37.79|-76.55|Nuttsville|VA
+22529|38.02|-76.69|Oldhams|VA
+22530|37.91|-76.29|Ophelia|VA
+22534|38.06|-77.66|Partlow|VA
+22535|38.16|-77.18|Port Royal|VA
+22538|38.21|-77.25|Rappahannock Academy|VA
+22539|37.86|-76.28|Reedville|VA
+22542|38.29|-77.92|Rhoadesville|VA
+22544|38.18|-77.06|Rollins Fork|VA
+22545|38.51|-77.54|Ruby|VA
+22546|37.95|-77.47|Ruther Glen|VA
+22547|38.27|-77.17|Sealston|VA
+22548|37.82|-76.70|Sharps|VA
+22551|38.16|-77.69|Spotsylvania|VA
+22552|38.01|-77.23|Sparta|VA
+22553|38.27|-77.64|Spotsylvania|VA
+22554|38.46|-77.43|Stafford|VA
+22555|38.42|-77.41|Stafford|VA
+22556|38.47|-77.51|Stafford|VA
+22558|38.15|-76.84|Stratford|VA
+22560|37.91|-76.91|Tappahannock|VA
+22565|38.14|-77.52|Thornburg|VA
+22567|38.24|-77.92|Unionville|VA
+22570|37.95|-76.62|Village|VA
+22572|37.97|-76.77|Warsaw|VA
+22576|37.68|-76.43|Weems|VA
+22577|38.07|-76.55|Sandy Point|VA
+22578|37.69|-76.36|White Stone|VA
+22579|37.80|-76.36|Wicomico Church|VA
+22580|38.08|-77.44|Woodford|VA
+22581|38.12|-76.79|Zacata|VA
+22601|39.19|-78.18|Winchester|VA
+22602|39.15|-78.27|Winchester|VA
+22603|39.26|-78.20|Winchester|VA
+22604|39.17|-78.17|Winchester|VA
+22610|38.82|-78.28|Bentonville|VA
+22611|39.15|-77.97|Berryville|VA
+22620|39.07|-78.02|Boyce|VA
+22622|39.25|-78.07|Brucetown|VA
+22623|38.85|-78.14|Chester Gap|VA
+22624|39.27|-78.10|Clear Brook|VA
+22625|39.37|-78.31|Cross Junction|VA
+22626|38.98|-78.40|Fishers Hill|VA
+22627|38.76|-78.10|Flint Hill|VA
+22630|38.93|-78.18|Front Royal|VA
+22637|39.29|-78.34|Gore|VA
+22639|38.83|-77.99|Hume|VA
+22640|38.81|-78.12|Huntly|VA
+22641|39.08|-78.39|Strasburg|VA
+22642|38.88|-78.05|Linden|VA
+22643|38.90|-78.00|Markham|VA
+22644|38.94|-78.47|Maurertown|VA
+22645|39.04|-78.28|Middletown|VA
+22646|39.07|-78.04|Millwood|VA
+22649|39.00|-78.25|Middletown|VA
+22650|38.76|-78.39|Rileyville|VA
+22652|38.84|-78.43|Fort Valley|VA
+22654|39.09|-78.43|Star Tannery|VA
+22655|39.08|-78.19|Stephens City|VA
+22656|39.20|-78.09|Stephenson|VA
+22657|38.99|-78.34|Strasburg|VA
+22660|38.95|-78.43|Toms Brook|VA
+22663|39.06|-78.11|White Post|VA
+22664|38.89|-78.52|Woodstock|VA
+22701|38.51|-77.99|Culpeper|VA
+22709|38.33|-78.24|Aroda|VA
+22711|38.45|-78.28|Banco|VA
+22712|38.55|-77.76|Bealeton|VA
+22713|38.54|-78.14|Boston|VA
+22714|38.51|-77.90|Brandy Station|VA
+22715|38.41|-78.17|Brightwood|VA
+22716|38.60|-78.12|Castleton|VA
+22718|38.47|-77.82|Elkwood|VA
+22719|38.51|-78.26|Etlan|VA
+22720|38.47|-77.64|Goldvein|VA
+22721|38.39|-78.28|Graves Mill|VA
+22722|38.45|-78.25|Haywood|VA
+22723|38.35|-78.38|Hood|VA
+22724|38.63|-77.91|Jeffersonton|VA
+22725|38.43|-78.27|Leon|VA
+22726|38.40|-77.83|Lignum|VA
+22727|38.37|-78.30|Madison|VA
+22728|38.57|-77.71|Midland|VA
+22729|38.37|-78.01|Mitchells|VA
+22730|38.37|-78.16|Oakpark|VA
+22731|38.34|-78.26|Pratts|VA
+22732|38.31|-78.19|Radiant|VA
+22733|38.34|-78.05|Rapidan|VA
+22734|38.53|-77.80|Remington|VA
+22735|38.46|-78.16|Reva|VA
+22736|38.39|-77.72|Richardsville|VA
+22737|38.59|-78.03|Rixeyville|VA
+22738|38.32|-78.30|Rochelle|VA
+22739|38.51|-77.60|Somerville|VA
+22740|38.62|-78.25|Sperryville|VA
+22741|38.44|-77.88|Stevensburg|VA
+22742|38.47|-77.70|Sumerduck|VA
+22743|38.50|-78.32|Syria|VA
+22746|38.65|-78.03|Viewtown|VA
+22747|38.71|-78.16|Washington|VA
+22748|38.36|-78.35|Wolftown|VA
+22749|38.65|-78.17|Woodville|VA
+22801|38.45|-78.87|Harrisonburg|VA
+22802|38.49|-78.82|Harrisonburg|VA
+22803|38.45|-78.87|Harrisonburg|VA
+22807|38.44|-78.87|Harrisonburg|VA
+22810|38.81|-78.78|Basye|VA
+22811|38.79|-78.97|Bergton|VA
+22812|38.39|-78.99|Bridgewater|VA
+22815|38.61|-78.79|Broadway|VA
+22820|38.75|-79.00|Criders|VA
+22821|38.47|-79.08|Dayton|VA
+22824|38.84|-78.60|Edinburg|VA
+22827|38.40|-78.63|Elkton|VA
+22830|38.63|-78.94|Fulks Run|VA
+22831|38.57|-79.09|Hinton|VA
+22832|38.47|-78.75|Keezletown|VA
+22833|38.53|-78.86|Lacey Spring|VA
+22834|38.56|-78.90|Linville|VA
+22835|38.65|-78.46|Luray|VA
+22840|38.37|-78.74|Mc Gaheysville|VA
+22841|38.35|-78.90|Mount Crawford|VA
+22842|38.79|-78.68|Mount Jackson|VA
+22843|38.33|-79.10|Mount Solon|VA
+22844|38.66|-78.67|New Market|VA
+22845|38.79|-78.81|Orkney Springs|VA
+22846|38.38|-78.78|Penn Laird|VA
+22847|38.72|-78.72|Quicksburg|VA
+22848|38.38|-78.89|Pleasant Valley|VA
+22849|38.50|-78.61|Shenandoah|VA
+22850|38.56|-78.92|Singers Glen|VA
+22851|38.57|-78.51|Stanley|VA
+22853|38.65|-78.77|Timberville|VA
+22901|38.09|-78.56|Charlottesville|VA
+22902|38.03|-78.48|Charlottesville|VA
+22903|38.03|-78.49|Charlottesville|VA
+22904|38.04|-78.49|Charlottesville|VA
+22905|38.04|-78.49|Charlottesville|VA
+22906|38.04|-78.49|Charlottesville|VA
+22907|38.04|-78.49|Charlottesville|VA
+22908|38.04|-78.49|Charlottesville|VA
+22909|38.02|-78.45|Charlottesville|VA
+22910|38.04|-78.49|Charlottesville|VA
+22911|38.10|-78.41|Charlottesville|VA
+22920|37.96|-78.84|Afton|VA
+22922|37.69|-78.95|Arrington|VA
+22923|38.21|-78.31|Barboursville|VA
+22924|38.00|-78.73|Batesville|VA
+22931|37.91|-78.71|Covesville|VA
+22932|38.13|-78.71|Crozet|VA
+22935|38.27|-78.56|Dyke|VA
+22936|38.16|-78.49|Earlysville|VA
+22937|37.81|-78.61|Esmont|VA
+22938|37.85|-78.76|Faber|VA
+22939|38.10|-78.99|Fishersville|VA
+22940|38.19|-78.58|Free Union|VA
+22942|38.18|-78.18|Gordonsville|VA
+22943|38.04|-78.78|Greenwood|VA
+22945|38.07|-78.60|Ivy|VA
+22946|37.86|-78.57|Keene|VA
+22947|38.05|-78.34|Keswick|VA
+22948|38.36|-78.12|Locust Dale|VA
+22949|37.79|-78.87|Lovingston|VA
+22952|37.97|-78.94|Lyndhurst|VA
+22957|38.23|-78.18|Montpelier Station|VA
+22958|37.90|-78.90|Nellysford|VA
+22959|37.93|-78.64|North Garden|VA
+22960|38.22|-78.05|Orange|VA
+22963|37.89|-78.34|Palmyra|VA
+22964|37.71|-79.02|Piney River|VA
+22965|38.33|-78.47|Quinque|VA
+22967|37.81|-78.97|Roseland|VA
+22968|38.26|-78.41|Ruckersville|VA
+22969|37.80|-78.69|Schuyler|VA
+22971|37.76|-78.81|Shipman|VA
+22972|38.20|-78.24|Somerset|VA
+22973|38.31|-78.48|Stanardsville|VA
+22974|37.96|-78.25|Troy|VA
+22976|37.84|-79.07|Tyro|VA
+22980|38.08|-78.90|Waynesboro|VA
+22987|38.12|-78.66|White Hall|VA
+22989|38.29|-78.12|Woodberry Forest|VA
+23001|37.29|-76.43|Achilles|VA
+23002|37.34|-77.98|Amelia Court House|VA
+23003|37.43|-76.60|Ark|VA
+23004|37.67|-78.39|Arvonia|VA
+23005|37.74|-77.48|Ashland|VA
+23009|37.82|-77.19|Aylett|VA
+23011|37.46|-76.83|Barhamsville|VA
+23014|37.73|-77.89|Beaumont|VA
+23015|37.90|-77.63|Beaverdam|VA
+23018|37.27|-76.46|Bena|VA
+23021|37.39|-76.36|Bohannon|VA
+23022|37.75|-78.27|Bremo Bluff|VA
+23023|37.78|-76.94|Bruington|VA
+23024|37.90|-77.80|Bumpass|VA
+23025|37.41|-76.36|Cardinal|VA
+23027|37.65|-78.14|Cartersville|VA
+23030|37.37|-77.11|Charles City|VA
+23031|37.60|-76.45|Christchurch|VA
+23032|37.67|-76.66|Church View|VA
+23035|37.50|-76.39|Cobbs Creek|VA
+23038|37.71|-78.18|Columbia|VA
+23039|37.67|-77.79|Crozier|VA
+23040|37.50|-78.26|Cumberland|VA
+23043|37.55|-76.35|Deltaville|VA
+23045|37.43|-76.26|Diggs|VA
+23047|37.84|-77.51|Doswell|VA
+23050|37.50|-76.45|Dutton|VA
+23055|37.77|-78.24|Fork Union|VA
+23056|37.45|-76.38|Foster|VA
+23058|37.53|-77.42|Glen Allen|VA
+23059|37.73|-77.55|Glen Allen|VA
+23060|37.66|-77.53|Glen Allen|VA
+23061|37.41|-76.55|Gloucester|VA
+23062|37.26|-76.50|Gloucester Point|VA
+23063|37.77|-78.01|Goochland|VA
+23064|37.50|-76.30|Grimstead|VA
+23065|37.80|-77.94|Gum Spring|VA
+23066|37.50|-76.29|Gwynn|VA
+23067|37.83|-77.99|Hadensville|VA
+23068|37.49|-76.34|Hallieford|VA
+23069|37.77|-77.32|Hanover|VA
+23070|37.55|-76.38|Hardyville|VA
+23071|37.56|-76.48|Hartfield|VA
+23072|37.29|-76.49|Hayes|VA
+23075|37.55|-77.33|Henrico|VA
+23076|37.48|-76.31|Hudgins|VA
+23079|37.73|-76.69|Jamaica|VA
+23081|37.22|-76.78|Jamestown|VA
+23083|37.32|-78.10|Jetersville|VA
+23084|37.89|-78.12|Kents Store|VA
+23085|37.67|-76.88|King And Queen Court House|VA
+23086|37.72|-77.10|King William|VA
+23089|37.42|-76.90|Lanexa|VA
+23090|37.34|-76.75|Lightfoot|VA
+23091|37.66|-76.83|Little Plymouth|VA
+23092|37.58|-76.50|Locust Hill|VA
+23093|38.01|-78.03|Louisa|VA
+23101|37.52|-77.96|Macon|VA
+23102|37.71|-77.83|Maidens|VA
+23103|37.64|-77.71|Manakin Sabot|VA
+23105|37.34|-77.94|Mannboro|VA
+23106|37.72|-77.19|Manquin|VA
+23107|37.29|-76.40|Maryus|VA
+23108|37.63|-76.71|Mascot|VA
+23109|37.44|-76.35|Mathews|VA
+23110|37.61|-76.81|Mattaponi|VA
+23111|37.63|-77.34|Mechanicsville|VA
+23112|37.43|-77.65|Midlothian|VA
+23113|37.51|-77.64|Midlothian|VA
+23114|37.48|-77.64|Midlothian|VA
+23115|37.83|-76.94|Millers Tavern|VA
+23116|37.67|-77.33|Mechanicsville|VA
+23117|38.00|-77.88|Mineral|VA
+23119|37.45|-76.28|Moon|VA
+23120|37.43|-77.76|Moseley|VA
+23123|37.66|-78.31|New Canton|VA
+23124|37.55|-77.07|New Kent|VA
+23125|37.34|-76.29|New Point|VA
+23126|37.92|-77.14|Newtown|VA
+23127|37.37|-76.77|Norge|VA
+23128|37.44|-76.42|North|VA
+23129|37.70|-77.79|Oilville|VA
+23130|37.40|-76.29|Onemo|VA
+23131|37.31|-76.52|Ordinary|VA
+23138|37.39|-76.32|Port Haywood|VA
+23139|37.54|-77.92|Powhatan|VA
+23140|37.44|-77.04|Providence Forge|VA
+23141|37.52|-77.15|Quinton|VA
+23146|37.73|-77.70|Rockville|VA
+23147|37.38|-77.03|Ruthville|VA
+23148|37.85|-77.06|Saint Stephens Church|VA
+23149|37.59|-76.59|Saluda|VA
+23150|37.52|-77.28|Sandston|VA
+23153|37.75|-77.91|Sandy Hook|VA
+23154|37.39|-76.45|Schley|VA
+23155|37.42|-76.51|Severn|VA
+23156|37.52|-76.71|Shacklefords|VA
+23160|37.65|-77.83|State Farm|VA
+23161|37.71|-76.94|Stevensville|VA
+23162|37.68|-77.29|Studley|VA
+23163|37.35|-76.32|Susan|VA
+23168|37.39|-76.83|Toano|VA
+23169|37.60|-76.46|Topping|VA
+23170|38.05|-78.07|Trevilians|VA
+23173|37.55|-77.46|University Of Richmond|VA
+23175|37.64|-76.59|Urbanna|VA
+23176|37.57|-76.43|Wake|VA
+23177|37.76|-77.02|Walkerton|VA
+23178|37.40|-76.45|Ware Neck|VA
+23180|37.71|-76.62|Water View|VA
+23181|37.56|-76.82|West Point|VA
+23183|37.36|-76.53|White Marsh|VA
+23184|37.29|-76.51|Wicomico|VA
+23185|37.27|-76.73|Williamsburg|VA
+23186|37.31|-76.75|Williamsburg|VA
+23187|37.31|-76.75|Williamsburg|VA
+23188|37.32|-76.76|Williamsburg|VA
+23190|37.48|-76.64|Woods Cross Roads|VA
+23192|37.82|-77.69|Montpelier|VA
+23218|37.52|-77.49|Richmond|VA
+23219|37.55|-77.44|Richmond|VA
+23220|37.55|-77.46|Richmond|VA
+23221|37.56|-77.48|Richmond|VA
+23222|37.57|-77.43|Richmond|VA
+23223|37.55|-77.39|Richmond|VA
+23224|37.50|-77.47|Richmond|VA
+23225|37.52|-77.50|Richmond|VA
+23226|37.58|-77.52|Richmond|VA
+23227|37.62|-77.44|Richmond|VA
+23228|37.46|-77.40|Henrico|VA
+23229|37.46|-77.40|Henrico|VA
+23230|37.59|-77.50|Richmond|VA
+23231|37.46|-77.40|Henrico|VA
+23232|37.52|-77.41|Richmond|VA
+23233|37.46|-77.40|Henrico|VA
+23234|37.44|-77.48|Richmond|VA
+23235|37.51|-77.56|Richmond|VA
+23236|37.48|-77.59|Richmond|VA
+23237|37.40|-77.46|Richmond|VA
+23238|37.52|-77.44|Henrico|VA
+23240|37.55|-77.46|Richmond|VA
+23241|37.52|-77.49|Richmond|VA
+23242|37.46|-77.40|Henrico|VA
+23249|37.52|-77.49|Richmond|VA
+23250|37.51|-77.33|Richmond|VA
+23255|37.46|-77.40|Henrico|VA
+23260|37.55|-77.46|Richmond|VA
+23261|37.55|-77.46|Richmond|VA
+23269|37.55|-77.46|Richmond|VA
+23273|37.53|-77.48|Henrico|VA
+23274|37.52|-77.49|Richmond|VA
+23276|37.52|-77.49|Richmond|VA
+23278|37.52|-77.49|Richmond|VA
+23279|37.52|-77.49|Richmond|VA
+23282|37.55|-77.46|Richmond|VA
+23284|37.55|-77.45|Richmond|VA
+23285|37.52|-77.49|Richmond|VA
+23286|37.52|-77.49|Richmond|VA
+23288|37.46|-77.40|Henrico|VA
+23289|37.53|-77.42|Richmond|VA
+23290|37.52|-77.49|Richmond|VA
+23291|37.52|-77.49|Richmond|VA
+23292|37.52|-77.49|Richmond|VA
+23293|37.52|-77.49|Richmond|VA
+23294|37.46|-77.40|Henrico|VA
+23295|37.55|-77.46|Richmond|VA
+23297|37.39|-77.56|Richmond|VA
+23298|37.54|-77.43|Richmond|VA
+23301|37.72|-75.68|Accomac|VA
+23302|37.87|-75.53|Assawoman|VA
+23303|37.91|-75.51|Atlantic|VA
+23304|37.00|-76.57|Battery Park|VA
+23306|37.56|-75.87|Belle Haven|VA
+23307|37.44|-75.88|Birdsnest|VA
+23308|37.83|-75.62|Bloxom|VA
+23310|37.28|-75.97|Cape Charles|VA
+23313|37.20|-75.95|Capeville|VA
+23314|36.95|-76.54|Carrollton|VA
+23315|36.75|-76.84|Carrsville|VA
+23316|37.29|-75.97|Cheriton|VA
+23320|36.74|-76.24|Chesapeake|VA
+23321|36.80|-76.42|Chesapeake|VA
+23322|36.64|-76.24|Chesapeake|VA
+23323|36.76|-76.34|Chesapeake|VA
+23324|36.81|-76.27|Chesapeake|VA
+23325|36.81|-76.24|Chesapeake|VA
+23326|36.78|-76.24|Chesapeake|VA
+23327|36.71|-76.28|Chesapeake|VA
+23328|36.71|-76.28|Chesapeake|VA
+23336|37.93|-75.36|Chincoteague Island|VA
+23337|37.92|-75.49|Wallops Island|VA
+23341|37.58|-75.86|Craddockville|VA
+23345|37.55|-75.88|Davis Wharf|VA
+23347|37.35|-75.95|Eastville|VA
+23350|37.51|-75.85|Exmore|VA
+23354|37.46|-75.90|Franktown|VA
+23356|38.01|-75.40|Greenbackville|VA
+23357|37.77|-75.67|Greenbush|VA
+23358|37.64|-75.86|Hacksneck|VA
+23359|37.88|-75.60|Hallwood|VA
+23389|37.66|-75.83|Harborton|VA
+23395|37.97|-75.47|Horntown|VA
+23396|37.92|-75.56|Oak Hall|VA
+23397|36.90|-76.69|Isle Of Wight|VA
+23398|37.52|-75.93|Jamesville|VA
+23399|37.92|-75.62|Jenkins Bridge|VA
+23401|37.62|-75.76|Keller|VA
+23404|37.65|-75.67|Locustville|VA
+23405|37.40|-75.91|Machipongo|VA
+23407|37.85|-75.57|Mappsville|VA
+23408|37.46|-75.85|Marionville|VA
+23409|37.87|-75.64|Mears|VA
+23410|37.64|-75.75|Melfa|VA
+23412|37.79|-75.60|Modest Town|VA
+23413|37.47|-75.86|Nassawadox|VA
+23414|37.82|-75.58|Nelsonia|VA
+23415|37.95|-75.51|New Church|VA
+23416|37.92|-75.54|Oak Hall|VA
+23417|37.71|-75.75|Onancock|VA
+23418|37.67|-75.70|Onley|VA
+23419|37.31|-75.93|Oyster|VA
+23420|37.58|-75.81|Painter|VA
+23421|37.77|-75.64|Parksley|VA
+23422|37.63|-75.81|Pungoteague|VA
+23423|37.54|-75.74|Quinby|VA
+23424|37.00|-76.56|Rescue|VA
+23426|37.92|-75.68|Sanford|VA
+23427|37.93|-75.72|Saxis|VA
+23429|37.27|-75.95|Seaview|VA
+23430|36.98|-76.64|Smithfield|VA
+23431|36.90|-76.69|Smithfield|VA
+23432|36.87|-76.56|Suffolk|VA
+23433|36.91|-76.49|Suffolk|VA
+23434|36.73|-76.59|Suffolk|VA
+23435|36.85|-76.47|Suffolk|VA
+23436|36.89|-76.51|Suffolk|VA
+23437|36.65|-76.79|Suffolk|VA
+23438|36.59|-76.69|Suffolk|VA
+23439|36.75|-76.67|Suffolk|VA
+23440|37.82|-75.99|Tangier|VA
+23441|37.71|-75.70|Tasley|VA
+23442|37.90|-75.55|Temperanceville|VA
+23443|37.19|-75.97|Townsend|VA
+23450|36.84|-76.12|Virginia Beach|VA
+23451|36.86|-76.00|Virginia Beach|VA
+23452|36.83|-76.10|Virginia Beach|VA
+23453|36.78|-76.08|Virginia Beach|VA
+23454|36.83|-76.02|Virginia Beach|VA
+23455|36.89|-76.14|Virginia Beach|VA
+23456|36.73|-76.04|Virginia Beach|VA
+23457|36.62|-76.02|Virginia Beach|VA
+23458|36.85|-75.98|Virginia Beach|VA
+23459|36.92|-76.02|Virginia Beach|VA
+23460|36.81|-76.03|Virginia Beach|VA
+23461|36.78|-75.96|Virginia Beach|VA
+23462|36.84|-76.15|Virginia Beach|VA
+23463|36.80|-76.01|Virginia Beach|VA
+23464|36.80|-76.18|Virginia Beach|VA
+23465|36.85|-76.17|Virginia Beach|VA
+23466|36.80|-76.01|Virginia Beach|VA
+23467|36.80|-76.01|Virginia Beach|VA
+23471|36.80|-76.01|Virginia Beach|VA
+23479|36.80|-76.01|Virginia Beach|VA
+23480|37.60|-75.69|Wachapreague|VA
+23482|37.53|-75.88|Wardtown|VA
+23483|37.94|-75.50|Wattsville|VA
+23486|37.52|-75.81|Willis Wharf|VA
+23487|36.84|-76.73|Windsor|VA
+23488|37.95|-75.60|Withams|VA
+23501|36.90|-76.21|Norfolk|VA
+23502|36.85|-76.21|Norfolk|VA
+23503|36.94|-76.25|Norfolk|VA
+23504|36.86|-76.27|Norfolk|VA
+23505|36.92|-76.29|Norfolk|VA
+23506|36.93|-76.24|Norfolk|VA
+23507|36.86|-76.30|Norfolk|VA
+23508|36.89|-76.30|Norfolk|VA
+23509|36.88|-76.26|Norfolk|VA
+23510|36.85|-76.29|Norfolk|VA
+23511|36.94|-76.30|Norfolk|VA
+23512|36.84|-76.28|Norfolk|VA
+23513|36.89|-76.24|Norfolk|VA
+23514|36.85|-76.29|Norfolk|VA
+23515|36.93|-76.24|Norfolk|VA
+23517|36.87|-76.29|Norfolk|VA
+23518|36.92|-76.22|Norfolk|VA
+23519|36.93|-76.24|Norfolk|VA
+23520|36.84|-76.28|Norfolk|VA
+23521|36.84|-76.28|Norfolk|VA
+23523|36.83|-76.27|Norfolk|VA
+23529|36.93|-76.24|Norfolk|VA
+23541|36.93|-76.24|Norfolk|VA
+23551|36.93|-76.24|Norfolk|VA
+23601|37.06|-76.46|Newport News|VA
+23602|37.11|-76.52|Newport News|VA
+23603|37.20|-76.58|Newport News|VA
+23604|37.16|-76.58|Fort Eustis|VA
+23605|37.02|-76.43|Newport News|VA
+23606|37.08|-76.50|Newport News|VA
+23607|36.99|-76.42|Newport News|VA
+23608|37.15|-76.54|Newport News|VA
+23609|37.20|-76.52|Newport News|VA
+23612|37.20|-76.52|Newport News|VA
+23628|37.20|-76.52|Newport News|VA
+23630|37.07|-76.39|Hampton|VA
+23651|37.02|-76.30|Fort Monroe|VA
+23661|37.01|-76.38|Hampton|VA
+23662|37.13|-76.38|Poquoson|VA
+23663|37.03|-76.32|Hampton|VA
+23664|37.06|-76.30|Hampton|VA
+23665|37.08|-76.36|Hampton|VA
+23666|37.05|-76.41|Hampton|VA
+23667|37.02|-76.33|Hampton|VA
+23668|37.02|-76.34|Hampton|VA
+23669|37.04|-76.34|Hampton|VA
+23670|37.07|-76.39|Hampton|VA
+23681|37.07|-76.39|Hampton|VA
+23690|37.23|-76.54|Yorktown|VA
+23691|37.25|-76.55|Yorktown|VA
+23692|37.17|-76.46|Yorktown|VA
+23693|37.13|-76.45|Yorktown|VA
+23694|37.22|-76.56|Lackey|VA
+23696|37.19|-76.43|Seaford|VA
+23701|36.81|-76.37|Portsmouth|VA
+23702|36.80|-76.33|Portsmouth|VA
+23703|36.87|-76.39|Portsmouth|VA
+23704|36.83|-76.31|Portsmouth|VA
+23705|36.87|-76.36|Portsmouth|VA
+23707|36.84|-76.34|Portsmouth|VA
+23708|36.84|-76.30|Portsmouth|VA
+23709|36.87|-76.36|Portsmouth|VA
+23801|37.24|-77.33|Fort Lee|VA
+23803|37.21|-77.48|Petersburg|VA
+23804|37.20|-77.39|Petersburg|VA
+23805|37.18|-77.39|Petersburg|VA
+23806|37.23|-77.39|Virginia State University|VA
+23821|36.88|-77.91|Alberta|VA
+23822|37.07|-77.65|Ammon|VA
+23824|37.09|-77.99|Blackstone|VA
+23825|37.08|-77.99|Blackstone|VA
+23827|36.60|-77.20|Boykins|VA
+23828|36.58|-77.27|Branchville|VA
+23829|36.72|-77.24|Capron|VA
+23830|37.04|-77.44|Carson|VA
+23831|37.34|-77.42|Chester|VA
+23832|37.39|-77.57|Chesterfield|VA
+23833|37.20|-77.66|Church Road|VA
+23834|37.27|-77.40|Colonial Heights|VA
+23836|37.35|-77.34|Chester|VA
+23837|36.72|-77.08|Courtland|VA
+23838|37.33|-77.63|Chesterfield|VA
+23839|37.10|-76.90|Dendron|VA
+23840|37.05|-77.64|Dewitt|VA
+23841|37.08|-77.56|Dinwiddie|VA
+23842|37.15|-77.27|Disputanta|VA
+23843|36.83|-77.79|Dolphin|VA
+23844|36.69|-77.36|Drewryville|VA
+23845|36.57|-77.99|Ebony|VA
+23846|37.07|-76.83|Elberon|VA
+23847|36.69|-77.56|Emporia|VA
+23850|37.13|-77.74|Ford|VA
+23851|36.68|-76.94|Franklin|VA
+23856|36.79|-77.72|Freeman|VA
+23857|36.59|-77.88|Gasburg|VA
+23860|37.29|-77.30|Hopewell|VA
+23866|36.91|-76.89|Ivor|VA
+23867|36.82|-77.48|Jarratt|VA
+23868|36.73|-77.81|Lawrenceville|VA
+23870|36.81|-77.47|Jarratt|VA
+23872|37.00|-77.74|Mc Kenney|VA
+23873|36.81|-77.95|Meredithville|VA
+23874|36.61|-77.11|Newsoms|VA
+23875|37.23|-77.27|Prince George|VA
+23876|36.95|-77.82|Rawlings|VA
+23878|36.78|-76.98|Sedley|VA
+23879|36.60|-77.59|Skippers|VA
+23881|37.19|-76.99|Spring Grove|VA
+23882|36.94|-77.44|Stony Creek|VA
+23883|37.13|-76.77|Surry|VA
+23884|36.92|-77.28|Sussex|VA
+23885|37.19|-77.57|Sutherland|VA
+23887|36.56|-77.84|Valentines|VA
+23888|36.98|-76.98|Wakefield|VA
+23889|36.90|-77.77|Warfield|VA
+23890|37.02|-77.11|Waverly|VA
+23891|37.05|-77.21|Waverly|VA
+23893|36.63|-77.96|White Plains|VA
+23894|37.12|-77.84|Wilsons|VA
+23897|36.84|-77.29|Yale|VA
+23898|36.84|-76.81|Zuni|VA
+23899|37.23|-76.96|Claremont|VA
+23901|37.30|-78.41|Farmville|VA
+23909|37.30|-78.39|Farmville|VA
+23915|36.72|-78.28|Baskerville|VA
+23917|36.65|-78.38|Boydton|VA
+23919|36.58|-78.11|Bracey|VA
+23920|36.73|-77.99|Brodnax|VA
+23921|37.58|-78.60|Buckingham|VA
+23922|37.20|-78.20|Burkeville|VA
+23923|37.09|-78.64|Charlotte Court House|VA
+23924|36.81|-78.46|Chase City|VA
+23927|36.62|-78.56|Clarksville|VA
+23930|37.17|-78.11|Crewe|VA
+23934|37.16|-78.65|Cullen|VA
+23936|37.41|-78.43|Dillwyn|VA
+23937|36.97|-78.56|Drakes Branch|VA
+23938|36.91|-78.01|Dundas|VA
+23939|37.32|-78.77|Evergreen|VA
+23941|36.92|-78.49|Fort Mitchell|VA
+23942|37.12|-78.31|Green Bay|VA
+23943|37.24|-78.46|Hampden Sydney|VA
+23944|36.93|-78.12|Kenbridge|VA
+23947|37.04|-78.47|Keysville|VA
+23950|36.66|-78.08|La Crosse|VA
+23952|36.93|-78.29|Lunenburg|VA
+23954|37.10|-78.39|Meherrin|VA
+23955|37.12|-78.06|Nottoway|VA
+23958|37.27|-78.65|Pamplin|VA
+23959|37.09|-78.79|Phenix|VA
+23960|37.31|-78.55|Prospect|VA
+23962|36.95|-78.71|Randolph|VA
+23963|37.19|-78.81|Red House|VA
+23964|36.77|-78.63|Red Oak|VA
+23966|37.27|-78.28|Rice|VA
+23967|36.91|-78.63|Saxe|VA
+23968|36.73|-78.53|Skipwith|VA
+23970|36.71|-78.15|South Hill|VA
+23974|36.98|-78.24|Victoria|VA
+23976|36.84|-78.60|Wylliesburg|VA
+24001|37.27|-79.96|Roanoke|VA
+24002|37.27|-79.96|Roanoke|VA
+24003|37.27|-79.96|Roanoke|VA
+24004|37.27|-79.96|Roanoke|VA
+24005|37.27|-79.96|Roanoke|VA
+24006|37.27|-79.96|Roanoke|VA
+24007|37.27|-79.96|Roanoke|VA
+24008|37.27|-79.96|Roanoke|VA
+24009|37.27|-79.96|Roanoke|VA
+24010|37.27|-79.96|Roanoke|VA
+24011|37.27|-79.94|Roanoke|VA
+24012|37.30|-79.93|Roanoke|VA
+24013|37.27|-79.92|Roanoke|VA
+24014|37.23|-79.95|Roanoke|VA
+24015|37.26|-79.98|Roanoke|VA
+24016|37.27|-79.95|Roanoke|VA
+24017|37.29|-79.99|Roanoke|VA
+24018|37.25|-80.05|Roanoke|VA
+24019|37.35|-79.91|Roanoke|VA
+24020|37.36|-79.94|Roanoke|VA
+24022|37.28|-79.93|Roanoke|VA
+24023|37.27|-79.94|Roanoke|VA
+24024|37.27|-79.96|Roanoke|VA
+24025|37.27|-79.96|Roanoke|VA
+24026|37.27|-79.96|Roanoke|VA
+24027|37.27|-79.96|Roanoke|VA
+24028|37.27|-79.96|Roanoke|VA
+24029|37.27|-79.96|Roanoke|VA
+24030|37.27|-79.96|Roanoke|VA
+24031|37.27|-79.96|Roanoke|VA
+24032|37.27|-79.96|Roanoke|VA
+24033|37.27|-79.96|Roanoke|VA
+24034|37.27|-79.96|Roanoke|VA
+24035|37.27|-79.96|Roanoke|VA
+24036|37.27|-79.96|Roanoke|VA
+24037|37.27|-79.96|Roanoke|VA
+24038|37.27|-79.96|Roanoke|VA
+24040|37.27|-79.96|Roanoke|VA
+24042|37.27|-79.94|Roanoke|VA
+24043|37.27|-79.94|Roanoke|VA
+24044|37.27|-79.94|Appalachian Pwr|VA
+24045|37.27|-79.94|Blue Cross Blue Shield|VA
+24048|37.27|-79.94|Roanoke|VA
+24050|37.56|-79.79|Roanoke|VA
+24053|36.61|-80.51|Ararat|VA
+24054|36.66|-79.71|Axton|VA
+24055|36.75|-80.01|Bassett|VA
+24058|37.20|-80.62|Belspring|VA
+24059|37.15|-80.12|Bent Mountain|VA
+24060|37.26|-80.43|Blacksburg|VA
+24061|37.18|-80.35|Blacksburg|VA
+24062|37.23|-80.41|Blacksburg|VA
+24063|37.23|-80.41|Blacksburg|VA
+24064|37.39|-79.82|Blue Ridge|VA
+24065|37.13|-79.96|Boones Mill|VA
+24066|37.55|-79.71|Buchanan|VA
+24067|37.03|-80.05|Callaway|VA
+24068|37.15|-80.42|Christiansburg|VA
+24069|36.59|-79.66|Cascade|VA
+24070|37.37|-80.13|Catawba|VA
+24072|37.04|-80.23|Check|VA
+24073|37.14|-80.42|Christiansburg|VA
+24076|36.59|-80.42|Claudville|VA
+24077|37.37|-79.91|Cloverdale|VA
+24078|36.72|-79.91|Collinsville|VA
+24079|37.06|-80.15|Copper Hill|VA
+24082|36.62|-80.13|Critz|VA
+24083|37.41|-79.92|Daleville|VA
+24084|37.11|-80.69|Dublin|VA
+24085|37.67|-79.82|Eagle Rock|VA
+24086|37.27|-80.63|Eggleston|VA
+24087|37.22|-80.23|Elliston|VA
+24088|36.92|-80.03|Ferrum|VA
+24089|36.71|-79.97|Fieldale|VA
+24090|37.49|-79.85|Fincastle|VA
+24091|36.90|-80.33|Floyd|VA
+24092|36.99|-79.77|Glade Hill|VA
+24093|37.37|-80.86|Glen Lyn|VA
+24095|37.21|-79.74|Goodview|VA
+24101|37.21|-79.81|Hardy|VA
+24102|36.84|-79.99|Henry|VA
+24104|37.14|-79.49|Huddleston|VA
+24105|36.90|-80.58|Indian Valley|VA
+24111|37.17|-80.40|Mc Coy|VA
+24112|36.69|-79.87|Martinsville|VA
+24113|36.68|-79.87|Martinsville|VA
+24114|36.68|-79.87|Martinsville|VA
+24115|36.68|-79.87|Martinsville|VA
+24120|36.73|-80.40|Meadows Of Dan|VA
+24121|37.18|-79.65|Moneta|VA
+24122|37.41|-79.72|Montvale|VA
+24124|37.32|-80.85|Narrows|VA
+24126|37.07|-80.69|Newbern|VA
+24127|37.49|-80.17|New Castle|VA
+24128|37.31|-80.51|Newport|VA
+24129|37.10|-80.61|New River|VA
+24130|37.62|-79.98|Oriskany|VA
+24131|37.57|-80.25|Paint Bank|VA
+24132|37.20|-80.62|Parrott|VA
+24133|36.67|-80.14|Patrick Springs|VA
+24134|37.30|-80.73|Pearisburg|VA
+24136|37.33|-80.60|Pembroke|VA
+24137|36.92|-79.66|Penhook|VA
+24138|37.06|-80.32|Pilot|VA
+24139|36.97|-79.48|Pittsville|VA
+24141|37.12|-80.56|Radford|VA
+24142|37.14|-80.55|Radford|VA
+24143|37.12|-80.56|Radford|VA
+24146|37.01|-79.91|Redwood|VA
+24147|37.38|-80.82|Rich Creek|VA
+24148|36.59|-79.87|Ridgeway|VA
+24149|37.03|-80.44|Riner|VA
+24150|37.37|-80.67|Ripplemead|VA
+24151|36.99|-79.88|Rocky Mount|VA
+24153|37.29|-80.07|Salem|VA
+24155|37.29|-80.07|Roanoke|VA
+24157|37.29|-80.07|Roanoke|VA
+24161|36.99|-79.56|Sandy Level|VA
+24162|37.15|-80.27|Shawsville|VA
+24165|36.60|-80.04|Spencer|VA
+24167|37.25|-80.73|Staffordsville|VA
+24168|36.73|-79.95|Stanleytown|VA
+24171|36.65|-80.24|Stuart|VA
+24174|37.36|-79.65|Thaxton|VA
+24175|37.40|-79.88|Troutville|VA
+24176|37.01|-79.69|Union Hall|VA
+24177|36.72|-80.36|Vesta|VA
+24178|37.31|-79.79|Villamont|VA
+24179|37.28|-79.88|Vinton|VA
+24184|37.08|-79.76|Wirtz|VA
+24185|36.79|-80.28|Woolwine|VA
+24201|36.62|-82.18|Bristol|VA
+24202|36.66|-82.21|Bristol|VA
+24203|36.60|-82.19|Bristol|VA
+24205|36.59|-82.18|Bristol|VA
+24209|36.60|-82.19|Bristol|VA
+24210|36.69|-82.02|Abingdon|VA
+24211|36.67|-81.96|Abingdon|VA
+24212|36.69|-81.97|Abingdon|VA
+24215|36.92|-82.80|Andover|VA
+24216|36.94|-82.80|Appalachia|VA
+24217|37.10|-82.19|Bee|VA
+24218|36.74|-83.22|Ben Hur|VA
+24219|36.86|-82.76|Big Stone Gap|VA
+24220|37.14|-82.24|Birchleaf|VA
+24221|36.64|-82.99|Blackwater|VA
+24224|36.88|-82.29|Castlewood|VA
+24225|36.95|-82.13|Cleveland|VA
+24226|37.14|-82.34|Clinchco|VA
+24228|37.16|-82.45|Clintwood|VA
+24230|36.96|-82.47|Coeburn|VA
+24236|36.64|-81.78|Damascus|VA
+24237|37.01|-82.28|Dante|VA
+24239|37.11|-82.15|Davenport|VA
+24243|36.78|-82.93|Dryden|VA
+24244|36.71|-82.83|Duffield|VA
+24245|36.82|-82.50|Dungannon|VA
+24246|36.87|-82.74|East Stone Gap|VA
+24248|36.62|-83.50|Ewing|VA
+24250|36.74|-82.61|Fort Blackmore|VA
+24251|36.65|-82.61|Gate City|VA
+24256|37.22|-82.29|Haysi|VA
+24258|36.65|-82.43|Hiltons|VA
+24260|37.04|-82.02|Honaker|VA
+24263|36.69|-83.14|Jonesville|VA
+24265|36.82|-82.98|Keokee|VA
+24266|36.88|-82.10|Lebanon|VA
+24269|37.08|-82.38|Mc Clure|VA
+24270|36.72|-82.26|Mendota|VA
+24271|36.75|-82.42|Nickelsville|VA
+24272|37.02|-82.35|Nora|VA
+24273|36.94|-82.62|Norton|VA
+24277|36.75|-83.02|Pennington Gap|VA
+24279|37.09|-82.60|Pound|VA
+24280|36.96|-81.93|Rosedale|VA
+24281|36.66|-83.35|Rose Hill|VA
+24282|36.83|-83.05|Saint Charles|VA
+24283|36.93|-82.34|Saint Paul|VA
+24290|36.61|-82.56|Weber City|VA
+24292|36.61|-81.58|Whitetop|VA
+24293|36.98|-82.59|Wise|VA
+24301|37.06|-80.77|Pulaski|VA
+24311|36.87|-81.40|Atkins|VA
+24312|36.82|-80.86|Austinville|VA
+24313|36.91|-80.81|Barren Springs|VA
+24314|37.16|-81.20|Bastian|VA
+24315|37.14|-81.02|Bland|VA
+24316|36.95|-81.67|Broadford|VA
+24317|36.60|-80.67|Cana|VA
+24318|37.00|-81.36|Ceres|VA
+24319|36.77|-81.67|Chilhowie|VA
+24322|36.81|-81.10|Cripple Creek|VA
+24323|36.88|-81.21|Crockett|VA
+24324|36.97|-80.82|Draper|VA
+24325|36.81|-80.61|Dugspur|VA
+24326|36.73|-81.19|Elk Creek|VA
+24327|36.78|-81.82|Emory|VA
+24328|36.66|-80.69|Fancy Gap|VA
+24330|36.72|-81.00|Fries|VA
+24333|36.66|-80.91|Galax|VA
+24340|36.78|-81.77|Glade Spring|VA
+24343|36.74|-80.72|Hillsville|VA
+24347|36.98|-80.67|Hiwassee|VA
+24348|36.63|-81.16|Independence|VA
+24350|36.83|-80.98|Ivanhoe|VA
+24351|36.58|-80.76|Lambsburg|VA
+24352|36.71|-80.51|Laurel Fork|VA
+24354|36.83|-81.53|Marion|VA
+24360|36.91|-80.92|Max Meadows|VA
+24361|36.76|-81.85|Meadowview|VA
+24363|36.61|-81.40|Mouth Of Wilson|VA
+24366|37.26|-81.12|Rocky Gap|VA
+24368|36.88|-81.29|Rural Retreat|VA
+24370|36.89|-81.74|Saltville|VA
+24374|36.80|-81.18|Speedwell|VA
+24375|36.77|-81.41|Sugar Grove|VA
+24377|36.98|-81.63|Tannersville|VA
+24378|36.86|-81.49|Troutdale|VA
+24380|36.87|-80.49|Willis|VA
+24381|36.79|-80.88|Woodlawn|VA
+24382|36.94|-81.09|Wytheville|VA
+24401|38.16|-79.07|Staunton|VA
+24402|38.16|-79.06|Staunton|VA
+24411|38.10|-79.32|Augusta Springs|VA
+24412|38.05|-79.84|Bacova|VA
+24413|38.52|-79.56|Blue Grass|VA
+24415|37.93|-79.32|Brownsburg|VA
+24416|37.74|-79.35|Buena Vista|VA
+24421|38.23|-79.18|Churchville|VA
+24422|37.82|-79.81|Clifton Forge|VA
+24426|37.78|-79.99|Covington|VA
+24430|38.08|-79.36|Craigsville|VA
+24431|38.17|-78.84|Crimora|VA
+24432|38.18|-79.42|Deerfield|VA
+24433|38.43|-79.44|Doe Hill|VA
+24435|37.88|-79.30|Fairfield|VA
+24437|38.21|-78.93|Fort Defiance|VA
+24438|37.75|-79.82|Glen Wilton|VA
+24439|37.99|-79.48|Goshen|VA
+24440|38.00|-79.14|Greenville|VA
+24441|38.25|-78.83|Grottoes|VA
+24442|38.29|-79.44|Head Waters|VA
+24445|37.96|-79.87|Hot Springs|VA
+24448|37.80|-79.79|Iron Gate|VA
+24450|37.79|-79.46|Lexington|VA
+24457|37.79|-79.88|Low Moor|VA
+24458|38.33|-79.50|Mc Dowell|VA
+24459|38.02|-79.28|Middlebrook|VA
+24460|38.06|-79.75|Millboro|VA
+24463|38.18|-79.14|Mint Spring|VA
+24464|37.87|-79.08|Montebello|VA
+24465|38.41|-79.59|Monterey|VA
+24467|38.26|-78.97|Mount Sidney|VA
+24468|38.39|-79.56|Mustoe|VA
+24469|38.20|-78.91|New Hope|VA
+24471|38.32|-78.79|Port Republic|VA
+24472|37.94|-79.22|Raphine|VA
+24473|37.90|-79.39|Rockbridge Baths|VA
+24474|37.81|-79.84|Selma|VA
+24476|37.97|-79.22|Steeles Tavern|VA
+24477|38.01|-79.03|Stuarts Draft|VA
+24479|38.16|-79.19|Swoope|VA
+24482|38.20|-79.01|Verona|VA
+24483|37.84|-79.21|Vesuvius|VA
+24484|38.14|-79.82|Warm Springs|VA
+24485|38.27|-79.32|West Augusta|VA
+24486|38.29|-78.92|Weyers Cave|VA
+24487|38.19|-79.59|Williamsville|VA
+24501|37.35|-79.16|Lynchburg|VA
+24502|37.38|-79.22|Lynchburg|VA
+24503|37.44|-79.20|Lynchburg|VA
+24504|37.36|-79.05|Lynchburg|VA
+24505|37.41|-79.14|Lynchburg|VA
+24506|37.38|-79.16|Lynchburg|VA
+24512|37.45|-79.25|Clifford And Wills|VA
+24513|37.25|-79.13|Lynchburg|VA
+24514|37.40|-79.18|Lynchburg|VA
+24515|37.40|-79.18|Lynchburg|VA
+24517|37.12|-79.29|Altavista|VA
+24520|36.59|-79.02|Alton|VA
+24521|37.60|-79.05|Amherst|VA
+24522|37.35|-78.82|Appomattox|VA
+24523|37.32|-79.53|Bedford|VA
+24526|37.53|-79.38|Big Island|VA
+24527|36.68|-79.37|Blairs|VA
+24528|37.08|-78.92|Brookneal|VA
+24529|36.62|-78.61|Buffalo Junction|VA
+24530|36.76|-79.63|Callands|VA
+24531|36.83|-79.43|Chatham|VA
+24533|37.54|-78.95|Clifford|VA
+24534|36.86|-78.79|Clover|VA
+24535|36.61|-78.95|Cluster Springs|VA
+24536|37.49|-79.32|Coleman Falls|VA
+24538|37.34|-78.98|Concord|VA
+24539|36.85|-78.92|Crystal Hill|VA
+24540|36.62|-79.41|Danville|VA
+24541|36.58|-79.44|Danville|VA
+24543|36.59|-79.41|Danville|VA
+24544|36.58|-79.39|Danville|VA
+24549|36.74|-79.46|Dry Fork|VA
+24550|37.26|-79.23|Evington|VA
+24551|37.34|-79.28|Forest|VA
+24553|37.55|-78.85|Gladstone|VA
+24554|37.14|-79.10|Gladys|VA
+24555|37.64|-79.46|Glasgow|VA
+24556|37.38|-79.40|Goode|VA
+24557|36.97|-79.34|Gretna|VA
+24558|36.76|-78.94|Halifax|VA
+24562|37.75|-78.63|Howardsville|VA
+24563|37.08|-79.30|Hurt|VA
+24565|36.86|-79.19|Java|VA
+24566|36.72|-79.28|Keeling|VA
+24569|37.06|-79.12|Long Island|VA
+24570|37.35|-79.43|Lowry|VA
+24571|37.15|-79.33|Lynch Station|VA
+24572|37.45|-79.11|Madison Heights|VA
+24574|37.54|-79.17|Monroe|VA
+24576|37.25|-79.13|Naruna|VA
+24577|36.94|-78.97|Nathalie|VA
+24578|37.66|-79.53|Natural Bridge|VA
+24579|37.60|-79.53|Natural Bridge Station|VA
+24580|36.56|-78.67|Nelson|VA
+24581|37.64|-78.81|Norwood|VA
+24586|36.60|-79.30|Ringgold|VA
+24588|37.25|-79.12|Rustburg|VA
+24589|36.79|-78.79|Scottsburg|VA
+24590|37.80|-78.47|Scottsville|VA
+24592|36.70|-78.92|South Boston|VA
+24593|37.36|-78.91|Spout Spring|VA
+24594|36.63|-79.19|Sutherlin|VA
+24595|37.55|-79.07|Sweet Briar|VA
+24597|36.79|-79.11|Vernon Hill|VA
+24598|36.61|-78.76|Virgilina|VA
+24599|37.64|-78.72|Wingina|VA
+24601|37.19|-81.64|Amonate|VA
+24602|37.17|-81.65|Bandy|VA
+24603|37.35|-82.20|Big Rock|VA
+24604|37.20|-81.56|Bishop|VA
+24605|37.25|-81.27|Bluefield|VA
+24606|37.28|-81.38|Boissevain|VA
+24607|37.30|-82.28|Breaks|VA
+24608|37.10|-81.34|Burkes Garden|VA
+24609|37.09|-81.76|Cedar Bluff|VA
+24612|37.09|-81.83|Doran|VA
+24613|37.27|-81.32|Falls Mills|VA
+24614|37.30|-82.11|Grundy|VA
+24619|37.14|-81.56|Horsepen|VA
+24620|37.40|-82.03|Hurley|VA
+24622|37.21|-81.80|Jewell Ridge|VA
+24624|37.20|-81.99|Keen Mountain|VA
+24627|37.29|-82.03|Mavisdale|VA
+24628|37.30|-82.17|Maxie|VA
+24630|37.18|-81.54|North Tazewell|VA
+24631|37.21|-81.99|Oakwood|VA
+24634|37.27|-81.90|Pilgrims Knob|VA
+24635|37.31|-81.34|Pocahontas|VA
+24637|37.06|-81.73|Pounding Mill|VA
+24639|37.15|-81.89|Raven|VA
+24640|37.11|-81.87|Red Ash|VA
+24641|37.09|-81.81|Richlands|VA
+24646|37.13|-82.03|Rowe|VA
+24647|37.16|-81.87|Shortt Gap|VA
+24649|37.07|-81.91|Swords Creek|VA
+24651|37.11|-81.51|Tazewell|VA
+24656|37.17|-82.13|Vansant|VA
+24657|37.23|-81.86|Whitewood|VA
+24658|37.29|-82.03|Wolford|VA
+24701|37.27|-81.22|Bluefield|WV
+24712|37.43|-81.00|Athens|WV
+24714|37.49|-81.21|Beeson|WV
+24715|37.33|-81.33|Bramwell|WV
+24716|37.54|-81.38|Bud|WV
+24719|37.49|-81.32|Covel|WV
+24724|37.33|-81.30|Freeman|WV
+24726|37.51|-81.34|Herndon|WV
+24729|37.44|-81.24|Hiawatha|WV
+24731|37.40|-81.13|Kegley|WV
+24732|37.34|-80.93|Kellysville|WV
+24733|37.44|-81.21|Lashmeet|WV
+24736|37.42|-81.24|Matoaka|WV
+24737|37.35|-81.25|Montcalm|WV
+24738|37.30|-81.30|Nemours|WV
+24739|37.37|-81.10|Princeton|WV
+24740|37.38|-81.12|Princeton|WV
+24747|37.41|-81.18|Rock|WV
+24751|37.31|-81.33|Wolfe|WV
+24801|37.43|-81.58|Welch|WV
+24808|37.34|-81.42|Anawalt|WV
+24811|37.41|-81.78|Avondale|WV
+24813|37.34|-81.74|Bartley|WV
+24815|37.27|-81.67|Berwind|WV
+24816|37.46|-81.70|Big Sandy|WV
+24817|37.35|-81.80|Bradshaw|WV
+24818|37.60|-81.63|Brenton|WV
+24822|37.63|-81.68|Clear Fork|WV
+24823|37.67|-81.73|Coal Mountain|WV
+24826|37.28|-81.63|Cucumber|WV
+24827|37.73|-81.69|Cyclone|WV
+24828|37.48|-81.65|Davy|WV
+24829|37.38|-81.65|Eckman|WV
+24830|37.34|-81.54|Elbert|WV
+24831|37.39|-81.41|Elkhorn|WV
+24834|37.55|-81.63|Fanrock|WV
+24836|37.37|-81.55|Gary|WV
+24839|37.56|-81.81|Hanover|WV
+24842|37.44|-81.59|Hemphill|WV
+24843|37.47|-81.70|Hensley|WV
+24844|37.45|-81.81|Iaeger|WV
+24845|37.52|-81.80|Ikes Fork|WV
+24846|37.53|-81.89|Isaban|WV
+24847|37.57|-81.42|Itmann|WV
+24848|37.29|-81.43|Jenkinjones|WV
+24849|37.66|-81.56|Jesse|WV
+24850|37.33|-81.83|Jolo|WV
+24851|37.59|-81.84|Justice|WV
+24853|37.44|-81.51|Kimball|WV
+24854|37.74|-81.58|Kopperston|WV
+24855|37.41|-81.43|Kyle|WV
+24857|37.70|-81.68|Lynco|WV
+24859|37.60|-81.54|Marianna|WV
+24860|37.66|-81.61|Matheny|WV
+24861|37.37|-81.37|Maybeury|WV
+24862|37.50|-81.92|Mohawk|WV
+24866|37.26|-81.62|Newhall|WV
+24867|37.57|-81.49|New Richmond|WV
+24868|37.42|-81.41|Northfork|WV
+24869|37.57|-81.83|North Spring|WV
+24870|37.74|-81.58|Oceana|WV
+24871|37.35|-81.47|Pageton|WV
+24872|37.48|-81.90|Panther|WV
+24873|37.33|-81.89|Paynesville|WV
+24874|37.58|-81.53|Pineville|WV
+24878|37.42|-81.64|Premier|WV
+24879|37.32|-81.76|Raysal|WV
+24880|37.62|-81.54|Rock View|WV
+24881|37.45|-81.71|Roderfield|WV
+24882|37.62|-81.76|Simon|WV
+24884|37.24|-81.61|Squire|WV
+24887|37.37|-81.39|Switchback|WV
+24888|37.37|-81.52|Thorpe|WV
+24892|37.30|-81.69|War|WV
+24894|37.29|-81.70|Warriormine|WV
+24895|37.38|-81.65|Wilcoe|WV
+24898|37.58|-81.60|Wyoming|WV
+24901|37.81|-80.44|Lewisburg|WV
+24902|37.77|-80.46|Fairlea|WV
+24910|37.74|-80.66|Alderson|WV
+24915|38.45|-79.79|Arbovale|WV
+24916|37.83|-80.57|Asbury|WV
+24918|37.50|-80.76|Ballard|WV
+24920|38.55|-79.80|Bartow|WV
+24924|38.19|-80.13|Buckeye|WV
+24925|37.78|-80.39|Caldwell|WV
+24927|38.39|-79.99|Cass|WV
+24931|37.94|-80.63|Crawley|WV
+24934|38.36|-79.86|Dunmore|WV
+24935|37.56|-80.81|Forest Hill|WV
+24938|37.92|-80.34|Frankford|WV
+24941|37.59|-80.34|Gap Mills|WV
+24943|37.83|-80.72|Grassy Meadows|WV
+24944|38.41|-79.80|Green Bank|WV
+24945|37.54|-80.68|Greenville|WV
+24946|38.11|-80.26|Hillsboro|WV
+24951|37.48|-80.62|Lindside|WV
+24954|38.26|-80.10|Marlinton|WV
+24957|37.88|-80.42|Maxwelton|WV
+24961|37.97|-80.11|White Sulphur Springs|WV
+24962|37.66|-80.72|Pence Springs|WV
+24963|37.41|-80.77|Peterstown|WV
+24966|37.99|-80.37|Renick|WV
+24970|37.74|-80.46|Ronceverte|WV
+24974|37.67|-80.45|Secondcreek|WV
+24976|37.66|-80.54|Sinks Grove|WV
+24977|37.88|-80.67|Smoot|WV
+24981|37.65|-80.75|Talcott|WV
+24983|37.58|-80.52|Union|WV
+24984|37.46|-80.46|Waiteville|WV
+24985|37.59|-80.75|Wayside|WV
+24986|37.78|-80.31|White Sulphur Springs|WV
+24991|37.97|-80.49|Williamsburg|WV
+24993|37.55|-80.54|Wolfcreek|WV
+25002|38.14|-81.27|Alloy|WV
+25003|38.29|-81.81|Alum Creek|WV
+25005|38.57|-81.27|Amma|WV
+25007|37.83|-81.43|Arnett|WV
+25008|37.94|-81.35|Artie|WV
+25009|38.18|-81.71|Ashford|WV
+25011|38.51|-81.84|Bancroft|WV
+25015|38.23|-81.50|Belle|WV
+25019|38.37|-81.09|Bickmore|WV
+25021|37.92|-81.69|Bim|WV
+25022|37.88|-81.83|Blair|WV
+25024|38.14|-81.64|Bloomingrose|WV
+25025|38.31|-81.41|Blount|WV
+25026|38.49|-81.39|Blue Creek|WV
+25028|37.95|-81.72|Bob White|WV
+25030|38.45|-81.23|Bomont|WV
+25031|38.15|-81.27|Boomer|WV
+25033|38.61|-81.95|Buffalo|WV
+25035|38.19|-81.50|Cabin Creek|WV
+25036|38.19|-81.30|Cannelton|WV
+25039|38.22|-81.43|Cedar Grove|WV
+25040|38.12|-81.23|Charlton Heights|WV
+25043|38.48|-81.07|Clay|WV
+25044|37.92|-81.34|Clear Creek|WV
+25045|38.45|-81.36|Clendenin|WV
+25047|37.95|-81.81|Clothier|WV
+25048|37.94|-81.44|Colcord|WV
+25049|38.14|-81.60|Comfort|WV
+25051|38.16|-81.71|Costa|WV
+25053|38.08|-81.83|Danville|WV
+25054|38.14|-81.45|Dawes|WV
+25057|38.13|-81.26|Deep Water|WV
+25059|38.25|-81.19|Dixie|WV
+25060|37.96|-81.50|Dorothy|WV
+25061|38.30|-81.55|Drybranch|WV
+25062|37.87|-81.44|Dry Creek|WV
+25063|38.56|-80.98|Duck|WV
+25064|38.37|-81.74|Dunbar|WV
+25067|38.21|-81.44|East Bank|WV
+25070|38.54|-81.94|Eleanor|WV
+25071|38.44|-81.48|Elkview|WV
+25075|38.05|-81.42|Eskdale|WV
+25076|37.87|-81.91|Ethel|WV
+25079|38.50|-81.40|Falling Rock|WV
+25081|38.09|-81.77|Foster|WV
+25082|38.55|-82.01|Fraziers Bottom|WV
+25083|38.07|-81.36|Gallagher|WV
+25085|38.17|-81.20|Gauley Bridge|WV
+25086|38.22|-81.42|Glasgow|WV
+25088|38.39|-81.24|Glen|WV
+25090|38.15|-81.21|Glen Ferris|WV
+25093|37.99|-81.70|Gordon|WV
+25102|38.19|-81.37|Handley|WV
+25103|38.21|-81.39|Hansford|WV
+25106|38.83|-82.14|Henderson|WV
+25107|38.19|-81.61|Hernshaw|WV
+25108|37.96|-81.85|Hewett|WV
+25109|38.53|-81.86|Hometown|WV
+25110|38.21|-81.37|Hugheston|WV
+25111|38.35|-81.13|Indore|WV
+25112|38.38|-81.77|Institute|WV
+25113|38.54|-81.03|Ivydale|WV
+25114|37.97|-81.82|Jeffrey|WV
+25115|38.14|-81.21|Kanawha Falls|WV
+25118|38.12|-81.32|Kimberly|WV
+25119|38.04|-81.27|Kincaid|WV
+25121|37.92|-81.90|Lake|WV
+25123|38.70|-81.91|Leon|WV
+25124|38.62|-81.77|Liberty|WV
+25125|38.34|-81.16|Lizemores|WV
+25126|38.20|-81.37|London|WV
+25130|38.04|-81.79|Madison|WV
+25132|38.26|-81.37|Mammoth|WV
+25133|38.49|-81.12|Maysel|WV
+25134|38.15|-81.45|Miami|WV
+25136|38.17|-81.32|Montgomery|WV
+25139|38.14|-81.29|Mount Carbon|WV
+25140|37.87|-81.49|Naoma|WV
+25141|38.63|-81.03|Nebo|WV
+25142|38.15|-81.73|Nellis|WV
+25143|38.42|-81.83|Nitro|WV
+25148|38.05|-81.57|Orgas|WV
+25149|37.96|-81.82|Ottawa|WV
+25152|38.05|-81.27|Page|WV
+25154|38.13|-81.70|Peytona|WV
+25156|38.40|-81.46|Pinch|WV
+25159|38.48|-81.78|Poca|WV
+25160|38.29|-81.29|Pond Gap|WV
+25161|38.10|-81.32|Powellton|WV
+25162|38.21|-81.39|Pratt|WV
+25164|38.49|-81.20|Procious|WV
+25165|38.14|-81.66|Racine|WV
+25168|38.55|-81.90|Red House|WV
+25169|38.15|-81.77|Ridgeview|WV
+25173|38.10|-81.25|Robson|WV
+25174|37.85|-81.42|Rock Creek|WV
+25177|38.38|-81.83|Saint Albans|WV
+25180|37.79|-81.43|Saxon|WV
+25181|38.10|-81.64|Seth|WV
+25183|37.92|-81.83|Sharples|WV
+25185|38.24|-81.23|Mount Olive|WV
+25186|38.18|-81.31|Smithers|WV
+25187|38.71|-82.00|Southside|WV
+25193|38.01|-81.55|Sylvester|WV
+25201|38.33|-81.49|Tad|WV
+25202|38.34|-81.85|Tornado|WV
+25203|38.03|-81.87|Turtle Creek|WV
+25204|37.93|-81.61|Twilight|WV
+25205|38.04|-81.78|Uneeda|WV
+25206|37.97|-81.70|Van|WV
+25208|37.90|-81.68|Wharton|WV
+25209|37.99|-81.54|Whitesville|WV
+25211|38.47|-80.86|Widen|WV
+25213|38.51|-81.89|Winfield|WV
+25214|38.19|-81.56|Winifrede|WV
+25231|38.61|-81.56|Advent|WV
+25234|38.82|-81.16|Arnoldsburg|WV
+25235|38.67|-81.09|Chloe|WV
+25239|38.86|-81.82|Cottageville|WV
+25241|38.81|-81.79|Evans|WV
+25243|38.70|-81.42|Gandeeville|WV
+25244|38.77|-81.55|Gay|WV
+25245|38.71|-81.72|Given|WV
+25247|39.00|-81.99|Hartford|WV
+25248|38.62|-81.62|Kenna|WV
+25251|38.61|-81.25|Left Hand|WV
+25252|38.89|-81.53|Le Roy|WV
+25253|38.93|-81.98|Letart|WV
+25259|38.66|-81.28|Looneyville|WV
+25260|39.01|-82.03|Mason|WV
+25261|38.80|-81.10|Millstone|WV
+25262|38.90|-81.82|Millwood|WV
+25264|38.86|-81.88|Mount Alto|WV
+25265|38.99|-81.97|New Haven|WV
+25266|38.61|-81.16|Newton|WV
+25267|38.88|-80.94|Normantown|WV
+25268|38.75|-81.10|Orma|WV
+25270|38.89|-81.44|Reedy|WV
+25271|38.81|-81.70|Ripley|WV
+25275|38.91|-81.65|Sandyville|WV
+25276|38.79|-81.33|Spencer|WV
+25285|38.54|-81.11|Wallback|WV
+25286|38.60|-81.40|Walton|WV
+25287|38.96|-82.05|West Columbia|WV
+25301|38.35|-81.63|Charleston|WV
+25302|38.40|-81.58|Charleston|WV
+25303|38.37|-81.70|Charleston|WV
+25304|38.32|-81.59|Charleston|WV
+25305|38.34|-81.61|Charleston|WV
+25306|38.32|-81.53|Charleston|WV
+25309|38.37|-81.70|Charleston|WV
+25311|38.35|-81.60|Charleston|WV
+25312|38.41|-81.67|Charleston|WV
+25313|38.41|-81.76|Charleston|WV
+25314|38.33|-81.67|Charleston|WV
+25315|38.24|-81.55|Charleston|WV
+25317|38.34|-81.61|Charleston|WV
+25320|38.54|-81.63|Charleston|WV
+25321|38.35|-81.63|Charleston|WV
+25322|38.35|-81.63|Charleston|WV
+25323|38.35|-81.63|Charleston|WV
+25324|38.35|-81.63|Charleston|WV
+25325|38.35|-81.63|Charleston|WV
+25326|38.30|-81.55|Charleston|WV
+25327|38.35|-81.63|Charleston|WV
+25328|38.35|-81.63|Charleston|WV
+25329|38.35|-81.63|Charleston|WV
+25330|38.35|-81.63|Charleston|WV
+25331|38.35|-81.63|Charleston|WV
+25332|38.35|-81.63|Charleston|WV
+25333|38.35|-81.63|Charleston|WV
+25334|38.35|-81.63|Charleston|WV
+25335|38.35|-81.63|Charleston|WV
+25336|38.35|-81.63|Charleston|WV
+25337|38.35|-81.63|Charleston|WV
+25338|38.35|-81.63|Charleston|WV
+25339|38.35|-81.63|Charleston|WV
+25350|38.35|-81.63|Charleston|WV
+25356|38.30|-81.55|Charleston|WV
+25357|38.30|-81.55|Charleston|WV
+25358|38.30|-81.55|Charleston|WV
+25360|38.30|-81.55|Charleston|WV
+25361|38.30|-81.55|Charleston|WV
+25362|38.30|-81.55|Charleston|WV
+25364|38.30|-81.55|Charleston|WV
+25365|38.30|-81.55|Charleston|WV
+25375|38.35|-81.63|Charleston|WV
+25387|38.35|-81.63|Charleston|WV
+25389|38.35|-81.64|Charleston|WV
+25392|38.35|-81.63|Charleston|WV
+25396|38.35|-81.63|Charleston|WV
+25401|39.46|-77.97|Martinsburg|WV
+25402|39.46|-77.96|Martinsburg|WV
+25403|39.52|-77.97|Martinsburg|WV
+25404|39.49|-77.90|Martinsburg|WV
+25405|39.41|-77.96|Martinsburg|WV
+25410|39.32|-77.88|Bakerton|WV
+25411|39.55|-78.19|Berkeley Springs|WV
+25413|39.33|-78.05|Bunker Hill|WV
+25414|39.28|-77.86|Charles Town|WV
+25419|39.59|-77.89|Falling Waters|WV
+25420|39.38|-78.11|Gerrardstown|WV
+25421|39.38|-78.14|Glengary|WV
+25422|39.58|-78.33|Great Cacapon|WV
+25423|39.31|-77.80|Halltown|WV
+25425|39.32|-77.77|Harpers Ferry|WV
+25427|39.52|-78.09|Hedgesville|WV
+25428|39.37|-78.02|Inwood|WV
+25429|39.32|-77.94|Martinsburg|WV
+25430|39.32|-77.96|Kearneysville|WV
+25431|39.50|-78.55|Levels|WV
+25432|39.29|-77.79|Millville|WV
+25434|39.49|-78.46|Paw Paw|WV
+25437|39.44|-78.61|Points|WV
+25438|39.30|-77.86|Ranson|WV
+25440|39.30|-78.07|Ridgeway|WV
+25441|39.32|-77.88|Rippon|WV
+25442|39.37|-77.82|Shenandoah Junction|WV
+25443|39.43|-77.82|Shepherdstown|WV
+25444|39.37|-78.52|Slanesville|WV
+25446|39.23|-77.96|Summit Point|WV
+25501|38.16|-81.98|Alkol|WV
+25502|38.66|-82.11|Apple Grove|WV
+25503|38.60|-82.11|Ashton|WV
+25504|38.39|-82.30|Barboursville|WV
+25505|38.00|-82.04|Big Creek|WV
+25506|38.27|-82.27|Branchland|WV
+25507|38.40|-82.56|Ceredo|WV
+25508|37.97|-82.02|Chapmanville|WV
+25510|38.42|-82.07|Culloden|WV
+25511|38.02|-82.43|Dunlow|WV
+25512|38.20|-82.33|East Lynn|WV
+25514|38.13|-82.55|Fort Gay|WV
+25515|38.77|-82.15|Gallipolis Ferry|WV
+25517|38.13|-82.42|Genoa|WV
+25520|38.59|-82.18|Glenwood|WV
+25521|38.22|-82.00|Griffithsville|WV
+25523|38.29|-82.10|Hamlin|WV
+25524|38.03|-82.10|Harts|WV
+25526|38.43|-81.99|Hurricane|WV
+25529|38.13|-81.86|Julian|WV
+25530|38.36|-82.53|Kenova|WV
+25534|38.09|-82.33|Kiahsville|WV
+25535|38.33|-82.43|Lavalette|WV
+25537|38.48|-82.30|Lesage|WV
+25540|38.18|-82.18|Midkiff|WV
+25541|38.41|-82.15|Milton|WV
+25544|38.22|-82.14|Myra|WV
+25545|38.45|-82.22|Ona|WV
+25547|37.93|-81.97|Pecks Mill|WV
+25550|38.86|-82.11|Point Pleasant|WV
+25555|38.23|-82.58|Prichard|WV
+25557|38.10|-82.16|Ranger|WV
+25559|38.33|-82.25|Salt Rock|WV
+25560|38.45|-81.90|Scott Depot|WV
+25562|38.34|-82.49|Shoals|WV
+25564|38.26|-81.89|Sod|WV
+25565|38.11|-82.03|Spurlockville|WV
+25567|38.23|-81.91|Sumerco|WV
+25569|38.48|-81.88|Teays|WV
+25570|38.23|-82.43|Wayne|WV
+25571|38.29|-82.18|West Hamlin|WV
+25572|38.16|-81.89|Woodville|WV
+25573|38.22|-81.96|Yawkey|WV
+25601|37.85|-81.99|Logan|WV
+25606|37.77|-81.84|Accoville|WV
+25607|37.80|-81.78|Amherstdale|WV
+25608|37.58|-81.91|Baisden|WV
+25611|37.69|-81.87|Bruno|WV
+25612|37.77|-81.99|Chauncey|WV
+25614|37.83|-81.90|Cora|WV
+25617|37.73|-81.81|Davin|WV
+25621|37.64|-81.95|Gilbert|WV
+25624|37.90|-81.99|Henlawson|WV
+25625|37.83|-82.06|Holden|WV
+25628|37.76|-81.86|Kistler|WV
+25630|37.80|-81.71|Lorado|WV
+25632|37.77|-81.92|Lyburn|WV
+25634|37.73|-81.84|Mallory|WV
+25635|37.74|-81.88|Man|WV
+25637|37.84|-82.01|Mount Gay|WV
+25638|37.76|-82.00|Omar|WV
+25639|37.88|-81.98|Peach Creek|WV
+25644|37.71|-81.99|Sarah Ann|WV
+25646|37.83|-81.96|Stollings|WV
+25647|37.78|-81.99|Switzer|WV
+25649|37.84|-82.06|Verdunville|WV
+25650|37.66|-81.85|Verner|WV
+25651|37.56|-81.97|Wharncliffe|WV
+25652|37.80|-82.05|Whitman|WV
+25653|37.83|-82.00|Wilkinson|WV
+25654|37.78|-81.89|Yolyn|WV
+25661|37.69|-82.26|Williamson|WV
+25665|37.72|-82.31|Borderland|WV
+25666|37.92|-82.25|Breeden|WV
+25667|37.70|-82.27|Chattaroy|WV
+25669|37.94|-82.46|Crum|WV
+25670|37.72|-82.19|Delbarton|WV
+25671|37.87|-82.20|Dingess|WV
+25672|37.74|-82.11|Edgarton|WV
+25674|37.86|-82.37|Kermit|WV
+25676|37.80|-82.29|Lenore|WV
+25678|37.59|-82.07|Matewan|WV
+25685|37.79|-82.35|Naugatuck|WV
+25686|37.74|-82.11|Newtown|WV
+25688|37.63|-82.15|North Matewan|WV
+25690|37.69|-82.12|Ragland|WV
+25691|37.65|-82.22|Rawl|WV
+25692|37.65|-82.14|Red Jacket|WV
+25696|37.67|-82.12|Varney|WV
+25699|37.95|-82.33|Wilsondale|WV
+25701|38.41|-82.44|Huntington|WV
+25702|38.43|-82.39|Huntington|WV
+25703|38.42|-82.42|Huntington|WV
+25704|38.38|-82.50|Huntington|WV
+25705|38.41|-82.37|Huntington|WV
+25706|38.41|-82.28|Huntington|WV
+25707|38.41|-82.28|Huntington|WV
+25708|38.42|-82.45|Huntington|WV
+25709|38.42|-82.45|Huntington|WV
+25710|38.42|-82.45|Huntington|WV
+25711|38.41|-82.28|Huntington|WV
+25712|38.41|-82.28|Huntington|WV
+25713|38.41|-82.28|Huntington|WV
+25714|38.41|-82.28|Huntington|WV
+25715|38.41|-82.28|Huntington|WV
+25716|38.41|-82.28|Huntington|WV
+25717|38.42|-82.45|Huntington|WV
+25718|38.42|-82.45|Huntington|WV
+25719|38.42|-82.45|Huntington|WV
+25720|38.41|-82.28|Huntington|WV
+25721|38.42|-82.45|Huntington|WV
+25722|38.42|-82.45|Huntington|WV
+25723|38.42|-82.45|Huntington|WV
+25724|38.42|-82.45|Huntington|WV
+25725|38.41|-82.28|Huntington|WV
+25726|38.41|-82.28|Huntington|WV
+25727|38.41|-82.28|Huntington|WV
+25728|38.41|-82.28|Huntington|WV
+25729|38.41|-82.28|Huntington|WV
+25755|38.42|-82.43|Huntington|WV
+25770|38.41|-82.28|Huntington|WV
+25771|38.41|-82.28|Huntington|WV
+25772|38.41|-82.28|Huntington|WV
+25773|38.41|-82.28|Huntington|WV
+25774|38.41|-82.28|Huntington|WV
+25775|38.41|-82.28|Huntington|WV
+25776|38.41|-82.28|Huntington|WV
+25777|38.41|-82.28|Huntington|WV
+25778|38.41|-82.28|Huntington|WV
+25779|38.41|-82.28|Huntington|WV
+25801|37.79|-81.21|Beckley|WV
+25802|37.75|-81.22|Beckley|WV
+25810|37.59|-81.35|Allen Junction|WV
+25811|37.60|-81.32|Amigo|WV
+25812|38.14|-81.10|Ansted|WV
+25813|37.75|-81.07|Beaver|WV
+25817|37.77|-81.42|Bolt|WV
+25818|37.87|-81.19|Bradley|WV
+25820|37.48|-81.11|Camp Creek|WV
+25823|37.68|-81.21|Coal City|WV
+25825|37.67|-81.09|Cool Ridge|WV
+25826|37.57|-81.36|Corinne|WV
+25827|37.74|-81.25|Crab Orchard|WV
+25831|37.96|-80.94|Danese|WV
+25832|37.73|-81.11|Daniels|WV
+25833|38.04|-81.06|Dothan|WV
+25836|37.78|-81.26|Eccles|WV
+25837|38.05|-81.03|Edmond|WV
+25839|37.78|-81.36|Fairdale|WV
+25840|38.06|-81.09|Fayetteville|WV
+25841|37.55|-81.13|Flat Top|WV
+25843|37.62|-81.10|Ghent|WV
+25844|37.83|-81.39|Glen Daniel|WV
+25845|37.70|-81.53|Glen Fork|WV
+25846|37.93|-81.15|Glen Jean|WV
+25848|37.72|-81.43|Glen Rogers|WV
+25849|37.73|-81.28|Glen White|WV
+25851|37.80|-81.28|Harper|WV
+25853|37.64|-81.31|Helen|WV
+25854|38.11|-80.96|Hico|WV
+25855|37.94|-81.15|Hilltop|WV
+25857|37.62|-81.22|Josephine|WV
+25860|37.83|-81.15|Lanark|WV
+25862|38.09|-81.06|Lansing|WV
+25864|37.89|-80.97|Layland|WV
+25865|37.73|-81.31|Lester|WV
+25866|38.01|-81.15|Lochgelly|WV
+25868|38.07|-80.97|Lookout|WV
+25870|37.64|-81.39|Maben|WV
+25871|37.77|-81.21|Mabscott|WV
+25873|37.75|-81.21|Mac Arthur|WV
+25875|37.60|-81.54|Mc Graws|WV
+25876|37.64|-81.46|Saulsville|WV
+25878|37.72|-81.24|Midway|WV
+25879|37.98|-81.11|Minden|WV
+25880|37.88|-81.21|Mount Hope|WV
+25882|37.58|-81.39|Mullens|WV
+25888|37.89|-81.17|Mount Hope|WV
+25901|37.97|-81.15|Oak Hill|WV
+25902|37.59|-81.19|Odd|WV
+25904|37.91|-81.26|Pax|WV
+25906|37.84|-81.13|Piney View|WV
+25907|37.85|-81.08|Prince|WV
+25908|37.67|-81.26|Princewick|WV
+25909|37.84|-81.20|Prosperity|WV
+25911|37.76|-81.17|Raleigh|WV
+25913|37.71|-81.49|Ravencliff|WV
+25915|37.63|-81.27|Rhodell|WV
+25916|37.68|-81.50|Sabine|WV
+25917|37.95|-81.15|Scarbro|WV
+25918|37.74|-81.01|Shady Spring|WV
+25919|37.80|-81.18|Skelton|WV
+25920|37.69|-81.33|Slab Fork|WV
+25921|37.71|-81.25|Sophia|WV
+25922|37.46|-81.11|Spanishburg|WV
+25926|37.79|-81.18|Beckley|WV
+25927|37.82|-81.15|Stanaford|WV
+25928|37.58|-81.33|Stephenson|WV
+25932|37.76|-81.31|Surveyor|WV
+25936|37.96|-81.07|Thurmond|WV
+25938|38.14|-81.03|Victor|WV
+25942|38.05|-80.99|Winona|WV
+25943|37.60|-81.34|Wyco|WV
+25951|37.66|-80.87|Hinton|WV
+25958|38.00|-80.74|Charmco|WV
+25962|37.97|-80.78|Rainelle|WV
+25965|37.83|-80.78|Elton|WV
+25966|37.65|-80.88|Green Sulphur Springs|WV
+25969|37.62|-81.00|Jumping Branch|WV
+25971|37.49|-80.98|Lerona|WV
+25972|38.04|-80.72|Leslie|WV
+25976|37.88|-80.85|Meadow Bridge|WV
+25977|37.81|-80.92|Meadow Creek|WV
+25978|37.63|-80.94|Nimitz|WV
+25979|37.53|-80.95|Pipestem|WV
+25981|38.06|-80.71|Quinwood|WV
+25984|37.97|-80.67|Rupert|WV
+25985|37.76|-80.87|Sandstone|WV
+25986|37.88|-80.80|Spring Dale|WV
+25989|37.69|-81.07|White Oak|WV
+26003|40.10|-80.65|Wheeling|WV
+26030|40.23|-80.65|Beech Bottom|WV
+26031|40.02|-80.73|Benwood|WV
+26032|40.21|-80.55|Bethany|WV
+26033|39.82|-80.57|Cameron|WV
+26034|40.60|-80.56|Chester|WV
+26035|40.35|-80.55|Colliers|WV
+26036|39.98|-80.55|Dallas|WV
+26037|40.33|-80.58|Follansbee|WV
+26038|39.96|-80.73|Glen Dale|WV
+26039|39.85|-80.67|Glen Easton|WV
+26040|39.99|-80.73|Mcmechen|WV
+26041|39.91|-80.73|Moundsville|WV
+26047|40.52|-80.59|New Cumberland|WV
+26050|40.61|-80.60|Newell|WV
+26055|39.72|-80.76|Proctor|WV
+26056|40.53|-80.58|New Manchester|WV
+26058|40.19|-80.67|Short Creek|WV
+26059|40.07|-80.60|Triadelphia|WV
+26060|40.09|-80.56|Valley Grove|WV
+26062|40.41|-80.57|Weirton|WV
+26070|40.25|-80.60|Wellsburg|WV
+26074|40.17|-80.60|West Liberty|WV
+26075|40.19|-80.67|Windsor Heights|WV
+26101|39.26|-81.54|Parkersburg|WV
+26102|39.22|-81.50|Parkersburg|WV
+26103|39.24|-81.54|Parkersburg|WV
+26104|39.28|-81.49|Parkersburg|WV
+26105|39.33|-81.54|Vienna|WV
+26106|39.22|-81.50|Parkersburg|WV
+26120|39.22|-81.50|Mineral Wells|WV
+26121|39.22|-81.50|Mineral Wells|WV
+26133|39.13|-81.69|Belleville|WV
+26134|39.38|-81.26|Belmont|WV
+26136|38.97|-81.14|Big Bend|WV
+26137|38.99|-81.07|Big Springs|WV
+26138|39.03|-81.18|Brohard|WV
+26141|38.94|-81.24|Creston|WV
+26142|39.21|-81.48|Davisville|WV
+26143|39.06|-81.40|Elizabeth|WV
+26146|39.50|-81.06|Friendly|WV
+26147|38.93|-81.08|Grantsville|WV
+26148|39.08|-81.18|Macfarlan|WV
+26149|39.49|-80.91|Middlebourne|WV
+26150|39.19|-81.51|Mineral Wells|WV
+26151|38.83|-81.13|Mount Zion|WV
+26152|39.01|-81.21|Munday|WV
+26155|39.66|-80.86|New Martinsville|WV
+26159|39.60|-80.93|Paden City|WV
+26160|38.97|-81.43|Palestine|WV
+26161|39.17|-81.24|Petroleum|WV
+26162|39.58|-80.78|Porters Falls|WV
+26164|38.95|-81.75|Ravenswood|WV
+26167|39.58|-80.75|Reader|WV
+26169|39.08|-81.57|Rockport|WV
+26170|39.39|-81.17|Saint Marys|WV
+26175|39.56|-80.98|Sistersville|WV
+26178|39.07|-81.06|Smithville|WV
+26180|39.18|-81.39|Walker|WV
+26181|39.21|-81.66|Washington|WV
+26184|39.32|-81.38|Waverly|WV
+26187|39.38|-81.46|Williamstown|WV
+26201|38.98|-80.24|Buckhannon|WV
+26202|38.24|-80.64|Fenwick|WV
+26203|38.54|-80.57|Erbacon|WV
+26205|38.33|-80.64|Craigsville|WV
+26206|38.41|-80.54|Cowen|WV
+26208|38.39|-80.59|Camden On Gauley|WV
+26209|38.41|-80.01|Snowshoe|WV
+26210|38.90|-80.23|Adrian|WV
+26215|38.71|-80.39|Cleveland|WV
+26217|38.58|-80.43|Diana|WV
+26218|38.90|-80.23|French Creek|WV
+26219|38.90|-80.23|Frenchton|WV
+26222|38.65|-80.38|Hacker Valley|WV
+26224|38.77|-80.14|Helvetia|WV
+26228|38.76|-80.37|Kanawha Head|WV
+26229|39.01|-80.30|Lorentz|WV
+26230|38.66|-80.21|Pickens|WV
+26234|38.78|-80.32|Rock Cave|WV
+26236|38.75|-80.24|Selbyville|WV
+26237|38.86|-80.16|Tallmansville|WV
+26238|39.08|-80.14|Volga|WV
+26241|38.93|-79.85|Elkins|WV
+26250|39.02|-79.95|Belington|WV
+26253|38.83|-79.87|Beverly|WV
+26254|38.91|-79.71|Bowden|WV
+26257|38.91|-79.98|Coalton|WV
+26259|38.80|-79.90|Dailey|WV
+26260|39.09|-79.46|Davis|WV
+26261|38.22|-80.54|Richwood|WV
+26263|38.95|-79.44|Dryfork|WV
+26264|38.55|-79.83|Durbin|WV
+26266|38.42|-80.50|Upperglade|WV
+26267|38.92|-80.09|Ellamore|WV
+26268|38.75|-79.81|Glady|WV
+26269|39.08|-79.65|Hambleton|WV
+26270|38.92|-79.52|Harman|WV
+26271|39.07|-79.63|Hendricks|WV
+26273|38.68|-79.98|Huttonsville|WV
+26275|38.98|-79.95|Junior|WV
+26276|39.03|-79.78|Kerens|WV
+26278|38.88|-79.98|Mabie|WV
+26280|38.73|-79.98|Mill Creek|WV
+26282|38.55|-80.12|Monterville|WV
+26283|39.10|-79.79|Montrose|WV
+26285|38.93|-79.97|Norton|WV
+26287|39.10|-79.68|Parsons|WV
+26288|38.48|-80.45|Webster Springs|WV
+26289|39.12|-79.56|Red Creek|WV
+26291|38.39|-79.99|Slatyfork|WV
+26292|39.15|-79.50|Thomas|WV
+26293|38.77|-79.93|Valley Bend|WV
+26294|38.53|-80.03|Valley Head|WV
+26296|38.75|-79.58|Whitmer|WV
+26298|38.49|-80.30|Bergoo|WV
+26301|39.29|-80.34|Clarksburg|WV
+26302|39.27|-80.31|Clarksburg|WV
+26306|39.29|-80.39|Clarksburg|WV
+26320|39.45|-80.87|Alma|WV
+26321|39.04|-80.69|Alum Bridge|WV
+26323|39.26|-80.29|Anmoore|WV
+26325|39.09|-80.88|Auburn|WV
+26327|39.14|-80.93|Berea|WV
+26330|39.30|-80.24|Bridgeport|WV
+26335|38.78|-80.66|Burnsville|WV
+26337|39.23|-81.16|Cairo|WV
+26338|39.09|-80.59|Camden|WV
+26339|39.41|-80.64|Center Point|WV
+26342|39.03|-80.85|Coxs Mills|WV
+26343|38.87|-80.44|Crawford|WV
+26346|39.30|-81.06|Ellenboro|WV
+26347|39.27|-80.13|Flemington|WV
+26348|39.47|-80.53|Folsom|WV
+26349|39.23|-80.12|Galloway|WV
+26351|38.94|-80.83|Glenville|WV
+26354|39.34|-80.03|Grafton|WV
+26361|39.37|-80.32|Gypsy|WV
+26362|39.15|-81.03|Harrisville|WV
+26366|39.38|-80.34|Haywood|WV
+26369|39.33|-80.33|Hepzibah|WV
+26372|38.97|-80.37|Horner|WV
+26374|39.45|-79.88|Independence|WV
+26376|38.78|-80.46|Ireland|WV
+26377|39.54|-80.64|Jacksonburg|WV
+26378|39.11|-80.43|Jane Lew|WV
+26384|38.96|-80.73|Linn|WV
+26385|39.17|-80.38|Lost Creek|WV
+26386|39.38|-80.37|Lumberport|WV
+26404|39.35|-80.32|Meadowbrook|WV
+26405|39.22|-79.90|Moatsville|WV
+26408|39.21|-80.29|Mount Clare|WV
+26410|39.40|-79.83|Newburg|WV
+26411|39.19|-80.71|New Milton|WV
+26412|38.87|-80.59|Orlando|WV
+26415|39.28|-81.00|Pennsboro|WV
+26416|39.16|-80.05|Philippi|WV
+26419|39.58|-80.67|Pine Grove|WV
+26421|39.19|-80.93|Pullman|WV
+26422|39.29|-80.43|Reynoldsville|WV
+26424|39.27|-80.16|Rosemont|WV
+26425|39.31|-79.70|Rowlesburg|WV
+26426|39.28|-80.56|Salem|WV
+26430|38.91|-80.75|Sand Fork|WV
+26431|39.39|-80.28|Shinnston|WV
+26434|39.40|-80.77|Shirley|WV
+26435|39.27|-80.09|Simpson|WV
+26436|39.29|-80.73|Smithburg|WV
+26437|39.51|-80.56|Smithfield|WV
+26438|39.35|-80.32|Spelter|WV
+26440|39.33|-79.91|Thornton|WV
+26443|39.08|-80.75|Troy|WV
+26444|39.36|-79.75|Tunnelton|WV
+26447|38.85|-80.48|Walkersville|WV
+26448|39.41|-80.49|Wallace|WV
+26451|39.20|-80.40|West Milford|WV
+26452|39.04|-80.47|Weston|WV
+26456|39.28|-80.79|West Union|WV
+26461|39.29|-80.39|Clarksburg|WV
+26463|39.44|-80.35|Wyatt|WV
+26501|39.61|-79.98|Morgantown|WV
+26502|39.63|-79.97|Morgantown|WV
+26504|39.58|-80.09|Morgantown|WV
+26505|39.65|-79.94|Morgantown|WV
+26506|39.65|-79.96|Morgantown|WV
+26507|39.68|-79.84|Morgantown|WV
+26508|39.60|-79.92|Morgantown|WV
+26519|39.57|-79.64|Albright|WV
+26520|39.50|-79.82|Arthurdale|WV
+26521|39.71|-80.23|Blacksville|WV
+26524|39.54|-79.80|Bretz|WV
+26525|39.65|-79.62|Bruceton Mills|WV
+26527|39.67|-80.06|Cassville|WV
+26531|39.61|-79.90|Dellslow|WV
+26534|39.65|-79.99|Granville|WV
+26537|39.48|-79.71|Kingwood|WV
+26541|39.69|-79.98|Maidsville|WV
+26542|39.57|-79.79|Masontown|WV
+26543|39.66|-80.01|Osage|WV
+26544|39.58|-80.09|Pentress|WV
+26546|39.67|-80.03|Pursglove|WV
+26547|39.51|-79.81|Reedsville|WV
+26554|39.49|-80.22|Fairmont|WV
+26555|39.51|-80.22|Fairmont|WV
+26559|39.51|-80.17|Barrackville|WV
+26560|39.54|-80.14|Baxter|WV
+26561|39.58|-80.58|Big Run|WV
+26562|39.65|-80.42|Burton|WV
+26563|39.48|-80.27|Carolina|WV
+26566|39.43|-80.13|Colfax|WV
+26568|39.42|-80.28|Enterprise|WV
+26570|39.61|-80.25|Fairview|WV
+26571|39.50|-80.26|Farmington|WV
+26572|39.48|-80.31|Four States|WV
+26574|39.56|-80.18|Grant Town|WV
+26575|39.69|-80.47|Hundred|WV
+26576|39.49|-80.27|Idamay|WV
+26578|39.45|-80.18|Kingmont|WV
+26581|39.66|-80.57|Littleton|WV
+26582|39.52|-80.36|Mannington|WV
+26585|39.61|-80.42|Metz|WV
+26586|39.52|-80.09|Montana Mines|WV
+26587|39.52|-80.30|Rachel|WV
+26588|39.56|-80.14|Rivesville|WV
+26590|39.67|-80.32|Wana|WV
+26591|39.45|-80.29|Worthington|WV
+26601|38.65|-80.68|Sutton|WV
+26610|38.49|-80.75|Birch River|WV
+26611|38.85|-80.83|Cedarville|WV
+26615|38.84|-80.73|Copen|WV
+26617|38.49|-80.83|Dille|WV
+26619|38.74|-80.73|Exchange|WV
+26621|38.72|-80.65|Flatwoods|WV
+26623|38.63|-80.86|Frametown|WV
+26624|38.69|-80.79|Gassaway|WV
+26627|38.76|-80.64|Heaters|WV
+26629|38.58|-80.71|Little Birch|WV
+26631|38.79|-80.59|Napier|WV
+26636|38.74|-80.94|Rosedale|WV
+26638|38.76|-81.00|Shock|WV
+26651|38.30|-80.84|Summersville|WV
+26656|38.25|-81.16|Belva|WV
+26660|38.34|-80.71|Calvin|WV
+26662|38.26|-80.74|Canvas|WV
+26667|38.32|-80.83|Drennen|WV
+26671|38.32|-80.83|Gilboa|WV
+26675|38.24|-80.94|Keslers Cross Lanes|WV
+26676|38.16|-80.68|Leivasy|WV
+26678|38.18|-80.91|Mount Lookout|WV
+26679|38.17|-80.80|Mount Nebo|WV
+26680|38.11|-80.88|Nallen|WV
+26681|38.21|-80.70|Nettie|WV
+26684|38.16|-80.86|Pool|WV
+26690|38.23|-81.13|Swiss|WV
+26691|38.40|-80.67|Tioga|WV
+26704|39.30|-78.59|Augusta|WV
+26705|39.32|-79.58|Aurora|WV
+26707|39.27|-79.36|Bayard|WV
+26710|39.34|-78.92|Burlington|WV
+26711|39.28|-78.46|Capon Bridge|WV
+26714|39.19|-78.60|Delray|WV
+26716|39.29|-79.51|Eglon|WV
+26717|39.36|-79.15|Elk Garden|WV
+26719|39.50|-78.77|Fort Ashby|WV
+26720|39.28|-79.33|Gormania|WV
+26722|39.50|-78.63|Green Spring|WV
+26726|39.45|-78.89|Keyser|WV
+26731|39.16|-79.04|Lahmansville|WV
+26739|39.27|-79.23|Mount Storm|WV
+26743|39.36|-79.05|New Creek|WV
+26750|39.48|-79.05|Piedmont|WV
+26753|39.56|-78.79|Ridgeley|WV
+26755|39.18|-78.73|Rio|WV
+26757|39.34|-78.75|Romney|WV
+26761|39.28|-78.70|Shanks|WV
+26763|39.46|-78.69|Springfield|WV
+26764|39.45|-79.55|Terra Alta|WV
+26767|39.61|-78.78|Wiley Ford|WV
+26801|39.07|-78.77|Baker|WV
+26802|38.64|-79.21|Brandywine|WV
+26804|38.62|-79.54|Circleville|WV
+26807|38.64|-79.35|Franklin|WV
+26808|39.22|-78.44|High View|WV
+26810|38.98|-78.74|Lost City|WV
+26812|38.87|-78.88|Mathias|WV
+26814|38.74|-79.44|Riverton|WV
+26815|38.49|-79.36|Sugar Grove|WV
+26817|39.36|-78.39|Bloomery|WV
+26818|39.08|-79.03|Fisher|WV
+26823|39.14|-78.48|Capon Springs|WV
+26833|39.07|-79.19|Maysville|WV
+26836|38.99|-78.97|Moorefield|WV
+26838|38.81|-79.07|Milam|WV
+26845|39.15|-78.95|Old Fields|WV
+26847|38.99|-79.13|Petersburg|WV
+26851|39.06|-78.62|Wardensville|WV
+26852|39.27|-78.91|Purgitsville|WV
+26855|38.95|-79.28|Cabins|WV
+26865|39.18|-78.51|Yellow Spring|WV
+26866|38.80|-79.26|Upper Tract|WV
+26884|38.83|-79.39|Seneca Rocks|WV
+26886|38.80|-79.45|Onego|WV
+27006|36.01|-80.45|Advance|NC
+27007|36.39|-80.59|Ararat|NC
+27009|36.23|-80.09|Belews Creek|NC
+27010|36.18|-80.34|Bethania|NC
+27011|36.23|-80.64|Boonville|NC
+27012|36.03|-80.40|Clemmons|NC
+27013|35.74|-80.71|Cleveland|NC
+27014|35.81|-80.56|Cooleemee|NC
+27016|36.46|-80.22|Danbury|NC
+27017|36.37|-80.71|Dobson|NC
+27018|36.20|-80.53|East Bend|NC
+27019|36.27|-80.23|Germanton|NC
+27020|36.12|-80.81|Hamptonville|NC
+27021|36.30|-80.36|King|NC
+27022|36.51|-80.21|Lawsonville|NC
+27023|36.10|-80.42|Lewisville|NC
+27024|36.50|-80.79|Lowgap|NC
+27025|36.37|-79.97|Madison|NC
+27027|36.43|-79.96|Mayodan|NC
+27028|35.92|-80.54|Mocksville|NC
+27030|36.50|-80.61|Mount Airy|NC
+27031|36.40|-80.71|White Plains|NC
+27040|36.17|-80.38|Pfafftown|NC
+27041|36.41|-80.49|Pilot Mountain|NC
+27042|36.35|-80.05|Pine Hall|NC
+27043|36.33|-80.44|Pinnacle|NC
+27045|36.23|-80.29|Rural Hall|NC
+27046|36.49|-80.09|Sandy Ridge|NC
+27047|36.30|-80.58|Siloam|NC
+27048|36.47|-79.90|Stoneville|NC
+27049|36.50|-80.63|Toast|NC
+27050|36.23|-80.39|Tobaccoville|NC
+27051|36.18|-80.16|Walkertown|NC
+27052|36.32|-80.15|Walnut Cove|NC
+27053|36.47|-80.37|Westfield|NC
+27054|35.79|-80.61|Woodleaf|NC
+27055|36.13|-80.65|Yadkinville|NC
+27094|36.24|-80.29|Rural Hall|NC
+27098|36.24|-80.29|Rural Hall|NC
+27099|36.24|-80.29|Rural Hall|NC
+27101|36.10|-80.22|Winston Salem|NC
+27102|36.03|-80.40|Winston Salem|NC
+27103|36.07|-80.30|Winston Salem|NC
+27104|36.09|-80.32|Winston Salem|NC
+27105|36.14|-80.24|Winston Salem|NC
+27106|36.14|-80.31|Winston Salem|NC
+27107|36.04|-80.19|Winston Salem|NC
+27108|36.03|-80.21|Winston Salem|NC
+27109|36.03|-80.21|Winston Salem|NC
+27110|36.03|-80.21|Winston Salem|NC
+27111|36.10|-80.24|Winston Salem|NC
+27113|36.10|-80.24|Winston Salem|NC
+27114|36.10|-80.24|Winston Salem|NC
+27115|36.10|-80.24|Winston Salem|NC
+27116|36.10|-80.24|Winston Salem|NC
+27117|36.03|-80.21|Winston Salem|NC
+27120|36.10|-80.24|Winston Salem|NC
+27127|36.04|-80.26|Winston Salem|NC
+27130|36.03|-80.21|Winston Salem|NC
+27150|36.03|-80.21|Winston Salem|NC
+27151|36.11|-80.24|Wachovia Master Chrg|NC
+27152|36.03|-80.21|Winston Salem|NC
+27155|36.03|-80.21|Winston Salem|NC
+27156|36.14|-80.22|Piedmont Aviation|NC
+27157|36.03|-80.21|Winston Salem|NC
+27198|36.03|-80.21|Winston Salem|NC
+27199|36.10|-80.24|Winston Salem|NC
+27201|36.03|-79.49|Alamance|NC
+27202|36.19|-79.51|Altamahaw|NC
+27203|35.73|-79.79|Asheboro|NC
+27204|35.79|-79.72|Asheboro|NC
+27205|35.64|-79.85|Asheboro|NC
+27207|35.61|-79.37|Bear Creek|NC
+27208|35.57|-79.52|Bennett|NC
+27209|35.36|-79.78|Biscoe|NC
+27212|36.47|-79.28|Blanch|NC
+27213|35.65|-79.41|Bonlee|NC
+27214|36.20|-79.71|Browns Summit|NC
+27215|36.03|-79.49|Burlington|NC
+27216|36.05|-79.48|Burlington|NC
+27217|36.13|-79.41|Burlington|NC
+27220|36.02|-79.48|Burlington|NC
+27228|35.78|-79.13|Bynum|NC
+27229|35.22|-79.79|Candor|NC
+27230|35.80|-79.88|Cedar Falls|NC
+27231|36.20|-79.17|Cedar Grove|NC
+27233|35.93|-79.70|Climax|NC
+27235|36.10|-80.01|Colfax|NC
+27237|35.47|-79.17|Cumnock|NC
+27239|35.62|-80.10|Denton|NC
+27242|35.34|-79.63|Eagle Springs|NC
+27243|36.09|-79.19|Efland|NC
+27244|36.10|-79.51|Elon|NC
+27247|35.45|-79.78|Ether|NC
+27248|35.79|-79.71|Franklinville|NC
+27249|36.12|-79.57|Gibsonville|NC
+27252|35.56|-79.34|Goldston|NC
+27253|36.03|-79.38|Graham|NC
+27256|35.56|-79.28|Gulf|NC
+27258|36.09|-79.36|Haw River|NC
+27259|35.49|-79.48|Highfalls|NC
+27260|35.95|-79.99|High Point|NC
+27261|36.08|-80.02|High Point|NC
+27262|35.97|-80.01|High Point|NC
+27263|35.94|-79.94|High Point|NC
+27264|36.08|-80.02|High Point|NC
+27265|36.00|-80.00|High Point|NC
+27268|35.97|-79.99|High Point|NC
+27278|36.08|-79.09|Hillsborough|NC
+27281|35.23|-79.67|Jackson Springs|NC
+27282|36.00|-79.93|Jamestown|NC
+27283|35.95|-79.64|Julian|NC
+27284|36.12|-80.08|Kernersville|NC
+27285|36.12|-80.07|Kernersville|NC
+27288|36.50|-79.76|Eden|NC
+27289|36.39|-79.77|Eden|NC
+27291|36.42|-79.19|Leasburg|NC
+27292|35.82|-80.26|Lexington|NC
+27293|35.88|-80.28|Lexington|NC
+27294|35.82|-80.25|Lexington|NC
+27295|35.87|-80.31|Lexington|NC
+27298|35.87|-79.58|Liberty|NC
+27299|35.76|-80.37|Linwood|NC
+27301|36.12|-79.67|Mc Leansville|NC
+27302|36.10|-79.27|Mebane|NC
+27305|36.52|-79.21|Milton|NC
+27306|35.23|-79.99|Mount Gilead|NC
+27310|36.17|-79.98|Oak Ridge|NC
+27311|36.49|-79.47|Pelham|NC
+27312|35.77|-79.18|Pittsboro|NC
+27313|35.95|-79.75|Pleasant Garden|NC
+27314|36.29|-79.22|Prospect Hill|NC
+27315|36.49|-79.40|Providence|NC
+27316|35.71|-79.65|Ramseur|NC
+27317|35.85|-79.80|Randleman|NC
+27320|36.34|-79.66|Reidsville|NC
+27321|36.35|-79.66|Burlington House|NC
+27322|36.35|-79.66|Reidsville|NC
+27323|36.39|-79.77|Reidsville|NC
+27325|35.45|-79.58|Robbins|NC
+27326|36.44|-79.56|Ruffin|NC
+27330|35.47|-79.17|Sanford|NC
+27331|35.48|-79.18|Sanford|NC
+27332|35.45|-79.14|Sanford|NC
+27340|35.95|-79.33|Saxapahaw|NC
+27341|35.53|-79.70|Seagrove|NC
+27342|36.08|-79.62|Sedalia|NC
+27343|36.51|-79.09|Semora|NC
+27344|35.74|-79.46|Siler City|NC
+27349|35.91|-79.43|Snow Camp|NC
+27350|35.83|-79.90|Sophia|NC
+27351|35.66|-80.28|Southmont|NC
+27355|35.80|-79.55|Staley|NC
+27356|35.42|-79.78|Star|NC
+27357|36.26|-79.97|Stokesdale|NC
+27358|36.22|-79.89|Summerfield|NC
+27359|36.02|-79.36|Swepsonville|NC
+27360|35.87|-80.09|Thomasville|NC
+27361|35.88|-80.28|Thomasville|NC
+27370|35.84|-79.99|Trinity|NC
+27371|35.38|-79.91|Troy|NC
+27373|36.01|-80.14|Wallburg|NC
+27374|35.90|-80.26|Welcome|NC
+27375|36.39|-79.77|Wentworth|NC
+27376|35.25|-79.54|West End|NC
+27377|36.03|-79.60|Whitsett|NC
+27379|36.39|-79.35|Yanceyville|NC
+27395|36.07|-79.79|Greensboro|NC
+27401|36.07|-79.77|Greensboro|NC
+27402|36.07|-79.79|Greensboro|NC
+27403|36.06|-79.82|Greensboro|NC
+27404|36.07|-79.79|Greensboro|NC
+27405|36.12|-79.77|Greensboro|NC
+27406|36.02|-79.78|Greensboro|NC
+27407|36.03|-79.86|Greensboro|NC
+27408|36.11|-79.82|Greensboro|NC
+27409|36.08|-79.91|Greensboro|NC
+27410|36.10|-79.88|Greensboro|NC
+27411|36.07|-79.79|Greensboro|NC
+27412|36.07|-79.81|Greensboro|NC
+27413|36.07|-79.79|Greensboro|NC
+27415|36.07|-79.79|Greensboro|NC
+27416|36.07|-79.79|Greensboro|NC
+27417|36.07|-79.79|Greensboro|NC
+27419|36.07|-79.79|Greensboro|NC
+27420|36.11|-79.78|Greensboro|NC
+27425|36.07|-79.79|Greensboro|NC
+27427|36.07|-79.79|Greensboro|NC
+27429|36.07|-79.79|Greensboro|NC
+27435|36.07|-79.79|Greensboro|NC
+27438|36.07|-79.79|Greensboro|NC
+27455|36.18|-79.81|Greensboro|NC
+27480|36.07|-79.79|Sears Roebuck|NC
+27495|36.07|-79.79|Greensboro|NC
+27497|36.08|-79.83|Greensboro|NC
+27498|36.07|-79.79|Greensboro|NC
+27499|36.07|-79.79|Greensboro|NC
+27501|35.49|-78.72|Angier|NC
+27502|35.72|-78.84|Apex|NC
+27503|36.16|-78.89|Bahama|NC
+27504|35.40|-78.54|Benson|NC
+27505|35.42|-79.04|Broadway|NC
+27506|35.41|-78.74|Buies Creek|NC
+27507|36.51|-78.56|Bullock|NC
+27508|35.96|-78.25|Bunn|NC
+27509|36.14|-78.76|Butner|NC
+27510|35.91|-79.09|Carrboro|NC
+27511|35.76|-78.78|Cary|NC
+27512|35.81|-78.84|Cary|NC
+27513|35.80|-78.79|Cary|NC
+27514|35.92|-79.04|Chapel Hill|NC
+27515|35.91|-79.06|Chapel Hill|NC
+27516|35.92|-79.10|Chapel Hill|NC
+27517|35.92|-79.00|Chapel Hill|NC
+27518|35.73|-78.77|Cary|NC
+27519|35.81|-78.89|Cary|NC
+27520|35.63|-78.45|Clayton|NC
+27521|35.41|-78.66|Coats|NC
+27522|36.12|-78.69|Creedmoor|NC
+27523|35.72|-78.84|Apex|NC
+27524|35.40|-78.42|Four Oaks|NC
+27525|36.10|-78.45|Franklinton|NC
+27526|35.58|-78.79|Fuquay Varina|NC
+27527|35.66|-78.38|Clayton|NC
+27528|35.66|-78.46|Clayton|NC
+27529|35.68|-78.60|Garner|NC
+27530|35.37|-78.09|Goldsboro|NC
+27531|35.34|-77.96|Goldsboro|NC
+27532|35.37|-78.05|Goldsboro|NC
+27533|35.37|-78.05|Goldsboro|NC
+27534|35.37|-77.92|Goldsboro|NC
+27536|36.33|-78.40|Henderson|NC
+27537|36.36|-78.39|Henderson|NC
+27539|35.72|-78.84|Apex|NC
+27540|35.63|-78.85|Holly Springs|NC
+27541|36.25|-79.08|Hurdle Mills|NC
+27542|35.61|-78.14|Kenly|NC
+27543|35.48|-78.82|Kipling|NC
+27544|36.20|-78.42|Kittrell|NC
+27545|35.78|-78.49|Knightdale|NC
+27546|35.33|-78.92|Lillington|NC
+27549|36.06|-78.26|Louisburg|NC
+27551|36.51|-78.00|Macon|NC
+27552|35.42|-78.93|Mamers|NC
+27553|36.46|-78.30|Manson|NC
+27555|35.56|-78.20|Micro|NC
+27556|36.40|-78.32|Middleburg|NC
+27557|35.77|-78.21|Middlesex|NC
+27559|35.63|-79.08|Moncure|NC
+27560|35.83|-78.85|Morrisville|NC
+27562|35.68|-78.94|New Hill|NC
+27563|36.48|-78.19|Norlina|NC
+27564|36.11|-78.68|Creedmoor|NC
+27565|36.33|-78.61|Oxford|NC
+27568|35.51|-78.24|Pine Level|NC
+27569|35.46|-78.17|Princeton|NC
+27570|36.44|-78.24|Ridgeway|NC
+27571|35.92|-78.47|Rolesville|NC
+27572|36.24|-78.90|Rougemont|NC
+27573|36.41|-78.97|Roxboro|NC
+27574|36.39|-78.99|Roxboro|NC
+27576|35.56|-78.26|Selma|NC
+27577|35.51|-78.35|Smithfield|NC
+27581|36.20|-78.72|Stem|NC
+27582|36.45|-78.57|Stovall|NC
+27583|36.29|-78.94|Timberlake|NC
+27584|36.49|-78.42|Townsville|NC
+27586|36.43|-78.00|Vaughan|NC
+27587|35.98|-78.54|Wake Forest|NC
+27588|35.97|-78.45|Wake Forest|NC
+27589|36.35|-78.16|Warrenton|NC
+27591|35.80|-78.39|Wendell|NC
+27592|35.55|-78.67|Willow Spring|NC
+27593|35.59|-78.36|Wilsons Mills|NC
+27594|36.49|-78.17|Wise|NC
+27596|36.02|-78.47|Youngsville|NC
+27597|35.83|-78.32|Zebulon|NC
+27599|36.05|-79.11|Chapel Hill|NC
+27601|35.77|-78.63|Raleigh|NC
+27602|35.76|-78.67|Raleigh|NC
+27603|35.71|-78.66|Raleigh|NC
+27604|35.83|-78.58|Raleigh|NC
+27605|35.79|-78.65|Raleigh|NC
+27606|35.76|-78.71|Raleigh|NC
+27607|35.80|-78.69|Raleigh|NC
+27608|35.81|-78.65|Raleigh|NC
+27609|35.85|-78.63|Raleigh|NC
+27610|35.77|-78.60|Raleigh|NC
+27611|35.80|-78.63|Raleigh|NC
+27612|35.85|-78.68|Raleigh|NC
+27613|35.89|-78.71|Raleigh|NC
+27614|35.95|-78.64|Raleigh|NC
+27615|35.89|-78.64|Raleigh|NC
+27616|35.87|-78.54|Raleigh|NC
+27617|35.90|-78.74|Raleigh|NC
+27619|35.85|-78.63|Raleigh|NC
+27620|35.80|-78.63|Raleigh|NC
+27621|35.80|-78.63|Raleigh|NC
+27622|35.80|-78.63|Raleigh|NC
+27623|35.80|-78.63|Raleigh|NC
+27624|35.80|-78.63|Raleigh|NC
+27625|35.80|-78.63|Raleigh|NC
+27626|35.80|-78.63|Raleigh|NC
+27627|35.80|-78.63|Raleigh|NC
+27628|35.80|-78.63|Raleigh|NC
+27629|35.82|-78.55|Raleigh|NC
+27634|35.80|-78.63|Raleigh|NC
+27635|35.80|-78.63|Raleigh|NC
+27636|35.80|-78.63|Raleigh|NC
+27640|35.80|-78.63|Raleigh|NC
+27650|35.80|-78.63|Raleigh|NC
+27656|35.80|-78.63|Raleigh|NC
+27658|35.80|-78.63|Raleigh|NC
+27661|35.80|-78.63|Raleigh|NC
+27668|35.80|-78.63|Raleigh|NC
+27675|35.80|-78.63|Raleigh|NC
+27676|35.80|-78.63|Raleigh|NC
+27690|35.80|-78.63|Raleigh|NC
+27695|35.80|-78.63|Raleigh|NC
+27697|35.77|-78.64|Raleigh|NC
+27698|35.80|-78.63|Raleigh|NC
+27699|35.80|-78.63|Raleigh|NC
+27701|36.00|-78.90|Durham|NC
+27702|36.05|-78.86|Durham|NC
+27703|35.98|-78.84|Durham|NC
+27704|36.04|-78.88|Durham|NC
+27705|36.02|-78.95|Durham|NC
+27706|36.00|-78.94|Durham|NC
+27707|35.96|-78.93|Durham|NC
+27708|36.03|-78.92|Durham|NC
+27709|36.05|-78.86|Durham|NC
+27710|36.05|-78.86|Durham|NC
+27711|36.05|-78.86|Durham|NC
+27712|36.09|-78.93|Durham|NC
+27713|35.91|-78.92|Durham|NC
+27715|36.05|-78.86|Durham|NC
+27717|36.05|-78.86|Durham|NC
+27722|35.99|-78.90|Durham|NC
+27801|35.94|-77.76|Rocky Mount|NC
+27802|35.94|-77.78|Rocky Mount|NC
+27803|35.92|-77.83|Rocky Mount|NC
+27804|35.99|-77.85|Rocky Mount|NC
+27805|36.15|-77.11|Aulander|NC
+27806|35.30|-76.80|Aurora|NC
+27807|35.81|-78.09|Bailey|NC
+27808|35.47|-76.77|Bath|NC
+27809|36.01|-77.71|Battleboro|NC
+27810|35.45|-76.64|Belhaven|NC
+27811|35.58|-77.51|Bellarthur|NC
+27812|35.79|-77.37|Bethel|NC
+27813|35.64|-77.93|Black Creek|NC
+27814|35.38|-76.92|Blounts Creek|NC
+27815|35.90|-77.79|Rocky Mount|NC
+27816|36.09|-78.07|Castalia|NC
+27817|35.48|-77.09|Chocowinity|NC
+27818|36.50|-77.01|Como|NC
+27819|35.82|-77.45|Conetoe|NC
+27820|36.42|-77.25|Conway|NC
+27821|35.32|-76.88|Edward|NC
+27822|35.81|-77.86|Elm City|NC
+27823|36.20|-77.71|Enfield|NC
+27824|35.51|-76.03|Engelhard|NC
+27825|35.83|-77.17|Everetts|NC
+27826|35.57|-76.23|Fairfield|NC
+27827|35.70|-77.51|Falkland|NC
+27828|35.58|-77.58|Farmville|NC
+27829|35.67|-77.64|Fountain|NC
+27830|35.56|-77.96|Fremont|NC
+27831|36.48|-77.57|Garysburg|NC
+27832|36.50|-77.64|Gaston|NC
+27833|35.58|-77.39|Greenville|NC
+27834|35.62|-77.40|Greenville|NC
+27835|35.59|-77.35|Greenville|NC
+27836|35.58|-77.39|Greenville|NC
+27837|35.56|-77.26|Grimesland|NC
+27839|36.30|-77.56|Halifax|NC
+27840|35.94|-77.21|Hamilton|NC
+27841|35.91|-77.28|Hassell|NC
+27842|36.53|-77.85|Henrico|NC
+27843|36.06|-77.41|Hobgood|NC
+27844|36.26|-77.93|Hollister|NC
+27845|36.39|-77.42|Jackson|NC
+27846|35.78|-76.90|Jamesville|NC
+27847|36.19|-77.19|Kelford|NC
+27849|36.09|-77.14|Lewiston Woodville|NC
+27850|36.42|-77.85|Littleton|NC
+27851|35.64|-78.02|Lucama|NC
+27852|35.75|-77.67|Macclesfield|NC
+27853|36.52|-77.33|Margarettsville|NC
+27854|36.40|-77.23|Milwaukee|NC
+27855|36.43|-77.10|Murfreesboro|NC
+27856|35.98|-77.96|Nashville|NC
+27857|35.96|-77.30|Oak City|NC
+27858|35.59|-77.35|Greenville|NC
+27860|35.62|-76.70|Pantego|NC
+27861|35.82|-77.31|Parmele|NC
+27862|36.49|-77.19|Pendleton|NC
+27863|35.49|-77.96|Pikeville|NC
+27864|35.79|-77.64|Pinetops|NC
+27865|35.58|-76.81|Pinetown|NC
+27866|36.52|-77.52|Pleasant Hill|NC
+27867|36.36|-77.24|Potecasi|NC
+27868|36.05|-77.91|Red Oak|NC
+27869|36.28|-77.30|Rich Square|NC
+27870|36.45|-77.67|Roanoke Rapids|NC
+27871|35.82|-77.26|Robersonville|NC
+27872|36.20|-77.26|Roxobel|NC
+27873|35.65|-77.78|Saratoga|NC
+27874|36.13|-77.43|Scotland Neck|NC
+27875|35.47|-76.50|Scranton|NC
+27876|36.49|-77.41|Seaboard|NC
+27877|36.52|-77.19|Severn|NC
+27878|35.87|-77.84|Sharpsburg|NC
+27879|35.58|-77.28|Simpson|NC
+27880|35.74|-78.09|Sims|NC
+27881|35.97|-77.45|Speed|NC
+27882|35.93|-78.11|Spring Hope|NC
+27883|35.59|-77.84|Stantonsburg|NC
+27884|35.71|-77.27|Stokes|NC
+27885|35.42|-76.29|Swanquarter|NC
+27886|35.90|-77.54|Tarboro|NC
+27887|36.24|-77.50|Tillery|NC
+27888|35.59|-77.70|Walstonburg|NC
+27889|35.59|-77.14|Washington|NC
+27890|36.42|-77.60|Weldon|NC
+27891|36.08|-77.72|Whitakers|NC
+27892|35.82|-77.10|Williamston|NC
+27893|35.73|-77.92|Wilson|NC
+27894|35.72|-77.90|Wilson|NC
+27895|35.72|-77.93|Wilson|NC
+27896|35.77|-77.97|Wilson|NC
+27897|36.33|-77.21|Woodland|NC
+27906|36.29|-76.21|Elizabeth City|NC
+27907|36.28|-76.26|Elizabeth City|NC
+27909|36.30|-76.24|Elizabeth City|NC
+27910|36.30|-77.00|Ahoskie|NC
+27915|35.35|-75.51|Avon|NC
+27916|36.30|-75.90|Aydlett|NC
+27917|36.36|-75.98|Barco|NC
+27919|36.31|-76.54|Belvidere|NC
+27920|35.27|-75.54|Buxton|NC
+27921|36.33|-76.15|Camden|NC
+27922|36.33|-76.87|Cofield|NC
+27923|36.38|-75.93|Coinjock|NC
+27924|36.19|-76.85|Colerain|NC
+27925|35.91|-76.23|Columbia|NC
+27926|36.52|-76.60|Corapeake|NC
+27927|36.32|-75.81|Corolla|NC
+27928|35.87|-76.42|Creswell|NC
+27929|36.44|-76.01|Currituck|NC
+27930|36.19|-76.47|Durants Neck|NC
+27932|36.09|-76.62|Edenton|NC
+27935|36.43|-76.85|Eure|NC
+27936|35.23|-75.61|Frisco|NC
+27937|36.50|-76.76|Gates|NC
+27938|36.41|-76.73|Gatesville|NC
+27939|36.23|-75.88|Grandy|NC
+27941|36.10|-75.82|Harbinger|NC
+27942|36.29|-76.78|Harrellsville|NC
+27943|35.22|-75.69|Hatteras|NC
+27944|36.17|-76.37|Hertford|NC
+27946|36.35|-76.62|Hobbsville|NC
+27947|36.17|-75.86|Jarvisburg|NC
+27948|36.01|-75.68|Kill Devil Hills|NC
+27949|36.06|-75.71|Kitty Hawk|NC
+27950|36.52|-75.97|Knotts Island|NC
+27953|35.82|-75.85|Manns Harbor|NC
+27954|35.89|-75.67|Manteo|NC
+27956|36.40|-76.00|Maple|NC
+27957|36.09|-76.78|Merry Hill|NC
+27958|36.49|-76.11|Moyock|NC
+27959|35.89|-75.60|Nags Head|NC
+27960|35.14|-75.89|Ocracoke|NC
+27962|35.85|-76.74|Plymouth|NC
+27964|36.08|-75.80|Point Harbor|NC
+27965|36.27|-75.91|Poplar Branch|NC
+27966|36.12|-75.83|Powells Point|NC
+27967|36.23|-76.93|Powellsville|NC
+27968|35.59|-75.47|Rodanthe|NC
+27969|36.46|-76.81|Roduco|NC
+27970|35.90|-76.58|Roper|NC
+27972|35.55|-75.47|Salvo|NC
+27973|36.38|-76.09|Shawboro|NC
+27974|36.26|-76.04|Shiloh|NC
+27976|36.45|-76.30|South Mills|NC
+27978|35.70|-75.77|Stumpy Point|NC
+27979|36.43|-76.61|Sunbury|NC
+27980|36.25|-76.64|Tyner|NC
+27981|35.86|-75.64|Wanchese|NC
+27982|35.56|-75.47|Waves|NC
+27983|36.02|-76.93|Windsor|NC
+27985|36.22|-76.47|Winfall|NC
+27986|36.38|-76.94|Winton|NC
+28001|35.36|-80.20|Albemarle|NC
+28002|35.35|-80.20|Albemarle|NC
+28006|35.41|-81.09|Alexis|NC
+28007|35.10|-80.11|Ansonville|NC
+28009|35.41|-80.12|Badin|NC
+28010|35.72|-80.90|Barium Springs|NC
+28012|35.24|-81.04|Belmont|NC
+28016|35.28|-81.29|Bessemer City|NC
+28017|35.25|-81.67|Boiling Springs|NC
+28018|35.45|-81.81|Bostic|NC
+28019|35.28|-81.80|Caroleen|NC
+28020|35.51|-81.64|Casar|NC
+28021|35.37|-81.35|Cherryville|NC
+28023|35.57|-80.59|China Grove|NC
+28024|35.24|-81.78|Cliffside|NC
+28025|35.37|-80.53|Concord|NC
+28026|35.35|-80.54|Concord|NC
+28027|35.41|-80.62|Concord|NC
+28031|35.47|-80.87|Cornelius|NC
+28032|35.24|-81.08|Cramerton|NC
+28033|35.42|-81.31|Crouse|NC
+28034|35.33|-81.19|Dallas|NC
+28035|35.50|-80.85|Davidson|NC
+28036|35.49|-80.79|Davidson|NC
+28037|35.48|-80.99|Denver|NC
+28038|35.20|-81.54|Earl|NC
+28039|35.68|-80.44|East Spencer|NC
+28040|35.33|-81.77|Ellenboro|NC
+28041|35.58|-80.46|Faith|NC
+28042|35.43|-81.50|Fallston|NC
+28043|35.33|-81.85|Forest City|NC
+28052|35.24|-81.22|Gastonia|NC
+28053|35.28|-81.21|Gastonia|NC
+28054|35.25|-81.13|Gastonia|NC
+28055|35.28|-81.19|Gastonia|NC
+28056|35.22|-81.13|Gastonia|NC
+28070|35.41|-80.84|Huntersville|NC
+28071|35.55|-80.33|Gold Hill|NC
+28072|35.61|-80.44|Granite Quarry|NC
+28073|35.18|-81.46|Grover|NC
+28074|35.22|-81.89|Harris|NC
+28075|35.32|-80.66|Harrisburg|NC
+28076|35.26|-81.80|Henrietta|NC
+28077|35.40|-81.20|High Shoals|NC
+28078|35.40|-80.87|Huntersville|NC
+28079|35.08|-80.66|Indian Trail|NC
+28080|35.47|-81.11|Iron Station|NC
+28081|35.50|-80.64|Kannapolis|NC
+28082|35.35|-80.54|Kannapolis|NC
+28083|35.48|-80.60|Kannapolis|NC
+28086|35.25|-81.38|Kings Mountain|NC
+28088|35.54|-80.61|Landis|NC
+28089|35.32|-81.66|Lattimore|NC
+28090|35.44|-81.53|Lawndale|NC
+28091|34.97|-79.97|Lilesville|NC
+28092|35.49|-81.18|Lincolnton|NC
+28093|35.48|-81.24|Lincolnton|NC
+28097|35.27|-80.42|Locust|NC
+28098|35.27|-81.10|Lowell|NC
+28101|35.26|-81.08|Mc Adenville|NC
+28102|34.81|-79.98|Mc Farlan|NC
+28103|35.02|-80.38|Marshville|NC
+28104|35.06|-80.70|Matthews|NC
+28105|35.11|-80.70|Matthews|NC
+28106|35.26|-80.80|Matthews|NC
+28107|35.25|-80.53|Midland|NC
+28108|34.94|-80.67|Mineral Springs|NC
+28109|35.48|-80.29|Misenheimer|NC
+28110|35.02|-80.54|Monroe|NC
+28111|35.01|-80.56|Monroe|NC
+28112|34.89|-80.55|Monroe|NC
+28114|35.23|-81.75|Mooresboro|NC
+28115|35.58|-80.82|Mooresville|NC
+28117|35.58|-80.87|Mooresville|NC
+28119|34.85|-80.00|Morven|NC
+28120|35.31|-81.03|Mount Holly|NC
+28123|35.54|-80.85|Mount Mourne|NC
+28124|35.41|-80.42|Mount Pleasant|NC
+28125|35.64|-80.72|Mount Ulla|NC
+28126|35.28|-80.72|Newell|NC
+28127|35.43|-80.21|New London|NC
+28128|35.23|-80.14|Norwood|NC
+28129|35.25|-80.34|Oakboro|NC
+28130|35.26|-80.80|Paw Creek|NC
+28133|35.01|-80.28|Peachland|NC
+28134|35.07|-80.89|Pineville|NC
+28135|34.98|-80.15|Polkton|NC
+28136|35.40|-81.63|Polkville|NC
+28137|35.45|-80.28|Richfield|NC
+28138|35.55|-80.42|Rockwell|NC
+28139|35.37|-81.98|Rutherfordton|NC
+28144|35.65|-80.49|Salisbury|NC
+28145|35.68|-80.48|Salisbury|NC
+28146|35.62|-80.40|Salisbury|NC
+28147|35.68|-80.56|Salisbury|NC
+28150|35.31|-81.56|Shelby|NC
+28151|35.29|-81.54|Shelby|NC
+28152|35.27|-81.53|Shelby|NC
+28159|35.69|-80.43|Spencer|NC
+28160|35.36|-81.93|Spindale|NC
+28163|35.21|-80.44|Stanfield|NC
+28164|35.35|-81.10|Stanley|NC
+28166|35.69|-80.88|Troutman|NC
+28167|35.47|-81.97|Union Mills|NC
+28168|35.52|-81.46|Vale|NC
+28169|35.36|-81.43|Waco|NC
+28170|34.98|-80.07|Wadesboro|NC
+28173|34.93|-80.73|Waxhaw|NC
+28174|34.98|-80.45|Wingate|NC
+28201|35.26|-80.80|Charlotte|NC
+28202|35.23|-80.84|Charlotte|NC
+28203|35.21|-80.86|Charlotte|NC
+28204|35.21|-80.82|Charlotte|NC
+28205|35.22|-80.79|Charlotte|NC
+28206|35.25|-80.83|Charlotte|NC
+28207|35.19|-80.83|Charlotte|NC
+28208|35.24|-80.90|Charlotte|NC
+28209|35.18|-80.86|Charlotte|NC
+28210|35.13|-80.86|Charlotte|NC
+28211|35.17|-80.79|Charlotte|NC
+28212|35.19|-80.74|Charlotte|NC
+28213|35.28|-80.76|Charlotte|NC
+28214|35.27|-80.96|Charlotte|NC
+28215|35.24|-80.74|Charlotte|NC
+28216|35.28|-80.87|Charlotte|NC
+28217|35.17|-80.91|Charlotte|NC
+28218|35.26|-80.80|Charlotte|NC
+28219|35.26|-80.80|Charlotte|NC
+28220|35.26|-80.80|Charlotte|NC
+28221|35.26|-80.80|Charlotte|NC
+28222|35.26|-80.80|Charlotte|NC
+28223|35.30|-80.73|Charlotte|NC
+28224|35.26|-80.80|Charlotte|NC
+28226|35.09|-80.82|Charlotte|NC
+28227|35.19|-80.68|Charlotte|NC
+28228|35.26|-80.80|Charlotte|NC
+28229|35.26|-80.80|Charlotte|NC
+28230|35.26|-80.80|Charlotte|NC
+28231|35.26|-80.80|Charlotte|NC
+28232|35.26|-80.80|Charlotte|NC
+28233|35.23|-80.84|Charlotte|NC
+28234|35.26|-80.80|Charlotte|NC
+28235|35.26|-80.80|Charlotte|NC
+28236|35.23|-80.84|Charlotte|NC
+28237|35.26|-80.80|Charlotte|NC
+28241|35.23|-80.84|Charlotte|NC
+28242|35.26|-80.80|Charlotte|NC
+28243|35.23|-80.84|Charlotte|NC
+28244|35.23|-80.84|Charlotte|NC
+28246|35.23|-80.84|Charlotte|NC
+28247|35.07|-80.85|Charlotte|NC
+28250|35.23|-80.84|Charlotte|NC
+28253|35.26|-80.80|Charlotte|NC
+28254|35.26|-80.80|Charlotte|NC
+28255|35.26|-80.80|Charlotte|NC
+28256|35.26|-80.80|Charlotte|NC
+28258|35.26|-80.80|Charlotte|NC
+28260|35.23|-80.84|Charlotte|NC
+28262|35.32|-80.75|Charlotte|NC
+28263|35.23|-80.84|Charlotte|NC
+28265|35.23|-80.84|Charlotte|NC
+28266|35.23|-80.84|Charlotte|NC
+28269|35.29|-80.82|Charlotte|NC
+28270|35.14|-80.77|Charlotte|NC
+28271|35.22|-80.84|Charlotte|NC
+28272|35.23|-80.84|Charlotte|NC
+28273|35.13|-80.93|Charlotte|NC
+28274|35.19|-80.83|Charlotte|NC
+28275|35.23|-80.84|Charlotte|NC
+28277|35.06|-80.82|Charlotte|NC
+28278|35.21|-80.96|Charlotte|NC
+28280|35.23|-80.84|Charlotte|NC
+28281|35.23|-80.84|Charlotte|NC
+28282|35.22|-80.84|Charlotte|NC
+28284|35.23|-80.84|Charlotte|NC
+28285|35.23|-80.84|Charlotte|NC
+28287|35.26|-80.80|Charlotte|NC
+28288|35.23|-80.84|Charlotte|NC
+28289|35.23|-80.84|Charlotte|NC
+28290|35.26|-80.80|Charlotte|NC
+28296|35.23|-80.85|Charlotte|NC
+28297|35.26|-80.80|Charlotte|NC
+28299|35.26|-80.80|Charlotte|NC
+28301|35.07|-78.88|Fayetteville|NC
+28302|35.03|-78.91|Fayetteville|NC
+28303|35.07|-78.97|Fayetteville|NC
+28304|35.03|-78.97|Fayetteville|NC
+28305|35.06|-78.90|Fayetteville|NC
+28306|35.00|-78.94|Fayetteville|NC
+28307|35.14|-79.00|Fort Bragg|NC
+28308|35.06|-78.89|Pope Army Airfield|NC
+28309|35.04|-78.84|Fayetteville|NC
+28310|35.05|-78.80|Fort Bragg|NC
+28311|35.13|-78.90|Fayetteville|NC
+28312|34.95|-78.74|Fayetteville|NC
+28314|35.06|-79.01|Fayetteville|NC
+28315|35.12|-79.44|Aberdeen|NC
+28318|35.10|-78.60|Autryville|NC
+28319|34.41|-79.05|Barnesville|NC
+28320|34.57|-78.78|Bladenboro|NC
+28323|35.31|-78.84|Bunnlevel|NC
+28325|35.15|-78.11|Calypso|NC
+28326|35.31|-79.35|Cameron|NC
+28327|35.31|-79.40|Carthage|NC
+28328|35.02|-78.33|Clinton|NC
+28329|35.00|-78.32|Clinton|NC
+28330|34.91|-79.82|Cordova|NC
+28331|35.00|-78.97|Cumberland|NC
+28332|34.66|-78.73|Dublin|NC
+28333|35.29|-78.03|Dudley|NC
+28334|35.32|-78.62|Dunn|NC
+28335|35.31|-78.61|Dunn|NC
+28337|34.65|-78.57|Elizabethtown|NC
+28338|35.09|-79.75|Ellerbe|NC
+28339|35.33|-78.69|Erwin|NC
+28340|34.47|-79.14|Fairmont|NC
+28341|35.12|-78.12|Faison|NC
+28342|35.19|-78.65|Falcon|NC
+28343|34.75|-79.58|Gibson|NC
+28344|35.20|-78.66|Godwin|NC
+28345|34.89|-79.70|Hamlet|NC
+28347|35.03|-79.56|Hoffman|NC
+28348|34.95|-78.94|Hope Mills|NC
+28349|35.02|-77.90|Kenansville|NC
+28350|35.24|-79.31|Lakeview|NC
+28351|34.82|-79.55|Laurel Hill|NC
+28352|34.76|-79.47|Laurinburg|NC
+28353|34.78|-79.48|Laurinburg|NC
+28355|35.39|-79.19|Lemon Springs|NC
+28356|35.23|-78.80|Linden|NC
+28357|34.88|-79.07|Lumber Bridge|NC
+28358|34.63|-79.01|Lumberton|NC
+28359|34.61|-79.01|Lumberton|NC
+28360|34.67|-79.11|Lumberton|NC
+28362|34.38|-79.13|Marietta|NC
+28363|34.99|-79.58|Marston|NC
+28364|34.73|-79.31|Maxton|NC
+28365|35.21|-78.10|Mount Olive|NC
+28366|35.23|-78.36|Newton Grove|NC
+28367|35.17|-79.72|Norman|NC
+28368|35.36|-79.11|Olivia|NC
+28369|34.45|-79.03|Orrum|NC
+28370|35.22|-79.45|Pinehurst|NC
+28371|34.90|-79.00|Parkton|NC
+28372|34.69|-79.18|Pembroke|NC
+28373|35.10|-79.47|Pinebluff|NC
+28374|35.19|-79.47|Pinehurst|NC
+28375|34.47|-79.04|Proctorville|NC
+28376|34.99|-79.22|Raeford|NC
+28377|34.81|-79.16|Red Springs|NC
+28378|34.85|-79.06|Rex|NC
+28379|34.93|-79.77|Rockingham|NC
+28380|34.99|-79.77|Rockingham|NC
+28382|34.96|-78.51|Roseboro|NC
+28383|34.59|-79.26|Rowland|NC
+28384|34.80|-78.97|Saint Pauls|NC
+28385|35.05|-78.47|Salemburg|NC
+28386|34.90|-79.18|Shannon|NC
+28387|35.17|-79.40|Southern Pines|NC
+28388|35.28|-79.43|Southern Pines|NC
+28390|35.18|-78.98|Spring Lake|NC
+28391|35.03|-78.69|Stedman|NC
+28392|34.75|-78.81|Tar Heel|NC
+28393|34.99|-78.21|Turkey|NC
+28394|35.22|-79.26|Vass|NC
+28395|35.16|-78.72|Wade|NC
+28396|34.90|-79.40|Wagram|NC
+28398|35.02|-78.03|Warsaw|NC
+28399|34.77|-78.73|White Oak|NC
+28401|34.23|-77.94|Wilmington|NC
+28402|34.34|-77.90|Wilmington|NC
+28403|34.22|-77.89|Wilmington|NC
+28404|34.23|-77.94|Wilmington|NC
+28405|34.27|-77.87|Wilmington|NC
+28406|34.09|-77.85|Wilmington|NC
+28407|34.09|-77.85|Wilmington|NC
+28408|34.23|-77.94|Wilmington|NC
+28409|34.17|-77.87|Wilmington|NC
+28410|34.09|-77.85|Wilmington|NC
+28411|34.30|-77.80|Wilmington|NC
+28412|34.16|-77.91|Wilmington|NC
+28420|34.07|-78.51|Ash|NC
+28421|34.53|-78.17|Atkinson|NC
+28422|34.03|-78.17|Bolivia|NC
+28423|34.31|-78.34|Bolton|NC
+28424|34.29|-78.70|Brunswick|NC
+28425|34.55|-77.94|Burgaw|NC
+28428|34.04|-77.90|Carolina Beach|NC
+28429|34.32|-77.91|Castle Hayne|NC
+28430|34.30|-78.92|Cerro Gordo|NC
+28431|34.32|-78.83|Chadbourn|NC
+28432|34.18|-78.76|Clarendon|NC
+28433|34.50|-78.63|Clarkton|NC
+28434|34.43|-78.41|Council|NC
+28435|34.45|-78.09|Currie|NC
+28436|34.28|-78.26|Delco|NC
+28438|34.42|-78.89|Evergreen|NC
+28439|34.30|-79.02|Fair Bluff|NC
+28441|34.79|-78.43|Garland|NC
+28442|34.32|-78.60|Hallsboro|NC
+28443|34.39|-77.66|Hampstead|NC
+28444|34.68|-78.24|Harrells|NC
+28445|34.50|-77.56|Holly Ridge|NC
+28447|34.62|-78.23|Ivanhoe|NC
+28448|34.46|-78.29|Kelly|NC
+28449|33.99|-77.91|Kure Beach|NC
+28450|34.34|-78.51|Lake Waccamaw|NC
+28451|34.27|-78.06|Leland|NC
+28452|34.00|-78.55|Longwood|NC
+28453|34.90|-78.04|Magnolia|NC
+28454|34.66|-77.71|Maple Hill|NC
+28455|34.12|-78.66|Nakina|NC
+28456|34.35|-78.26|Riegelwood|NC
+28457|34.43|-77.92|Rocky Point|NC
+28458|34.82|-78.02|Rose Hill|NC
+28459|33.93|-78.41|Shallotte|NC
+28460|34.54|-77.40|Sneads Ferry|NC
+28461|33.97|-78.04|Southport|NC
+28462|34.02|-78.29|Supply|NC
+28463|34.12|-78.82|Tabor City|NC
+28464|34.77|-78.02|Teachey|NC
+28465|33.92|-78.13|Oak Island|NC
+28466|34.75|-77.94|Wallace|NC
+28467|33.90|-78.57|Calabash|NC
+28468|33.88|-78.52|Sunset Beach|NC
+28469|33.89|-78.43|Ocean Isle Beach|NC
+28470|33.96|-78.41|Shallotte|NC
+28472|34.32|-78.72|Whiteville|NC
+28478|34.68|-78.02|Willard|NC
+28479|34.16|-78.06|Winnabow|NC
+28480|34.22|-77.79|Wrightsville Beach|NC
+28501|35.28|-77.59|Kinston|NC
+28502|35.26|-77.58|Kinston|NC
+28503|35.32|-77.59|Kinston|NC
+28504|35.21|-77.66|Kinston|NC
+28508|35.12|-77.85|Albertson|NC
+28509|35.14|-76.80|Alliance|NC
+28510|35.01|-76.81|Arapahoe|NC
+28511|34.89|-76.35|Atlantic|NC
+28512|34.70|-76.74|Atlantic Beach|NC
+28513|35.46|-77.41|Ayden|NC
+28515|35.15|-76.75|Bayboro|NC
+28516|34.76|-76.62|Beaufort|NC
+28518|34.93|-77.77|Beulaville|NC
+28519|35.12|-77.02|Bridgeton|NC
+28520|35.01|-76.32|Cedar Island|NC
+28521|34.83|-77.76|Chinquapin|NC
+28522|35.01|-77.52|Comfort|NC
+28523|35.20|-77.30|Cove City|NC
+28524|34.80|-76.46|Davis|NC
+28525|35.16|-77.69|Deep Run|NC
+28526|35.26|-77.36|Dover|NC
+28527|35.25|-77.05|Ernul|NC
+28528|34.73|-76.54|Gloucester|NC
+28529|35.07|-76.87|Grantsboro|NC
+28530|35.38|-77.42|Grifton|NC
+28531|34.70|-76.56|Harkers Island|NC
+28532|34.90|-76.89|Havelock|NC
+28533|34.90|-76.90|Cherry Point|NC
+28537|35.25|-76.57|Hobucken|NC
+28538|35.44|-77.57|Hookerton|NC
+28539|34.70|-77.21|Hubert|NC
+28540|34.74|-77.46|Jacksonville|NC
+28541|34.69|-77.39|Jacksonville|NC
+28542|34.66|-77.46|Camp Lejeune|NC
+28543|34.74|-77.38|Tarawa Terrace|NC
+28544|34.73|-77.32|Midway Park|NC
+28545|34.69|-77.39|Mccutcheon Field|NC
+28546|34.77|-77.38|Jacksonville|NC
+28547|34.69|-77.36|Camp Lejeune|NC
+28551|35.31|-77.77|La Grange|NC
+28552|35.31|-76.58|Lowland|NC
+28553|34.73|-76.52|Marshallberg|NC
+28554|35.48|-77.59|Maury|NC
+28555|34.87|-77.23|Maysville|NC
+28556|35.12|-76.67|Merritt|NC
+28557|34.73|-76.75|Morehead City|NC
+28560|35.12|-76.98|New Bern|NC
+28561|35.10|-77.08|New Bern|NC
+28562|35.10|-77.10|New Bern|NC
+28563|35.11|-77.06|New Bern|NC
+28564|35.11|-77.06|New Bern|NC
+28570|34.76|-76.91|Newport|NC
+28571|35.04|-76.70|Oriental|NC
+28572|35.06|-77.69|Pink Hill|NC
+28573|35.02|-77.23|Pollocksville|NC
+28574|34.86|-77.59|Richlands|NC
+28575|34.69|-76.89|Salter Path|NC
+28577|34.88|-76.39|Sealevel|NC
+28578|35.21|-77.91|Seven Springs|NC
+28579|34.76|-76.53|Smyrna|NC
+28580|35.44|-77.70|Snow Hill|NC
+28581|34.84|-76.43|Stacy|NC
+28582|34.78|-77.13|Stella|NC
+28583|35.14|-76.74|Stonewall|NC
+28584|34.70|-77.14|Swansboro|NC
+28585|35.07|-77.46|Trenton|NC
+28586|35.31|-77.17|Vanceboro|NC
+28587|35.19|-76.66|Vandemere|NC
+28589|34.79|-76.51|Williston|NC
+28590|35.53|-77.39|Winterville|NC
+28594|34.67|-77.03|Emerald Isle|NC
+28601|35.76|-81.33|Hickory|NC
+28602|35.69|-81.36|Hickory|NC
+28603|35.68|-81.29|Hickory|NC
+28604|36.17|-81.84|Banner Elk|NC
+28605|36.14|-81.70|Blowing Rock|NC
+28606|36.06|-81.31|Boomer|NC
+28607|36.21|-81.67|Boone|NC
+28608|36.22|-81.67|Boone|NC
+28609|35.68|-81.05|Catawba|NC
+28610|35.72|-81.13|Claremont|NC
+28611|35.99|-81.73|Collettsville|NC
+28612|35.74|-81.51|Connellys Springs|NC
+28613|35.73|-81.22|Conover|NC
+28615|36.45|-81.65|Creston|NC
+28616|36.02|-81.93|Crossnore|NC
+28617|36.46|-81.40|Crumpler|NC
+28618|36.21|-81.52|Deep Gap|NC
+28619|35.76|-81.60|Drexel|NC
+28621|36.29|-80.86|Elkin|NC
+28622|36.16|-81.96|Elk Park|NC
+28623|36.53|-80.98|Ennice|NC
+28624|36.13|-81.39|Ferguson|NC
+28625|35.87|-80.89|Statesville|NC
+28626|36.28|-81.51|Fleetwood|NC
+28627|36.44|-81.02|Glade Valley|NC
+28628|35.73|-81.78|Glen Alpine|NC
+28629|36.34|-81.37|Glendale Springs|NC
+28630|35.80|-81.43|Granite Falls|NC
+28631|36.54|-81.45|Grassy Creek|NC
+28633|35.91|-81.54|Lenoir|NC
+28634|35.96|-80.76|Harmony|NC
+28635|36.31|-81.12|Hays|NC
+28636|35.95|-81.05|Hiddenite|NC
+28637|35.72|-81.42|Hildebran|NC
+28638|35.84|-81.49|Hudson|NC
+28640|36.41|-81.44|Jefferson|NC
+28641|35.97|-81.89|Jonas Ridge|NC
+28642|36.23|-80.79|Jonesville|NC
+28643|36.52|-81.53|Lansing|NC
+28644|36.44|-81.26|Laurel Springs|NC
+28645|35.91|-81.54|Lenoir|NC
+28646|36.07|-81.87|Linville|NC
+28647|35.96|-81.94|Linville Falls|NC
+28649|36.31|-81.19|Mc Grady|NC
+28650|35.58|-81.17|Maiden|NC
+28651|36.21|-81.25|Millers Creek|NC
+28652|36.10|-81.99|Minneapolis|NC
+28653|36.07|-81.90|Montezuma|NC
+28654|36.08|-81.18|Moravian Falls|NC
+28655|35.73|-81.70|Morganton|NC
+28656|36.24|-81.05|North Wilkesboro|NC
+28657|36.06|-81.93|Newland|NC
+28658|35.65|-81.24|Newton|NC
+28659|36.20|-81.13|North Wilkesboro|NC
+28660|35.96|-80.85|Olin|NC
+28661|36.00|-81.56|Patterson|NC
+28662|36.03|-81.89|Pineola|NC
+28663|36.53|-81.30|Piney Creek|NC
+28664|36.04|-82.00|Plumtree|NC
+28665|36.20|-81.35|Purlear|NC
+28666|35.73|-81.47|Icard|NC
+28667|35.78|-81.43|Rhodhiss|NC
+28668|36.38|-81.02|Roaring Gap|NC
+28669|36.19|-81.00|Roaring River|NC
+28670|36.21|-80.93|Ronda|NC
+28671|35.75|-81.52|Rutherford College|NC
+28672|36.48|-81.33|Scottville|NC
+28673|35.60|-81.03|Sherrills Ford|NC
+28674|36.15|-81.14|North Wilkesboro|NC
+28675|36.51|-81.14|Sparta|NC
+28676|36.34|-80.87|State Road|NC
+28677|35.80|-80.89|Statesville|NC
+28678|35.87|-81.06|Stony Point|NC
+28679|36.26|-81.84|Sugar Grove|NC
+28680|35.75|-81.70|Morganton|NC
+28681|35.90|-81.21|Taylorsville|NC
+28682|35.58|-80.96|Terrell|NC
+28683|36.36|-80.93|Thurmond|NC
+28684|36.32|-81.59|Todd|NC
+28685|36.33|-81.02|Traphill|NC
+28687|35.78|-80.89|Statesville|NC
+28688|35.91|-80.81|Turnersburg|NC
+28689|36.04|-80.90|Union Grove|NC
+28690|35.74|-81.57|Valdese|NC
+28691|36.21|-81.78|Valle Crucis|NC
+28692|36.26|-81.77|Vilas|NC
+28693|36.46|-81.55|Warrensville|NC
+28694|36.38|-81.49|West Jefferson|NC
+28697|36.14|-81.16|Wilkesboro|NC
+28698|36.32|-81.75|Zionville|NC
+28699|35.83|-81.01|Scotts|NC
+28701|35.71|-82.63|Alexander|NC
+28702|35.37|-83.57|Almond|NC
+28704|35.46|-82.54|Arden|NC
+28705|36.03|-82.17|Bakersville|NC
+28707|35.43|-83.09|Balsam|NC
+28708|35.23|-82.88|Balsam Grove|NC
+28709|35.77|-82.46|Barnardsville|NC
+28710|35.45|-82.29|Bat Cave|NC
+28711|35.60|-82.29|Black Mountain|NC
+28712|35.22|-82.74|Brevard|NC
+28713|35.42|-83.44|Bryson City|NC
+28714|35.90|-82.29|Burnsville|NC
+28715|35.54|-82.70|Candler|NC
+28716|35.51|-82.84|Canton|NC
+28717|35.10|-83.09|Cashiers|NC
+28718|35.15|-82.64|Cedar Mountain|NC
+28719|35.51|-83.31|Cherokee|NC
+28720|35.44|-82.24|Chimney Rock|NC
+28721|35.56|-82.92|Clyde|NC
+28722|35.25|-82.20|Columbus|NC
+28723|35.24|-83.15|Cullowhee|NC
+28724|35.33|-82.38|Dana|NC
+28725|35.37|-83.26|Dillsboro|NC
+28726|35.28|-82.42|East Flat Rock|NC
+28727|35.39|-82.34|Edneyville|NC
+28728|35.50|-82.71|Enka|NC
+28729|35.32|-82.60|Etowah|NC
+28730|35.53|-82.40|Fairview|NC
+28731|35.29|-82.39|Flat Rock|NC
+28732|35.45|-82.50|Fletcher|NC
+28733|35.42|-83.78|Fontana Dam|NC
+28734|35.18|-83.39|Franklin|NC
+28735|35.48|-82.35|Gerton|NC
+28736|35.19|-83.09|Glenville|NC
+28737|35.74|-82.06|Glenwood|NC
+28738|35.47|-83.00|Hazelwood|NC
+28739|35.32|-82.50|Hendersonville|NC
+28740|35.99|-82.26|Green Mountain|NC
+28741|35.07|-83.22|Highlands|NC
+28742|35.34|-82.56|Horse Shoe|NC
+28743|35.81|-82.90|Hot Springs|NC
+28744|35.18|-83.38|Franklin|NC
+28745|35.53|-82.97|Lake Junaluska|NC
+28746|35.45|-82.18|Lake Lure|NC
+28747|35.15|-82.92|Lake Toxaway|NC
+28748|35.65|-82.71|Leicester|NC
+28749|35.85|-82.09|Little Switzerland|NC
+28750|35.24|-82.24|Lynn|NC
+28751|35.52|-83.09|Maggie Valley|NC
+28752|35.68|-82.02|Marion|NC
+28753|35.86|-82.71|Marshall|NC
+28754|35.85|-82.53|Mars Hill|NC
+28755|35.91|-82.21|Micaville|NC
+28756|35.33|-82.16|Mill Spring|NC
+28757|35.64|-82.32|Montreat|NC
+28758|35.37|-82.49|Mountain Home|NC
+28759|35.39|-82.57|Mills River|NC
+28760|35.38|-82.48|Naples|NC
+28761|35.67|-81.91|Nebo|NC
+28762|35.62|-82.17|Old Fort|NC
+28763|35.05|-83.39|Otto|NC
+28765|35.92|-82.11|Penland|NC
+28766|35.25|-82.62|Penrose|NC
+28768|35.26|-82.67|Pisgah Forest|NC
+28770|35.62|-82.30|Ridgecrest|NC
+28771|35.33|-83.79|Robbinsville|NC
+28772|35.14|-82.82|Rosman|NC
+28773|35.24|-82.33|Saluda|NC
+28774|35.07|-83.00|Sapphire|NC
+28775|35.03|-83.33|Scaly Mountain|NC
+28776|35.48|-82.52|Skyland|NC
+28777|35.91|-82.07|Spruce Pine|NC
+28778|35.62|-82.41|Swannanoa|NC
+28779|35.35|-83.20|Sylva|NC
+28781|35.22|-83.65|Topton|NC
+28782|35.22|-82.24|Tryon|NC
+28783|35.26|-83.07|Tuckasegee|NC
+28784|35.22|-82.42|Tuxedo|NC
+28785|35.53|-82.97|Waynesville|NC
+28786|35.50|-82.99|Waynesville|NC
+28787|35.71|-82.55|Weaverville|NC
+28788|35.35|-83.22|Webster|NC
+28789|35.45|-83.29|Whittier|NC
+28790|35.22|-82.46|Zirconia|NC
+28791|35.35|-82.53|Hendersonville|NC
+28792|35.36|-82.43|Hendersonville|NC
+28793|35.29|-82.50|Hendersonville|NC
+28801|35.60|-82.56|Asheville|NC
+28802|35.62|-82.67|Asheville|NC
+28803|35.54|-82.52|Asheville|NC
+28804|35.64|-82.56|Asheville|NC
+28805|35.60|-82.49|Asheville|NC
+28806|35.58|-82.61|Asheville|NC
+28810|35.62|-82.53|Asheville|NC
+28813|35.50|-82.50|Asheville|NC
+28814|35.66|-82.49|Asheville|NC
+28815|35.62|-82.53|Asheville|NC
+28816|35.62|-82.53|Asheville|NC
+28901|35.20|-83.82|Andrews|NC
+28902|35.03|-83.96|Brasstown|NC
+28903|34.99|-84.17|Culberson|NC
+28904|35.04|-83.79|Hayesville|NC
+28905|35.15|-83.94|Marble|NC
+28906|35.13|-84.04|Murphy|NC
+28909|35.00|-83.90|Warne|NC
+29001|33.77|-80.18|Alcolu|SC
+29002|34.13|-81.23|Ballentine|SC
+29003|33.28|-81.02|Bamberg|SC
+29006|33.87|-81.55|Batesburg|SC
+29009|34.42|-80.37|Bethune|SC
+29010|34.22|-80.28|Bishopville|SC
+29014|34.58|-81.12|Blackstock|SC
+29015|34.50|-81.35|Blair|SC
+29016|34.19|-80.98|Blythewood|SC
+29018|33.35|-80.67|Bowman|SC
+29020|34.27|-80.59|Camden|SC
+29021|34.30|-80.61|Camden|SC
+29030|33.57|-80.71|Cameron|SC
+29031|34.57|-81.48|Carlisle|SC
+29032|34.34|-80.50|Cassatt|SC
+29033|33.96|-81.07|Cayce|SC
+29036|34.13|-81.33|Chapin|SC
+29037|34.19|-81.86|Chappells|SC
+29038|33.37|-80.96|Cope|SC
+29039|33.43|-80.89|Cordova|SC
+29040|34.01|-80.47|Dalzell|SC
+29041|33.60|-80.26|Davis Station|SC
+29042|33.32|-81.14|Denmark|SC
+29044|33.92|-80.70|Eastover|SC
+29045|34.16|-80.81|Elgin|SC
+29046|34.11|-80.16|Elliott|SC
+29047|33.53|-80.57|Elloree|SC
+29048|33.39|-80.32|Eutawville|SC
+29051|33.86|-80.13|Gable|SC
+29052|33.85|-80.75|Gadsden|SC
+29053|33.83|-81.12|Gaston|SC
+29054|33.96|-81.39|Gilbert|SC
+29055|34.57|-80.91|Great Falls|SC
+29056|33.60|-79.98|Greeleyville|SC
+29058|34.60|-80.71|Heath Springs|SC
+29059|33.33|-80.40|Holly Hill|SC
+29061|33.93|-80.84|Hopkins|SC
+29062|34.02|-80.57|Horatio|SC
+29063|34.11|-81.20|Irmo|SC
+29065|34.27|-81.27|Jenkinsville|SC
+29067|34.56|-80.55|Kershaw|SC
+29069|34.19|-80.10|Lamar|SC
+29070|33.91|-81.46|Leesville|SC
+29071|33.98|-81.24|Lexington|SC
+29072|33.97|-81.24|Lexington|SC
+29073|33.86|-81.24|Lexington|SC
+29074|34.46|-80.79|Liberty Hill|SC
+29075|34.17|-81.42|Little Mountain|SC
+29078|34.23|-80.71|Lugoff|SC
+29079|34.29|-80.11|Lydia|SC
+29080|34.05|-80.10|Lynchburg|SC
+29081|33.10|-81.02|Ehrhardt|SC
+29082|33.04|-80.94|Lodge|SC
+29101|34.46|-80.25|Mc Bee|SC
+29102|33.62|-80.21|Manning|SC
+29104|33.95|-80.22|Mayesville|SC
+29105|33.81|-81.60|Monetta|SC
+29107|33.53|-81.12|Neeses|SC
+29108|34.28|-81.62|Newberry|SC
+29111|33.80|-80.01|New Zion|SC
+29112|33.62|-81.06|North|SC
+29113|33.45|-81.11|Norway|SC
+29114|33.93|-79.92|Olanta|SC
+29115|33.50|-80.86|Orangeburg|SC
+29116|33.50|-80.82|Orangeburg|SC
+29117|33.49|-80.86|Orangeburg|SC
+29118|33.57|-80.92|Orangeburg|SC
+29122|34.24|-81.33|Peak|SC
+29123|33.78|-81.25|Pelion|SC
+29125|33.76|-80.50|Pinewood|SC
+29126|34.31|-81.45|Pomaria|SC
+29127|34.18|-81.53|Prosperity|SC
+29128|34.11|-80.49|Rembert|SC
+29129|33.87|-81.66|Ridge Spring|SC
+29130|34.32|-80.93|Ridgeway|SC
+29132|34.31|-81.13|Rion|SC
+29133|33.37|-80.83|Rowesville|SC
+29135|33.70|-80.87|Saint Matthews|SC
+29137|33.60|-81.32|Salley|SC
+29138|34.02|-81.78|Saluda|SC
+29142|33.48|-80.48|Santee|SC
+29143|33.83|-80.08|Sardinia|SC
+29145|34.22|-81.77|Silverstreet|SC
+29146|33.53|-81.25|Springfield|SC
+29147|34.09|-80.97|State Park|SC
+29148|33.59|-80.36|Summerton|SC
+29150|33.91|-80.35|Sumter|SC
+29151|33.90|-80.37|Sumter|SC
+29152|33.92|-80.34|Shaw A F B|SC
+29153|33.94|-80.32|Sumter|SC
+29154|33.88|-80.40|Sumter|SC
+29160|33.73|-81.09|Swansea|SC
+29161|34.10|-79.94|Timmonsville|SC
+29162|33.89|-80.02|Turbeville|SC
+29163|33.41|-80.46|Vance|SC
+29164|33.65|-81.40|Wagener|SC
+29166|33.88|-81.73|Ward|SC
+29168|33.90|-80.50|Wedgefield|SC
+29169|33.99|-81.09|West Columbia|SC
+29170|33.96|-81.14|West Columbia|SC
+29171|33.93|-81.25|West Columbia|SC
+29172|33.90|-81.09|West Columbia|SC
+29175|34.44|-80.60|Westville|SC
+29177|34.15|-81.26|White Rock|SC
+29178|34.50|-81.61|Whitmire|SC
+29180|34.38|-81.11|Winnsboro|SC
+29201|34.00|-81.03|Columbia|SC
+29202|34.00|-81.03|Columbia|SC
+29203|34.06|-81.03|Columbia|SC
+29204|34.03|-81.00|Columbia|SC
+29205|33.99|-81.00|Columbia|SC
+29206|34.02|-80.95|Columbia|SC
+29207|34.02|-80.94|Columbia|SC
+29208|34.00|-81.03|Columbia|SC
+29209|33.97|-80.94|Columbia|SC
+29210|34.05|-81.11|Columbia|SC
+29211|34.00|-81.03|Columbia|SC
+29212|34.07|-81.18|Columbia|SC
+29214|34.00|-81.03|Columbia|SC
+29215|34.01|-80.97|Columbia|SC
+29216|34.00|-81.03|Columbia|SC
+29217|34.00|-81.03|Columbia|SC
+29218|34.00|-81.03|Columbia|SC
+29219|34.01|-80.97|Columbia|SC
+29220|34.00|-81.03|Columbia|SC
+29221|34.01|-80.97|Columbia|SC
+29222|34.01|-80.97|Columbia|SC
+29223|34.09|-80.92|Columbia|SC
+29224|34.01|-80.97|Columbia|SC
+29225|34.00|-81.03|Columbia|SC
+29226|34.01|-80.97|Columbia|SC
+29227|34.01|-80.97|Columbia|SC
+29228|33.93|-81.25|Columbia|SC
+29229|34.14|-80.89|Columbia|SC
+29230|34.11|-81.06|Columbia|SC
+29240|34.01|-80.97|Columbia|SC
+29250|34.01|-80.97|Columbia|SC
+29260|34.01|-80.97|Columbia|SC
+29290|34.01|-80.97|Columbia|SC
+29292|34.01|-80.97|Columbia|SC
+29301|34.94|-81.97|Spartanburg|SC
+29302|34.89|-81.83|Spartanburg|SC
+29303|34.98|-81.92|Spartanburg|SC
+29304|34.92|-81.86|Spartanburg|SC
+29305|34.95|-81.93|Spartanburg|SC
+29306|34.89|-81.92|Spartanburg|SC
+29307|34.98|-81.83|Spartanburg|SC
+29316|35.05|-81.98|Boiling Springs|SC
+29318|34.94|-81.92|Boiling Springs|SC
+29319|34.95|-81.93|Spartanburg|SC
+29320|34.96|-81.99|Arcadia|SC
+29321|34.72|-81.68|Buffalo|SC
+29322|35.11|-82.14|Campobello|SC
+29323|35.12|-81.87|Chesnee|SC
+29324|34.98|-81.82|Clifton|SC
+29325|34.47|-81.88|Clinton|SC
+29329|34.99|-81.83|Converse|SC
+29330|35.04|-81.82|Cowpens|SC
+29331|34.64|-81.86|Cross Anchor|SC
+29332|34.27|-81.98|Cross Hill|SC
+29333|34.97|-81.91|Drayton|SC
+29334|34.92|-82.13|Duncan|SC
+29335|34.67|-81.92|Enoree|SC
+29336|34.96|-82.01|Fairforest|SC
+29338|35.13|-82.01|Fingerville|SC
+29340|35.06|-81.65|Gaffney|SC
+29341|35.10|-81.71|Gaffney|SC
+29342|35.00|-81.65|Gaffney|SC
+29346|34.94|-81.84|Glendale|SC
+29348|35.08|-82.13|Gramling|SC
+29349|35.05|-82.05|Inman|SC
+29351|34.41|-81.82|Joanna|SC
+29353|34.81|-81.64|Jonesville|SC
+29355|34.38|-81.78|Kinards|SC
+29356|35.16|-82.21|Landrum|SC
+29360|34.50|-82.01|Laurens|SC
+29364|34.79|-81.46|Lockhart|SC
+29365|34.97|-82.14|Lyman|SC
+29368|35.08|-81.86|Mayo|SC
+29369|34.86|-82.02|Moore|SC
+29370|34.34|-81.96|Mountville|SC
+29372|34.90|-81.76|Pacolet|SC
+29373|34.92|-81.74|Pacolet Mills|SC
+29374|34.79|-81.85|Pauline|SC
+29375|34.86|-82.11|Reidville|SC
+29376|34.87|-81.95|Roebuck|SC
+29377|34.93|-82.10|Startex|SC
+29378|34.97|-81.97|Una|SC
+29379|34.73|-81.62|Union|SC
+29384|34.34|-82.09|Waterloo|SC
+29385|34.95|-82.09|Wellford|SC
+29386|34.89|-81.97|White Stone|SC
+29388|34.76|-82.04|Woodruff|SC
+29390|34.93|-82.14|Duncan|SC
+29391|34.93|-82.14|Bmg Columbia House Acs|SC
+29395|34.85|-81.72|Jonesville|SC
+29401|32.78|-79.94|Charleston|SC
+29402|32.78|-79.93|Charleston|SC
+29403|32.80|-79.95|Charleston|SC
+29404|32.90|-80.07|Charleston Afb|SC
+29405|32.85|-79.99|North Charleston|SC
+29406|32.94|-80.03|Charleston|SC
+29407|32.80|-80.01|Charleston|SC
+29409|32.80|-79.96|Charleston|SC
+29410|32.92|-80.02|Hanahan|SC
+29412|32.72|-79.95|Charleston|SC
+29413|32.85|-79.86|Charleston|SC
+29414|32.82|-80.06|Charleston|SC
+29415|32.85|-79.97|North Charleston|SC
+29416|32.85|-79.86|Charleston|SC
+29417|32.85|-79.86|Charleston|SC
+29418|32.89|-80.05|North Charleston|SC
+29419|32.85|-79.97|North Charleston|SC
+29420|32.93|-80.10|North Charleston|SC
+29422|32.85|-79.86|Charleston|SC
+29423|32.85|-79.86|Charleston|SC
+29424|32.78|-79.94|Charleston|SC
+29425|32.79|-79.95|Charleston|SC
+29426|32.78|-80.33|Adams Run|SC
+29429|33.01|-79.66|Awendaw|SC
+29430|33.20|-79.78|Bethera|SC
+29431|33.27|-79.87|Bonneau|SC
+29432|33.26|-80.81|Branchville|SC
+29433|33.06|-80.63|Canadys|SC
+29434|33.14|-79.88|Cordesville|SC
+29435|32.96|-80.48|Cottageville|SC
+29436|33.34|-80.19|Cross|SC
+29437|33.12|-80.40|Dorchester|SC
+29438|32.55|-80.31|Edisto Island|SC
+29439|32.66|-79.93|Folly Beach|SC
+29440|33.43|-79.32|Georgetown|SC
+29442|33.40|-79.23|Georgetown|SC
+29445|33.06|-80.01|Goose Creek|SC
+29446|32.66|-80.53|Green Pond|SC
+29447|33.11|-80.59|Grover|SC
+29448|33.22|-80.45|Harleyville|SC
+29449|32.71|-80.27|Hollywood|SC
+29450|33.04|-79.78|Huger|SC
+29451|32.79|-79.77|Isle Of Palms|SC
+29452|32.73|-80.46|Jacksonboro|SC
+29453|33.22|-79.63|Jamestown|SC
+29455|32.79|-80.11|Johns Island|SC
+29456|32.99|-80.13|Ladson|SC
+29457|32.79|-80.11|Johns Island|SC
+29458|33.12|-79.51|Mc Clellanville|SC
+29461|33.20|-80.02|Moncks Corner|SC
+29464|32.85|-79.82|Mount Pleasant|SC
+29465|32.79|-79.86|Mount Pleasant|SC
+29466|32.87|-79.80|Mount Pleasant|SC
+29468|33.42|-80.09|Pineville|SC
+29469|33.22|-80.04|Pinopolis|SC
+29470|32.79|-80.22|Ravenel|SC
+29471|33.19|-80.67|Reevesville|SC
+29472|33.11|-80.31|Ridgeville|SC
+29474|32.94|-80.57|Round O|SC
+29475|33.01|-80.81|Ruffin|SC
+29476|33.40|-79.97|Russellville|SC
+29477|33.18|-80.57|Saint George|SC
+29479|33.34|-79.92|Saint Stephen|SC
+29481|33.10|-80.81|Smoaks|SC
+29482|32.76|-79.84|Sullivans Island|SC
+29483|33.03|-80.17|Summerville|SC
+29484|33.00|-80.23|Summerville|SC
+29485|32.98|-80.18|Summerville|SC
+29486|33.02|-80.18|Summerville|SC
+29487|32.65|-80.18|Wadmalaw Island|SC
+29488|32.91|-80.67|Walterboro|SC
+29492|32.97|-79.85|Charleston|SC
+29493|33.03|-80.84|Williams|SC
+29501|34.18|-79.77|Florence|SC
+29502|34.20|-79.78|Florence|SC
+29503|34.06|-79.65|Florence|SC
+29504|34.04|-79.69|Florence|SC
+29505|34.12|-79.69|Florence|SC
+29506|34.22|-79.65|Florence|SC
+29510|33.45|-79.56|Andrews|SC
+29511|33.98|-79.18|Aynor|SC
+29512|34.63|-79.69|Bennettsville|SC
+29516|34.52|-79.64|Blenheim|SC
+29518|33.79|-79.85|Cades|SC
+29519|34.03|-79.35|Centenary|SC
+29520|34.69|-79.92|Cheraw|SC
+29525|34.58|-79.55|Clio|SC
+29526|33.87|-79.06|Conway|SC
+29527|33.78|-79.15|Conway|SC
+29528|33.94|-78.92|Conway|SC
+29530|33.99|-79.75|Coward|SC
+29532|34.30|-79.87|Darlington|SC
+29536|34.41|-79.38|Dillon|SC
+29540|34.38|-79.84|Darlington|SC
+29541|34.09|-79.79|Effingham|SC
+29543|34.29|-79.25|Fork|SC
+29544|34.06|-79.25|Galivants Ferry|SC
+29545|34.17|-78.96|Green Sea|SC
+29546|33.91|-79.36|Gresham|SC
+29547|34.48|-79.35|Hamer|SC
+29550|34.38|-80.08|Hartsville|SC
+29551|34.37|-80.13|Hartsville|SC
+29554|33.74|-79.45|Hemingway|SC
+29555|33.83|-79.48|Johnsonville|SC
+29556|33.69|-79.78|Kingstree|SC
+29560|33.87|-79.74|Lake City|SC
+29563|34.34|-79.19|Lake View|SC
+29564|33.51|-79.87|Lane|SC
+29565|34.34|-79.44|Latta|SC
+29566|33.88|-78.65|Little River|SC
+29567|34.56|-79.43|Little Rock|SC
+29568|33.91|-78.79|Longs|SC
+29569|34.06|-78.92|Loris|SC
+29570|34.67|-79.56|Mc Coll|SC
+29571|34.16|-79.39|Marion|SC
+29572|33.76|-78.80|Myrtle Beach|SC
+29573|34.51|-79.47|Minturn|SC
+29574|34.20|-79.25|Mullins|SC
+29575|33.63|-78.97|Myrtle Beach|SC
+29576|33.55|-79.05|Murrells Inlet|SC
+29577|33.70|-78.91|Myrtle Beach|SC
+29578|33.74|-79.00|Myrtle Beach|SC
+29579|33.74|-78.98|Myrtle Beach|SC
+29580|33.66|-79.56|Nesmith|SC
+29581|34.24|-79.16|Nichols|SC
+29582|33.83|-78.66|North Myrtle Beach|SC
+29583|33.99|-79.59|Pamplico|SC
+29584|34.56|-80.06|Patrick|SC
+29585|33.45|-79.13|Pawleys Island|SC
+29587|33.62|-78.96|Myrtle Beach|SC
+29588|33.72|-78.98|Myrtle Beach|SC
+29589|34.11|-79.32|Rains|SC
+29590|33.56|-79.83|Salters|SC
+29591|33.93|-79.77|Scranton|SC
+29592|34.26|-79.48|Sellers|SC
+29593|34.45|-79.89|Society Hill|SC
+29594|34.64|-79.59|Tatum|SC
+29596|34.73|-79.80|Wallace|SC
+29597|33.82|-78.68|North Myrtle Beach|SC
+29598|33.82|-78.68|North Myrtle Beach|SC
+29601|34.85|-82.41|Greenville|SC
+29602|34.80|-82.40|Greenville|SC
+29603|34.84|-82.37|Greenville|SC
+29604|34.85|-82.45|Greenville|SC
+29605|34.80|-82.39|Greenville|SC
+29606|34.85|-82.45|Greenville|SC
+29607|34.83|-82.35|Greenville|SC
+29608|34.85|-82.45|Greenville|SC
+29609|34.89|-82.40|Greenville|SC
+29610|34.85|-82.45|Greenville|SC
+29611|34.85|-82.45|Greenville|SC
+29612|34.85|-82.45|Greenville|SC
+29613|34.92|-82.43|Greenville|SC
+29614|34.87|-82.36|Greenville|SC
+29615|34.87|-82.32|Greenville|SC
+29616|34.85|-82.39|Greenville|SC
+29617|34.91|-82.47|Greenville|SC
+29620|34.18|-82.38|Abbeville|SC
+29621|34.53|-82.63|Anderson|SC
+29622|34.50|-82.65|Anderson|SC
+29623|34.44|-82.84|Anderson|SC
+29624|34.44|-82.63|Anderson|SC
+29625|34.53|-82.71|Anderson|SC
+29626|34.46|-82.76|Anderson|SC
+29627|34.51|-82.51|Belton|SC
+29628|34.10|-82.58|Calhoun Falls|SC
+29630|34.74|-82.79|Central|SC
+29631|34.68|-82.83|Clemson|SC
+29632|34.68|-82.84|Clemson|SC
+29633|34.68|-82.84|Clemson|SC
+29634|34.68|-82.84|Clemson|SC
+29635|35.07|-82.61|Cleveland|SC
+29636|34.77|-82.35|Conestee|SC
+29638|34.33|-82.34|Donalds|SC
+29639|34.33|-82.40|Due West|SC
+29640|34.83|-82.58|Easley|SC
+29641|34.81|-82.65|Easley|SC
+29642|34.79|-82.59|Easley|SC
+29643|34.51|-82.99|Fair Play|SC
+29644|34.66|-82.24|Fountain Inn|SC
+29645|34.60|-82.11|Gray Court|SC
+29646|34.18|-82.16|Greenwood|SC
+29647|34.18|-82.16|Greenwood|SC
+29648|34.21|-82.17|Greenwood|SC
+29649|34.22|-82.16|Greenwood|SC
+29650|34.90|-82.27|Greer|SC
+29651|34.95|-82.22|Greer|SC
+29652|34.94|-82.23|Greer|SC
+29653|34.29|-82.21|Hodges|SC
+29654|34.44|-82.43|Honea Path|SC
+29655|34.32|-82.66|Iva|SC
+29656|34.63|-82.77|La France|SC
+29657|34.79|-82.70|Liberty|SC
+29658|34.76|-83.28|Long Creek|SC
+29659|34.21|-82.65|Lowndesville|SC
+29661|35.03|-82.51|Marietta|SC
+29662|34.78|-82.30|Mauldin|SC
+29664|34.85|-83.11|Mountain Rest|SC
+29665|34.72|-82.91|Newry|SC
+29666|34.17|-82.03|Ninety Six|SC
+29667|34.76|-82.76|Norris|SC
+29669|34.65|-82.47|Pelzer|SC
+29670|34.64|-82.74|Pendleton|SC
+29671|34.90|-82.71|Pickens|SC
+29672|34.77|-82.95|Seneca|SC
+29673|34.72|-82.47|Piedmont|SC
+29675|34.76|-83.09|Richland|SC
+29676|34.87|-82.96|Salem|SC
+29677|34.60|-82.76|Sandy Springs|SC
+29678|34.68|-82.94|Seneca|SC
+29679|34.69|-82.95|Seneca|SC
+29680|34.70|-82.29|Simpsonville|SC
+29681|34.75|-82.25|Simpsonville|SC
+29682|34.83|-82.83|Six Mile|SC
+29683|35.03|-82.49|Slater|SC
+29684|34.40|-82.69|Starr|SC
+29685|34.97|-82.81|Sunset|SC
+29686|34.90|-83.04|Tamassee|SC
+29687|34.92|-82.32|Taylors|SC
+29688|35.05|-82.35|Tigerville|SC
+29689|34.52|-82.90|Townville|SC
+29690|35.00|-82.43|Travelers Rest|SC
+29691|34.76|-83.06|Walhalla|SC
+29692|34.40|-82.27|Ware Shoals|SC
+29693|34.70|-83.15|Westminster|SC
+29695|34.29|-82.24|Hodges|SC
+29696|34.75|-83.04|West Union|SC
+29697|34.62|-82.51|Williamston|SC
+29698|34.91|-82.09|Bmg Columbia Hse Music Club|SC
+29702|35.11|-81.49|Blacksburg|SC
+29703|35.15|-81.21|Bowling Green|SC
+29704|34.85|-80.93|Catawba|SC
+29706|34.71|-81.22|Chester|SC
+29707|34.98|-80.86|Fort Mill|SC
+29708|35.05|-80.99|Fort Mill|SC
+29709|34.73|-80.10|Chesterfield|SC
+29710|35.11|-81.22|Clover|SC
+29712|34.80|-80.99|Edgemoor|SC
+29714|34.70|-80.91|Fort Lawn|SC
+29715|35.01|-80.93|Fort Mill|SC
+29716|35.01|-80.95|Fort Mill|SC
+29717|34.97|-81.43|Hickory Grove|SC
+29718|34.65|-80.36|Jefferson|SC
+29720|34.75|-80.76|Lancaster|SC
+29721|34.70|-80.78|Lancaster|SC
+29722|34.77|-80.66|Lancaster|SC
+29724|34.78|-81.01|Lando|SC
+29726|34.87|-81.24|Mc Connells|SC
+29727|34.74|-80.24|Mount Croghan|SC
+29728|34.77|-80.40|Pageland|SC
+29729|34.68|-80.99|Richburg|SC
+29730|34.92|-81.01|Rock Hill|SC
+29731|34.99|-81.18|Rock Hill|SC
+29732|34.97|-81.05|Rock Hill|SC
+29733|34.99|-81.18|Rock Hill|SC
+29734|34.99|-81.18|Rock Hill|SC
+29741|34.74|-80.19|Ruby|SC
+29742|34.91|-81.37|Sharon|SC
+29743|35.03|-81.39|Smyrna|SC
+29744|34.86|-80.85|Van Wyck|SC
+29745|34.99|-81.22|York|SC
+29801|33.55|-81.72|Aiken|SC
+29802|33.56|-81.72|Aiken|SC
+29803|33.51|-81.70|Aiken|SC
+29804|33.54|-81.60|Aiken|SC
+29805|33.70|-81.65|Aiken|SC
+29808|33.54|-81.60|Aiken|SC
+29809|33.41|-81.69|New Ellenton|SC
+29810|33.01|-81.32|Allendale|SC
+29812|33.23|-81.35|Barnwell|SC
+29813|33.27|-81.25|Hilda|SC
+29816|33.50|-81.87|Bath|SC
+29817|33.36|-81.27|Blackville|SC
+29819|34.03|-82.20|Bradley|SC
+29821|33.65|-82.15|Clarks Hill|SC
+29822|33.50|-81.86|Clearwater|SC
+29824|33.81|-81.97|Edgefield|SC
+29826|33.38|-81.38|Elko|SC
+29827|32.95|-81.26|Fairfax|SC
+29828|33.52|-81.83|Gloverville|SC
+29829|33.56|-81.81|Graniteville|SC
+29831|33.34|-81.80|Jackson|SC
+29832|33.82|-81.80|Johnston|SC
+29834|33.52|-81.84|Langley|SC
+29835|33.91|-82.27|Mc Cormick|SC
+29836|33.11|-81.50|Martin|SC
+29838|33.71|-82.22|Modoc|SC
+29839|33.51|-81.60|Montmorenci|SC
+29840|34.01|-82.53|Mount Carmel|SC
+29841|33.53|-81.94|North Augusta|SC
+29842|33.47|-81.86|Beech Island|SC
+29843|33.18|-81.16|Olar|SC
+29844|33.79|-82.21|Parksville|SC
+29845|33.83|-82.25|Plum Branch|SC
+29846|33.02|-81.23|Sycamore|SC
+29847|33.69|-81.85|Trenton|SC
+29848|33.99|-82.30|Troy|SC
+29849|33.10|-81.21|Ulmer|SC
+29850|33.61|-81.81|Vaucluse|SC
+29851|33.53|-81.80|Warrenville|SC
+29853|33.39|-81.42|Williston|SC
+29856|33.47|-81.51|Windsor|SC
+29860|33.60|-81.97|North Augusta|SC
+29861|33.50|-81.97|North Augusta|SC
+29899|33.84|-82.32|Mc Cormick|SC
+29901|32.42|-80.57|Beaufort|SC
+29902|32.43|-80.67|Beaufort|SC
+29903|32.44|-80.74|Beaufort|SC
+29904|32.39|-80.66|Beaufort|SC
+29905|32.33|-80.69|Beaufort|SC
+29906|32.38|-80.76|Beaufort|SC
+29907|32.43|-80.67|Ladys Island|SC
+29909|32.33|-80.84|Okatie|SC
+29910|32.25|-80.87|Bluffton|SC
+29911|32.94|-81.18|Brunson|SC
+29912|32.59|-80.93|Coosawhatchie|SC
+29913|32.92|-81.08|Crocketville|SC
+29914|32.55|-80.68|Dale|SC
+29915|32.11|-80.87|Daufuskie Island|SC
+29916|32.72|-80.96|Early Branch|SC
+29918|32.74|-81.22|Estill|SC
+29920|32.37|-80.54|Saint Helena Island|SC
+29921|32.68|-81.19|Furman|SC
+29922|32.60|-81.24|Garnett|SC
+29923|32.86|-81.24|Gifford|SC
+29924|32.87|-81.10|Hampton|SC
+29925|32.21|-80.80|Hilton Head Island|SC
+29926|32.21|-80.75|Hilton Head Island|SC
+29927|32.26|-81.07|Hardeeville|SC
+29928|32.17|-80.76|Hilton Head Island|SC
+29929|32.95|-80.89|Islandton|SC
+29931|32.55|-80.74|Lobeco|SC
+29932|32.81|-81.24|Luray|SC
+29933|32.95|-81.03|Miley|SC
+29934|32.59|-81.11|Pineland|SC
+29935|32.39|-80.68|Port Royal|SC
+29936|32.48|-80.98|Ridgeland|SC
+29938|32.39|-80.66|Hilton Head Island|SC
+29939|32.68|-81.25|Scotia|SC
+29940|32.57|-80.72|Seabrook|SC
+29941|32.54|-80.81|Sheldon|SC
+29943|32.47|-81.17|Tillman|SC
+29944|32.83|-81.03|Varnville|SC
+29945|32.64|-80.81|Yemassee|SC

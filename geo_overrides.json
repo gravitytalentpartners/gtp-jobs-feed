@@ -1,0 +1,6 @@
+{
+  "_note": "Map points for metro or city names that geo/cities.txt cannot resolve. Key is the exact Metro or Location text from the ATS. Used only when a job's own city is missing or unknown.",
+  "Southern New Hampshire": {"st": "NH", "loc": [42.99, -71.46]},
+  "Central Massachusetts": {"st": "MA", "loc": [42.26, -71.80]},
+  "Upper Valley, NH": {"st": "NH", "loc": [43.64, -72.25]}
+}
