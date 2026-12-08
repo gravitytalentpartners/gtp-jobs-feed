@@ -37,6 +37,7 @@ var CSS='.gtp-board{--paper:#ffffff;--ink:#111111;--stone:#6b6b6b;--line:#e2e2e2
 +'.gtp-tag{font-size:11.5px;color:var(--stone);background:var(--wash);border:1px solid var(--line);border-radius:99px;padding:3px 10px;white-space:nowrap}'
 +'.gtp-desc{display:none;font-size:14px;color:var(--ink);margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line)}'
 +'.gtp-job.open .gtp-desc{display:block}'
++'.gtp-desc p{margin:0 0 10px;line-height:1.6}.gtp-desc p:last-child{margin-bottom:0}.gtp-desc .gtp-dh{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin:16px 0 6px}.gtp-desc .gtp-dh:first-child{margin-top:0}.gtp-desc ul{margin:0 0 10px;padding-left:18px}.gtp-desc li{margin:0 0 5px;line-height:1.55}'
 +'.gtp-actions{display:flex;align-items:center;gap:14px;margin-top:14px;flex-wrap:wrap}'
 +'.gtp-comp{font-size:14px;font-weight:600;color:var(--ink)}'
 +'.gtp-more{font-size:13px;color:var(--stone);background:none;border:none;padding:0;cursor:pointer;text-decoration:underline;font-family:inherit}'
@@ -83,6 +84,31 @@ function $(id){return document.getElementById(id);}
 var list=$('gtpList'),q=$('gtpSearch'),loc=$('gtpLoc'),box=$('gtpLocBox'),sug=$('gtpSug'),count=$('gtpCount'),empty=$('gtpEmpty');
 var JOBS=[],LINKS=null,SEL=null,ITEMS=[],ON=-1,CITIES=null,CITYREQ=null,ZIPS={},ZIPREQ={};
 function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML;}
+function fmt(s){
+  s=String(s||'').replace(/\r/g,'').trim();
+  var out='',list=[];
+  function flush(){if(list.length){out+='<ul>'+list.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';list=[];}}
+  if(s.indexOf('\n')<0){
+    var sen=s.replace(/([.!?])\s+(?=[A-Z])/g,'$1\n').split('\n'),groups=[],cur=[];
+    sen.forEach(function(t,i){
+      var brk=/^(Requires|Required|The people we seek|We seek)\b/.test(t)||(i===1&&sen.length>4);
+      if(brk&&cur.length){groups.push(cur);cur=[];}
+      cur.push(t);
+    });
+    if(cur.length)groups.push(cur);
+    return groups.map(function(g){return '<p>'+esc(g.join(' '))+'</p>';}).join('');
+  }
+  s.split('\n').forEach(function(line){
+    line=line.trim();
+    if(!line){flush();return;}
+    if(/^[-•]\s+/.test(line)){list.push(line.replace(/^[-•]\s+/,''));return;}
+    flush();
+    if(line.length<=48&&!/[.!?:]$/.test(line))out+='<div class="gtp-dh">'+esc(line)+'</div>';
+    else out+='<p>'+esc(line)+'</p>';
+  });
+  flush();
+  return out;
+}
 function baseMetro(m){return m.replace(/\s*\(.*\)$/,'');}
 function bucket(){return Math.floor(Date.now()/600000);}
 function miles(a,b){var r=Math.PI/180,x=(b[1]-a[1])*r*Math.cos((a[0]+b[0])*r/2),y=(b[0]-a[0])*r;return Math.sqrt(x*x+y*y)*3958.8;}
@@ -117,7 +143,7 @@ function render(){
       +(url?'<a class="gtp-job-link" href="'+esc(url)+'">':'')+'<span class="gtp-job-title">'+esc(j.role)+'</span>'+(url?'</a>':'')
       +'<span class="gtp-job-meta">'+esc(j.metro)+(r.d===null?'':' &middot; '+away(r.d))+'</span>'
       +'<div class="gtp-tags">'+tags+'</div>'
-      +'<div class="gtp-desc">'+esc(j.desc)+'</div>'
+      +'<div class="gtp-desc">'+fmt(j.desc)+'</div>'
       +'<div class="gtp-actions"><span class="gtp-comp">'+esc(j.comp)+'</span>'
       +'<button class="gtp-more" type="button">Details</button>'
       +(url?'<a class="gtp-page" href="'+esc(url)+'">Full job page</a>':'')
